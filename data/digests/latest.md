@@ -1,29 +1,30 @@
 # Digest 2026-11-28
 
-Generated 2026-11-28 03:20 UTC · slot `all` · 46725 articles in the corpus, 8852 observations, 4433 events in the fact book.
+Generated 2026-11-28 17:39 UTC · slot `all` · 46811 articles in the corpus, 8870 observations, 4433 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
 - tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
 - 2026-11-27 simplywall.st — Maybank (KLSE:MAYBANK) Stock Looks Fully Priced As Excess Returns Hold Up [q 0.65, tone +0.0]
-- snapshot: FinBERT headline tone 0.46 (finbert_tone, 2026-11-27)
+- snapshot: FinBERT headline tone 0.47 (finbert_tone, 2026-11-28)
 
 ### Tenaga (MYX:5347)
 - tone: 1 stories from 1 sources, polarity +1.00, peak intensity 0.00, uncertainty 0.00 · 1 escalated
 - 2026-11-27 (date only) kiosknews.app — Bursa Malaysia climbs as upbeat regional sentiment lifts heavyweight stocks — Malay Mail [q 0.85, tone +1.0] ★
-- snapshot: FinBERT headline tone 0.05 (finbert_tone, 2026-11-27)
+- snapshot: FinBERT headline tone 0.15 (finbert_tone, 2026-11-28)
 
 ### Petronas Chemicals (MYX:5183)
 - quiet: nothing collected for this name in the window
 
 ### IHH (MYX:5225)
-- tone: 4 stories from 4 sources, polarity +0.50, peak intensity 0.00, uncertainty 0.00 · 2 escalated
+- tone: 5 stories from 5 sources, polarity +0.60, peak intensity 0.00, uncertainty 0.00 · 3 escalated
 - 2026-11-27 (date only) kiosknews.app — Bursa Malaysia climbs as upbeat regional sentiment lifts heavyweight stocks — Malay Mail [q 0.85, tone +1.0] ★
+- 2026-11-28 penangtoday.my — IHH Healthcare Q3 Net Profit Rises To RM679mil [q 0.65, tone +1.0] ★
 - 2026-11-27 www.zaobao.com.sg — IHH third-quarter net profit rises 10% [q 0.65, tone +1.0] ★
 - 2026-11-27 theedgemalaysia.com — AirAsia, Bintulu Port, RHB Bank, Axiata, PETRONAS Dagangan, IHH Healthcare, MISC, TIME dotCom, Bank Islam, OSK, Farm Fresh, Malakoff, Spritzer [q 0.80, tone +0.0]
 - 2026-11-27 www.marketscreener.com — IHH Healthcare Berhad Reports Earnings Results for the Third Quarter and Nine Months Ended September 30, 2026 [q 0.65, tone +0.0]
-- snapshot: FinBERT headline tone 0.67 (finbert_tone, 2026-11-27)
+- snapshot: FinBERT headline tone 0.84 (finbert_tone, 2026-11-28)
 
 ### Press Metal (MYX:8869)
 - tone: 4 stories from 4 sources, polarity +0.25, peak intensity 0.33, uncertainty 0.03 · 1 escalated
@@ -31,7 +32,7 @@ Generated 2026-11-28 03:20 UTC · slot `all` · 46725 articles in the corpus, 88
 - 2026-11-28 (date only) bernama.com — BERNAMA - Bursa Malaysia Kekal Tinggi Pada Tengah Hari [q 1.00, tone +0.0]
 - 2026-11-28 (date only) www.malaymail.com — Bursa Malaysia climbs 1.16pc to 1,589 as regional markets rally [q 1.00, tone +0.0]
 - 2026-11-27 (date only) www.minichart.com.sg — EPF Lifts Press Metal Stake to 12.277% With 4.03 Million Share Purchase [q 0.85, tone +0.0]
-- snapshot: FinBERT headline tone 0.45 (finbert_tone, 2026-11-27)
+- snapshot: FinBERT headline tone 0.29 (finbert_tone, 2026-11-28)
 
 ### Genting (MYX:3182)
 - quiet: nothing collected for this name in the window
@@ -92,6 +93,21 @@ Generated 2026-11-28 03:20 UTC · slot `all` · 46725 articles in the corpus, 88
 | 10y minus 2y Treasury spread, % | 0.24 | 2026-11-25 | -0.04 | fred |
 | US unemployment rate, % | 4.10 | 2026-10-01 | -0.1 | fred |
 | CBOE VIX, index | 26.80 | 2026-11-26 | -1.49 | fred |
+
+## Collection
+
+| at (UTC) | source | status | fetched | kept | stored | detail |
+|---|---|---|---|---|---|---|
+| 17:34 | finbert_tone | ok | 16 | 0 | 0 | facts 13; scored 36 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
+| 17:34 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 17:34 | twse_openapi | ok | 8 | 0 | 0 | facts 5;  |
+| 17:34 | jin10_flash | degraded | 17 | 17 | 17 | facts 0; window not covered back to 2026-11-27 22:41Z; the oldest item read is 2 |
+| 17:34 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 17:34 | nst_business | failed | 0 | 0 | 0 | nst_business fetch failed: HTTP Error 403: Forbidden |
+| 17:34 | fmt_business | degraded | 50 | 50 | 50 | window overflow: all 50 dated items are newer than the window's start (2026-11-2 |
+| 17:34 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Press Metal, Genting, Maybank, Tenaga, Petronas Chemicals, IHH |
+| 17:34 | google_news | ok | 15 | 15 | 15 | read but empty: Press Metal, Maybank, Petronas Chemicals; named the company: 1 o |
+| 17:34 | gdelt | throttled | 5 | 4 | 4 | grouped 3 names per request; 2 requests (HTTP 429 on request 2: the rest of the  |
 
 ---
 

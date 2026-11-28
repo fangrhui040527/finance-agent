@@ -1,18 +1,109 @@
 {
-  "collection": [],
+  "collection": [
+    {
+      "at": "2026-11-28T17:34:54.226346+00:00",
+      "detail": "facts 13; scored 36 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 16,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-11-28T17:34:53.504228+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-11-28T17:34:53.502708+00:00",
+      "detail": "facts 5; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-11-28T17:34:51.851544+00:00",
+      "detail": "facts 0; window not covered back to 2026-11-27 22:41Z; the oldest item read is 2026-11-28 15:06Z, so 16.4h of the window was never served",
+      "fetched": 17,
+      "kept": 17,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 17
+    },
+    {
+      "at": "2026-11-28T17:34:50.816213+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-11-28T17:34:49.454754+00:00",
+      "detail": "nst_business fetch failed: HTTP Error 403: Forbidden",
+      "fetched": 0,
+      "kept": 0,
+      "source": "nst_business",
+      "status": "failed",
+      "stored": 0
+    },
+    {
+      "at": "2026-11-28T17:34:49.346992+00:00",
+      "detail": "window overflow: all 50 dated items are newer than the window's start (2026-11-27 19:00Z); the oldest is 2026-11-27 23:52Z, so 4.9h scrolled off unseen",
+      "fetched": 50,
+      "kept": 50,
+      "source": "fmt_business",
+      "status": "degraded",
+      "stored": 50
+    },
+    {
+      "at": "2026-11-28T17:34:48.682215+00:00",
+      "detail": "read but empty: Press Metal, Genting, Maybank, Tenaga, Petronas Chemicals, IHH",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-11-28T17:34:48.230957+00:00",
+      "detail": "read but empty: Press Metal, Maybank, Petronas Chemicals; named the company: 1 of 15 (lowest: Genting 0/2, Tenaga 0/12, IHH 1/1)",
+      "fetched": 15,
+      "kept": 15,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 15
+    },
+    {
+      "at": "2026-11-28T17:34:46.443289+00:00",
+      "detail": "grouped 3 names per request; 2 requests (HTTP 429 on request 2: the rest of the slot is deferred, not asked); read but empty: Press Metal, Genting, Maybank; failed: GDELT fetch failed: HTTP Error 429: Too Many Requests (Tenaga, Petronas Chemicals, IHH); named the company: 0 of 4 (lowest: Press Metal + Genting + Maybank 0/4)",
+      "fetched": 5,
+      "kept": 4,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 4
+    }
+  ],
   "counts": {
-    "articles": 46725,
+    "articles": 46811,
     "documents": 0,
-    "escalated": 6296,
+    "escalated": 6297,
     "events": 4433,
-    "failed_sweeps": 115,
-    "linked": 23112,
-    "observations": 8852,
+    "failed_sweeps": 116,
+    "linked": 23114,
+    "observations": 8870,
     "series": 31,
-    "sweeps": 1916
+    "sweeps": 1926
   },
   "day": "2026-11-28",
-  "generated_at": "2026-11-28 03:20 UTC",
+  "generated_at": "2026-11-28 17:39 UTC",
   "macro": [
     {
       "change": "0",
@@ -153,11 +244,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-27",
+          "known_at": "2026-11-28",
           "label": "FinBERT headline tone",
           "period_end": "2026-11-27",
           "source": "finbert_tone",
-          "value": "0.46"
+          "value": "0.47"
         }
       ],
       "stories": [
@@ -193,11 +284,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-27",
+          "known_at": "2026-11-28",
           "label": "FinBERT headline tone",
           "period_end": "2026-11-27",
           "source": "finbert_tone",
-          "value": "0.05"
+          "value": "0.15"
         }
       ],
       "stories": [
@@ -233,11 +324,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-27",
+          "known_at": "2026-11-28",
           "label": "FinBERT headline tone",
           "period_end": "2026-11-27",
           "source": "finbert_tone",
-          "value": "-0.21"
+          "value": "-0.18"
         }
       ],
       "stories": [],
@@ -246,18 +337,18 @@
     },
     {
       "earnings": [],
-      "escalated": 2,
+      "escalated": 3,
       "events": [],
       "instrument_id": "MYX:5225",
       "label": "IHH",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-27",
+          "known_at": "2026-11-28",
           "label": "FinBERT headline tone",
-          "period_end": "2026-11-27",
+          "period_end": "2026-11-28",
           "source": "finbert_tone",
-          "value": "0.67"
+          "value": "0.84"
         }
       ],
       "stories": [
@@ -272,6 +363,19 @@
           "published_at": "2026-11-27T15:59:59+00:00",
           "quality": 0.85,
           "title": "Bursa Malaysia climbs as upbeat regional sentiment lifts heavyweight stocks \u2014 Malay Mail",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQejZBZEdMMFh3bWhZY2E5eVQzS1hXMWtPNkN2U3FSV1doZjdzdG1TYTlyQkVHVUpXcXNLUHYwdlpMNkdaRlJfcVB6TTdvN3h2THp3Nk5EXzJ4bUxjdHpGT1I0MFY0VmMxNTNnRGpBVHlMLWVLWXpXcGp1SGxOaEx3RnRyZDg4LWpKUEF3UFZn?oc=5",
+          "domain": "penangtoday.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-11-28T03:52:49+00:00",
+          "quality": 0.65,
+          "title": "IHH Healthcare Q3 Net Profit Rises To RM679mil",
           "uncertainty": 0.0
         },
         {
@@ -316,9 +420,9 @@
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 4,
-        "polarity_mean": 0.5,
-        "sources": 4,
+        "n": 5,
+        "polarity_mean": 0.6,
+        "sources": 5,
         "uncertainty_mean": 0.0
       },
       "upcoming": []
@@ -332,11 +436,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-27",
+          "known_at": "2026-11-28",
           "label": "FinBERT headline tone",
-          "period_end": "2026-11-27",
+          "period_end": "2026-11-28",
           "source": "finbert_tone",
-          "value": "0.45"
+          "value": "0.29"
         }
       ],
       "stories": [
@@ -411,11 +515,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-27",
+          "known_at": "2026-11-28",
           "label": "FinBERT headline tone",
           "period_end": "2026-11-27",
           "source": "finbert_tone",
-          "value": "-0.40"
+          "value": "-0.41"
         }
       ],
       "stories": [],
