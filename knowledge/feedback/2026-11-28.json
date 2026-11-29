@@ -154,7 +154,7 @@
     ],
     "recovered_next_day": [
       "nst_business read at 11-29 17:53Z",
-      "gdelt ok at 11-29 22:41Z (127 stored), first full read since 11-15"
+      "gdelt ok at 11-29 22:41Z (127 stored)"
     ],
     "throttled": [
       "gdelt (11-28)"
