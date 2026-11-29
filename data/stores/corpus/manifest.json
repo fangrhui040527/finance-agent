@@ -8,25 +8,25 @@
   {
    "bytes": 16777216,
    "name": "part-000",
-   "sha256": "159654de933482b82bf45e07737e12aab9e3643bc1271c20aefedd2a3126959a"
+   "sha256": "b2b26982d35b73d393fda2f339a7fa1ed39aadb4ee01832a58c688e733022e9c"
   },
   {
    "bytes": 16777216,
    "name": "part-001",
-   "sha256": "9bb204126095b72324446f0df3136b3148329c9252cad1b2bc8faf1126a37acc"
+   "sha256": "826e232139c0a9af507502ceb8a9f6f78ff099421fe101ae6c366d0ca9fe3de5"
   },
   {
    "bytes": 3854336,
    "name": "part-002",
-   "sha256": "def43eb625658c944ea0942a690b82cc4c3ef62d7557619dff7757a9bcf8846d"
+   "sha256": "808ac2bebdf42de0c5947fda6354de7e0d4c3677c6d68766953b80928b01346f"
   }
  ],
  "rows": {
   "articles": 47008,
   "evidence_searches": 16,
-  "sweeps": 1935
+  "sweeps": 1941
  },
- "sha256": "75eaa01ce3b21a12f7e93caa762f4047447ad82fd859766050bd213a30baf04c",
+ "sha256": "9e1f3cd8bd0cf57d8accef350c6959866ba13712e468faac73f0f7b6c7ad6154",
  "tips": {
   "articles": {
    "columns": {
@@ -74,21 +74,21 @@
   },
   "sweeps": {
    "columns": {
-    "at": "bcab30db03b56163",
-    "detail": "db2934d800e9eb81",
+    "at": "a3a00e2ce8bc8180",
+    "detail": "a8b00e80ae474bfa",
     "duplicates": "5feceb66ffc86f38",
     "escalated": "5feceb66ffc86f38",
-    "fetched": "6b51d431df5d7f14",
+    "fetched": "4fef435542047269",
     "kept": "5feceb66ffc86f38",
-    "run_id": "e7f707b7bfe47b4b",
-    "since": "23224e5cc292ae99",
-    "slot": "d723b4470d3dd091",
-    "source": "3a2eb8bf50077831",
+    "run_id": "f48dfc56c1ecf060",
+    "since": "c6e555a721dd080d",
+    "slot": "abc95b719e8599d6",
+    "source": "3f05b03abfa4f4bd",
     "status": "c48b5b1a9776c846",
     "stored": "5feceb66ffc86f38",
     "unlinked": "5feceb66ffc86f38"
    },
-   "rowid": 1935
+   "rowid": 1941
   }
  },
  "triggers": [
