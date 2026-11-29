@@ -1,6 +1,96 @@
 {
   "collection": [
     {
+      "at": "2026-11-29T17:53:45.872014+00:00",
+      "detail": "facts 6; scored 5 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 8,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-11-29T17:53:45.413388+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-11-29T17:53:45.411356+00:00",
+      "detail": "facts 0; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-11-29T17:53:41.027805+00:00",
+      "detail": "facts 0; window not covered back to 2026-11-28 22:41Z; the oldest item read is 2026-11-29 16:07Z, so 17.4h of the window was never served",
+      "fetched": 14,
+      "kept": 14,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 14
+    },
+    {
+      "at": "2026-11-29T17:53:39.869362+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-11-29T17:53:38.288369+00:00",
+      "detail": "window overflow: all 150 dated items are newer than the window's start (2026-11-27 19:00Z); the oldest is 2026-11-28 14:46Z, so 19.8h scrolled off unseen; read 3 pages, the most this feed may; page 2 starts 4.5h before page 1 ends (2026-11-29 05:33Z under 2026-11-29 10:04Z): the items between were served by neither",
+      "fetched": 150,
+      "kept": 146,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 135
+    },
+    {
+      "at": "2026-11-29T17:53:33.346118+00:00",
+      "detail": "",
+      "fetched": 48,
+      "kept": 48,
+      "source": "fmt_business",
+      "status": "ok",
+      "stored": 47
+    },
+    {
+      "at": "2026-11-29T17:53:32.577417+00:00",
+      "detail": "read but empty: Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal, Genting",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-11-29T17:53:31.272990+00:00",
+      "detail": "read but empty: Petronas Chemicals, Press Metal; named the company: 3 of 9 (lowest: Genting 0/2, Tenaga 1/4, Maybank 1/2)",
+      "fetched": 9,
+      "kept": 9,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 7
+    },
+    {
+      "at": "2026-11-29T17:53:29.215271+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: IHH, Press Metal, Genting",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    },
+    {
       "at": "2026-11-29T05:49:28.402602+00:00",
       "detail": "facts 0; ",
       "fetched": 4454,
@@ -56,18 +146,18 @@
     }
   ],
   "counts": {
-    "articles": 47008,
+    "articles": 47211,
     "documents": 0,
-    "escalated": 6320,
+    "escalated": 6321,
     "events": 4433,
     "failed_sweeps": 116,
-    "linked": 23219,
-    "observations": 8955,
+    "linked": 23224,
+    "observations": 8961,
     "series": 31,
-    "sweeps": 1941
+    "sweeps": 1951
   },
   "day": "2026-11-29",
-  "generated_at": "2026-11-29 05:49 UTC",
+  "generated_at": "2026-11-29 17:54 UTC",
   "macro": [
     {
       "change": "0",
@@ -201,22 +291,42 @@
   "names": [
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 1,
       "events": [],
       "instrument_id": "MYX:1155",
       "label": "Maybank",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-28",
+          "known_at": "2026-11-29",
           "label": "FinBERT headline tone",
-          "period_end": "2026-11-27",
+          "period_end": "2026-11-28",
           "source": "finbert_tone",
-          "value": "0.47"
+          "value": "-0.86"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNHVjXzlpeC01dDFpZk1yYVdNZHBrSkJMRlUwakc4MEctUlllcklTLU9NT1A5ejd3dm56WnB6aVA1UktoNGVJMzFaYW55TWhzVDAxREdINDJHWW5qQmkyZU4zMmF5ZkpkUDRwU0Jkc0h1SVhuNVpVeTRJMjlOcERaZEpPYWJPaVFiUi0zeWZRUktmOXZjREdqalJ5OHdMbTRPdnlZdC1aQkVweGtVTDRTalBJNVZBMzNPUGhveERrQWFTU3QtN0o0TGhpaEduRGhiZ0VsNF94OTNoQm9OY054aUV4anExZw?oc=5",
+          "domain": "asgam.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-11-28T22:25:32+00:00",
+          "quality": 0.65,
+          "title": "Maybank cuts Genting Malaysia earnings forecasts after RWNYC staffing costs, lower RWG gaming sentiment weigh on Q3 EBITDA - IAG",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 1,
+        "polarity_mean": -1.0,
+        "sources": 1,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -228,15 +338,35 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-28",
+          "known_at": "2026-11-29",
           "label": "FinBERT headline tone",
-          "period_end": "2026-11-27",
+          "period_end": "2026-11-29",
           "source": "finbert_tone",
-          "value": "0.15"
+          "value": "0.14"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb1lsSldDbkU0NHR4NklPbmJvTHNrV241bVR4Nno5ZFpsT1F0Ykdmc2c4d1N4YUphU0lpQ0t3cVRlVE9CcGpzUWpwa29sUkRkc2lOZEZnZWpvRFNjTW9zWVJ5dkh5M21wYXRDQVR3dm5Zcmp1Z09zNEgxT3dVMjFLdkY4bmVBUXg4X2V5QXh3ZTY0YXh1UEZjTEk5UGd4dVVTYlFMdFJ5dmxSekxvNGxZdFZLbF90NjV5WGVmSVJpWEU0bU1vWnMyaWpEQ2tfam80M1NqRXU5ejJWbzRkLUVVeVROeERHLUVncVE?oc=5",
+          "domain": "3dprintingindustry.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-11-29T07:59:36+00:00",
+          "quality": 0.65,
+          "title": "TNB Remaco Reverse Engineers and 3D Prints Impeller with Meltio as Alternative to Two-Month Conventional Route",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 1,
+        "polarity_mean": 0.0,
+        "sources": 1,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -268,11 +398,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-28",
+          "known_at": "2026-11-29",
           "label": "FinBERT headline tone",
           "period_end": "2026-11-28",
           "source": "finbert_tone",
-          "value": "0.84"
+          "value": "0.91"
         }
       ],
       "stories": [],
@@ -288,11 +418,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-28",
+          "known_at": "2026-11-29",
           "label": "FinBERT headline tone",
           "period_end": "2026-11-28",
           "source": "finbert_tone",
-          "value": "0.29"
+          "value": "0.39"
         }
       ],
       "stories": [],
@@ -571,10 +701,10 @@
       ],
       "tone": {
         "intensity_max": 0.333,
-        "n": 38,
+        "n": 39,
         "polarity_mean": 0.0,
-        "sources": 22,
-        "uncertainty_mean": 0.053
+        "sources": 23,
+        "uncertainty_mean": 0.051
       },
       "upcoming": []
     },

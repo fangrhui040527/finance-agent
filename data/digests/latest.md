@@ -1,14 +1,18 @@
 # Digest 2026-11-29
 
-Generated 2026-11-29 05:49 UTC · slot `all` · 47008 articles in the corpus, 8955 observations, 4433 events in the fact book.
+Generated 2026-11-29 17:54 UTC · slot `all` · 47211 articles in the corpus, 8961 observations, 4433 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity -1.00, peak intensity 0.00, uncertainty 0.00 · 1 escalated
+- 2026-11-28 asgam.com — Maybank cuts Genting Malaysia earnings forecasts after RWNYC staffing costs, lower RWG gaming sentiment weigh on Q3 EBITDA - IAG [q 0.65, tone -1.0] ★
+- snapshot: FinBERT headline tone -0.86 (finbert_tone, 2026-11-29)
 
 ### Tenaga (MYX:5347)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-11-29 3dprintingindustry.com — TNB Remaco Reverse Engineers and 3D Prints Impeller with Meltio as Alternative to Two-Month Conventional Route [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.14 (finbert_tone, 2026-11-29)
 
 ### Petronas Chemicals (MYX:5183)
 - quiet: nothing collected for this name in the window
@@ -23,7 +27,7 @@ Generated 2026-11-29 05:49 UTC · slot `all` · 47008 articles in the corpus, 89
 - quiet: nothing collected for this name in the window
 
 ### NVIDIA (XNAS:NVDA)
-- tone: 38 stories from 22 sources, polarity +0.00, peak intensity 0.33, uncertainty 0.05 · 9 escalated
+- tone: 39 stories from 23 sources, polarity +0.00, peak intensity 0.33, uncertainty 0.05 · 9 escalated
 - 2026-11-28 finance.yahoo.com — Jensen Is Back: 5 AI Stocks Poised to Soar After Nvidia’s Shocking Reversal [q 1.00, tone +0.0] ★
 - 2026-11-28 www.thestreet.com — Nvidia's $950 billion comeback hides a 2028 retirement test [q 0.85, tone +0.0] ★
 - 2026-11-28 www.tikr.com — Satya Nadella: “If Amazon Doesn’t, Shop Will.” Shopify Just Gained 15% in a Week. Time to Buy? [q 0.85, tone +1.0] ★
@@ -80,6 +84,16 @@ Generated 2026-11-29 05:49 UTC · slot `all` · 47008 articles in the corpus, 89
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 17:53 | finbert_tone | ok | 8 | 0 | 0 | facts 6; scored 5 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.o |
+| 17:53 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 17:53 | twse_openapi | ok | 8 | 0 | 0 | facts 0;  |
+| 17:53 | jin10_flash | degraded | 14 | 14 | 14 | facts 0; window not covered back to 2026-11-28 22:41Z; the oldest item read is 2 |
+| 17:53 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 17:53 | nst_business | degraded | 150 | 146 | 135 | window overflow: all 150 dated items are newer than the window's start (2026-11- |
+| 17:53 | fmt_business | ok | 48 | 48 | 47 |  |
+| 17:53 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal, Genting |
+| 17:53 | google_news | ok | 9 | 9 | 7 | read but empty: Petronas Chemicals, Press Metal; named the company: 3 of 9 (lowe |
+| 17:53 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 | 05:49 | sec_xbrl | ok | 4454 | 0 | 0 | facts 0;  |
 | 05:49 | finmind | ok | 77 | 0 | 0 | facts 5;  |
 | 05:49 | twse_openapi | ok | 8 | 0 | 0 | facts 0;  |
