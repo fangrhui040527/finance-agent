@@ -1,25 +1,26 @@
 # Digest 2026-11-30
 
-Generated 2026-11-30 10:07 UTC · slot `all` · 47836 articles in the corpus, 9033 observations, 4433 events in the fact book.
+Generated 2026-11-30 22:39 UTC · slot `all` · 47851 articles in the corpus, 9033 observations, 4433 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- tone: 2 stories from 2 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- tone: 3 stories from 3 sources, polarity +0.33, peak intensity 0.00, uncertainty 0.08 · 1 escalated
+- 2026-12-01 (date only) www.bernama.com — BERNAMA - Bursa Malaysia Stays Higher At Midday [q 1.00, tone +1.0] ★
 - 2026-11-30 serrarigroup.com — Maybank Bitcoin Fund Signals Malaysia’s Digital Shift [q 0.65, tone +0.0]
 - 2026-11-30 app.dealroom.co — Maybank launches Bitcoin fund as Malaysia sees 18 new launches [q 0.65, tone +0.0]
 - snapshot: FinBERT headline tone 0.22 (finbert_tone, 2026-11-30)
 
 ### Tenaga (MYX:5347)
-- tone: 8 stories from 5 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
-- 2026-11-30 www.thestar.com.my — TNB to develop renewable energy capacity for Google [q 0.80, tone +0.0]
+- tone: 11 stories from 8 sources, polarity +0.18, peak intensity 0.00, uncertainty 0.02 · 3 escalated
+- 2026-12-01 (date only) www.bernama.com — BERNAMA - Bursa Malaysia Stays Higher At Midday [q 1.00, tone +1.0] ★
+- 2026-12-01 (date only) www.businesstoday.com.my — KLCI Closes November’s Final Session Just Shy Of 1,600 [q 1.00, tone +1.0] ★
+- 2026-12-01 (date only) www.thestar.com.my — TNB to develop renewable energy capacity for Google [q 1.00, tone +0.0] ★
+- 2026-12-01 (date only) rates.my — Most Active Stocks Malaysia Today (30 November 2026) [q 0.85, tone +0.0]
 - 2026-11-30 theedgemalaysia.com — Tenaga Nasional, Google explore clean energy, AI partnership [q 0.80, tone +0.0]
 - 2026-11-30 www.malaymail.com — TNB: Smart meters equipped with cybersecurity features to prevent tampering [q 0.80, tone +0.0]
 - 2026-11-30 theedgemalaysia.com — Venture Capital: TNB Aura eyes Malaysian deals with Jelawang-backed third fund [q 0.80, tone +0.0]
 - 2026-11-29 www.thestar.com.my — TNB’s regulated capex to pick up [q 0.80, tone +0.0]
-- 2026-11-29 theedgemalaysia.com — TNB and GSPARX expand green initiatives with McDonald’s Malaysia [q 0.80, tone +0.0]
-- 2026-11-30 www.renews.biz — TNB and Google forge clean energy alliance | Other News [q 0.65, tone +0.0]
-- 2026-11-30 www.moomoo.com — TNB, Google Explore Clean Energy Supply For Malaysia's Growing Data Centre Demand [q 0.65, tone +0.0]
 - snapshot: FinBERT headline tone 0.17 (finbert_tone, 2026-11-30)
 
 ### Petronas Chemicals (MYX:5183)
@@ -31,8 +32,8 @@ Generated 2026-11-30 10:07 UTC · slot `all` · 47836 articles in the corpus, 90
 - snapshot: FinBERT headline tone 0.06 (finbert_tone, 2026-11-30)
 
 ### Press Metal (MYX:8869)
-- tone: 1 stories from 1 sources, polarity +1.00, peak intensity 0.33, uncertainty 0.00 · 1 escalated
-- 2026-11-29 www.thestar.com.my — Press Metal on track for record 2026 earnings [q 0.80, tone +1.0] ★
+- tone: 1 stories from 1 sources, polarity +1.00, peak intensity 0.33, uncertainty 0.16 · 1 escalated
+- 2026-11-30 (date only) www.klsescreener.com — Press Metal on track for record 2026 earnings [q 0.85, tone +1.0] ★
 - snapshot: FinBERT headline tone 0.17 (finbert_tone, 2026-11-30)
 
 ### Genting (MYX:3182)

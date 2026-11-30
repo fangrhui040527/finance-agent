@@ -92,18 +92,18 @@
     }
   ],
   "counts": {
-    "articles": 47836,
+    "articles": 47851,
     "documents": 0,
-    "escalated": 6360,
+    "escalated": 6368,
     "events": 4433,
     "failed_sweeps": 116,
-    "linked": 23416,
+    "linked": 23427,
     "observations": 9033,
     "series": 31,
     "sweeps": 1970
   },
   "day": "2026-11-30",
-  "generated_at": "2026-11-30 10:07 UTC",
+  "generated_at": "2026-11-30 22:39 UTC",
   "macro": [
     {
       "change": "0",
@@ -237,7 +237,7 @@
   "names": [
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 1,
       "events": [],
       "instrument_id": "MYX:1155",
       "label": "Maybank",
@@ -252,6 +252,19 @@
         }
       ],
       "stories": [
+        {
+          "day": "2026-12-01",
+          "doc_id": "web_search:https://www.bernama.com/en/market/news.php?id=2641494",
+          "domain": "www.bernama.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-11-30T22:38:35.313469+00:00",
+          "quality": 1.0,
+          "title": "BERNAMA - Bursa Malaysia Stays Higher At Midday",
+          "uncertainty": 0.22727272727272727
+        },
         {
           "day": null,
           "doc_id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSWZ2MUVwWVJNb19Cd0dxZGhXVEJJSExIS09XaThXbUFvVUpjMjhRUW5NODNPUndEay1FcnNPSmZnUU1DM2cxTm5XY0J5TDZJY254WWZaNmwwTHpmS2tfWG8wM2xaa25POE5HN0N5TTk0cU9nb3pqaDhfcTUzMC1OaHdwMHA?oc=5",
@@ -281,16 +294,16 @@
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 2,
-        "polarity_mean": 0.0,
-        "sources": 2,
-        "uncertainty_mean": 0.0
+        "n": 3,
+        "polarity_mean": 0.333,
+        "sources": 3,
+        "uncertainty_mean": 0.076
       },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 3,
       "events": [],
       "instrument_id": "MYX:5347",
       "label": "Tenaga",
@@ -306,16 +319,55 @@
       ],
       "stories": [
         {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZjYwaUJLekh0dW8wcXN4VzRVWVVBNjc2UE13XzhCR1BvdjlibkhRNGtLbmRDOEcwcEdkaTkyaEI0eUhYT2ZIbmNiZ3JYUzE2M2xYZlJ3b2ZpYTV0NkNSYV9zU25zcF9fZ2w0NTAxVE5sbFVWUVBFbHpJRUozbElYdE8wZGQ1SW5KZEZOcUVaZE5xRGdPN1Z4V0d6ZUxVbFB4S21abng4Rk9LdWJlRWowWGt3?oc=5",
+          "day": "2026-12-01",
+          "doc_id": "web_search:https://www.bernama.com/en/market/news.php?id=2641494",
+          "domain": "www.bernama.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-11-30T22:38:35.313469+00:00",
+          "quality": 1.0,
+          "title": "BERNAMA - Bursa Malaysia Stays Higher At Midday",
+          "uncertainty": 0.22727272727272727
+        },
+        {
+          "day": "2026-12-01",
+          "doc_id": "web_search:https://www.businesstoday.com.my/2026/11/30/klci-closes-novembers-final-session-just-shy-of-1600/",
+          "domain": "www.businesstoday.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-11-30T22:38:35.313469+00:00",
+          "quality": 1.0,
+          "title": "KLCI Closes November\u2019s Final Session Just Shy Of 1,600",
+          "uncertainty": 0.0
+        },
+        {
+          "day": "2026-12-01",
+          "doc_id": "web_search:https://www.thestar.com.my/business/business-news/2026/11/30/tnb-to-develop-renewable-energy-capacity-for-google",
           "domain": "www.thestar.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-11-30T22:38:35.313469+00:00",
+          "quality": 1.0,
+          "title": "TNB to develop renewable energy capacity for Google",
+          "uncertainty": 0.0
+        },
+        {
+          "day": "2026-12-01",
+          "doc_id": "web_search:https://rates.my/trending-stocks",
+          "domain": "rates.my",
           "escalated": false,
           "intensity": 0.0,
           "kind": "",
           "polarity": 0.0,
-          "published_at": "2026-11-30T09:38:00+00:00",
-          "quality": 0.8,
-          "title": "TNB to develop renewable energy capacity for Google",
+          "published_at": "2026-11-30T22:38:35.313469+00:00",
+          "quality": 0.85,
+          "title": "Most Active Stocks Malaysia Today (30 November 2026)",
           "uncertainty": 0.0
         },
         {
@@ -369,53 +421,14 @@
           "quality": 0.8,
           "title": "TNB\u2019s regulated capex to pick up",
           "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTEd0UkExWEliekNxX3c1U0dnTjZuU0tKSEJ3UXZ2UWtxZ1JyVjN4NTh2WV9hNEFIU1JnUXRRWElsc29sYWk4cG5TY3lPcUlCV0VBQ0lGNTFLWXRfWWRxSURNMGowWXJkMXZrV2RIRHNuTTZkTWpORTdCTXlHSHg5eXpLZmFJTGtOWkxLeTRhUEp0MF9yNEt5aUQ2c3hQWm5IQk85blZPX1NIazM1Zmc?oc=5",
-          "domain": "theedgemalaysia.com",
-          "escalated": false,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-11-29T23:11:36+00:00",
-          "quality": 0.8,
-          "title": "TNB and GSPARX expand green initiatives with McDonald\u2019s Malaysia",
-          "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb25hckpZWEhrejJocW03OWpTOFpjMFl5MVpBUUF1Nk1tRzB5c1FMdDBnY0FmRkRTQzN5WlJzQURpSmpLdVdRSVhZdlJ5VjhEM3UwRVFpdWM2ZzMtN1JiVkpYRlF5TUhiZWtKcDk4U0ZGLS1VVFlVWkN6aUp3ekNZbWIzWQ?oc=5",
-          "domain": "www.renews.biz",
-          "escalated": false,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-11-30T08:22:36+00:00",
-          "quality": 0.65,
-          "title": "TNB and Google forge clean energy alliance | Other News",
-          "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUWwzS3F4bFJmdWtMcnpCbGlqVFZiN1J4Qk0tcXZHTk5pNThaNEMxdGxMSFBSWXNsc21QT0x0S0NvbDNjdWlEcVpEYWdPcm1tQlM4WFpndmNyRW5xU2RFd3ZQOWJmX0UyQzJhWDZwcUhwS2tSWEVxbmtzYjhxOU85amlwbE50N1dUNVdfV1lDczZRZ29iUldFT0VZOGxXVnpNcWcxdDhFN0w?oc=5",
-          "domain": "www.moomoo.com",
-          "escalated": false,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-11-30T07:25:00+00:00",
-          "quality": 0.65,
-          "title": "TNB, Google Explore Clean Energy Supply For Malaysia's Growing Data Centre Demand",
-          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 8,
-        "polarity_mean": 0.0,
-        "sources": 5,
-        "uncertainty_mean": 0.0
+        "n": 11,
+        "polarity_mean": 0.182,
+        "sources": 8,
+        "uncertainty_mean": 0.021
       },
       "upcoming": []
     },
@@ -497,17 +510,17 @@
       ],
       "stories": [
         {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPazZ3TUZEQlZsVEZtQXBvQjFNUEVURWpGX08ya2x5bFZ1ZmdlRW1zV2RkWV9XVE9zT2xvSFZhZzZfSVNTellEbU5lWEFJUjZOVW5BOW5BZFNUc0N0eU9pLURHbVpac2VmdVVSMWE3cHoxOXNRT1EwdUlfcFVJNDFDM29aYjFhcUVnNm9rM3E0MWxwYnZLNF9SM1hsbzBhS3Y3NEoyU2pwc2NoUQ?oc=5",
-          "domain": "www.thestar.com.my",
+          "day": "2026-11-30",
+          "doc_id": "web_search:https://www.klsescreener.com/v2/news/view/1837602/Press_Metal_on_track_for_record_2026_earnings&gsessionid=HQ0MQEyjz0VUFNlj8Uftf0ONoiYobvSLjiGT5pq3c9vmzW2IgOqFRA",
+          "domain": "www.klsescreener.com",
           "escalated": true,
           "intensity": 0.3333333333333333,
           "kind": "",
           "polarity": 1.0,
-          "published_at": "2026-11-29T23:50:52+00:00",
-          "quality": 0.8,
+          "published_at": "2026-11-30T15:59:59+00:00",
+          "quality": 0.85,
           "title": "Press Metal on track for record 2026 earnings",
-          "uncertainty": 0.0
+          "uncertainty": 0.1582278481012658
         }
       ],
       "tone": {
@@ -515,7 +528,7 @@
         "n": 1,
         "polarity_mean": 1.0,
         "sources": 1,
-        "uncertainty_mean": 0.0
+        "uncertainty_mean": 0.158
       },
       "upcoming": []
     },
