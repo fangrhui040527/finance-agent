@@ -1,18 +1,109 @@
 {
-  "collection": [],
+  "collection": [
+    {
+      "at": "2026-11-30T10:06:57.516228+00:00",
+      "detail": "facts 14; scored 17 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 14,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-11-30T10:06:56.941845+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-11-30T10:06:56.940508+00:00",
+      "detail": "facts 0; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-11-30T10:06:54.891245+00:00",
+      "detail": "facts 0; window not covered back to 2026-11-29 22:41Z; the oldest item read is 2026-11-30 09:58Z, so 11.3h of the window was never served",
+      "fetched": 15,
+      "kept": 14,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 13
+    },
+    {
+      "at": "2026-11-30T10:06:53.686171+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-11-30T10:06:52.769469+00:00",
+      "detail": "window overflow: all 150 dated items are newer than the window's start (2026-11-29 17:53Z); the oldest is 2026-11-29 22:23Z, so 4.5h scrolled off unseen; read 3 pages, the most this feed may; page 2 starts 2.6h before page 1 ends (2026-11-30 05:00Z under 2026-11-30 07:38Z): the items between were served by neither",
+      "fetched": 150,
+      "kept": 149,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 145
+    },
+    {
+      "at": "2026-11-30T10:06:48.740648+00:00",
+      "detail": "window overflow: all 50 dated items are newer than the window's start (2026-11-29 17:53Z); the oldest is 2026-11-29 21:17Z, so 3.4h scrolled off unseen",
+      "fetched": 50,
+      "kept": 50,
+      "source": "fmt_business",
+      "status": "degraded",
+      "stored": 49
+    },
+    {
+      "at": "2026-11-30T10:06:48.127419+00:00",
+      "detail": "read but empty: Press Metal, Genting, Maybank, Tenaga, Petronas Chemicals, IHH",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-11-30T10:06:46.838419+00:00",
+      "detail": "named the company: 16 of 39 (lowest: Petronas Chemicals 0/1, IHH 1/6, Press Metal 1/4)",
+      "fetched": 43,
+      "kept": 39,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 36
+    },
+    {
+      "at": "2026-11-30T10:06:45.044168+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: Tenaga, Petronas Chemicals, IHH",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    }
+  ],
   "counts": {
-    "articles": 47593,
+    "articles": 47836,
     "documents": 0,
-    "escalated": 6358,
+    "escalated": 6360,
     "events": 4433,
     "failed_sweeps": 116,
-    "linked": 23387,
-    "observations": 9019,
+    "linked": 23416,
+    "observations": 9033,
     "series": 31,
-    "sweeps": 1960
+    "sweeps": 1970
   },
   "day": "2026-11-30",
-  "generated_at": "2026-11-30 02:44 UTC",
+  "generated_at": "2026-11-30 10:07 UTC",
   "macro": [
     {
       "change": "0",
@@ -153,15 +244,48 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-29",
+          "known_at": "2026-11-30",
           "label": "FinBERT headline tone",
-          "period_end": "2026-11-28",
+          "period_end": "2026-11-30",
           "source": "finbert_tone",
-          "value": "-0.86"
+          "value": "0.22"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSWZ2MUVwWVJNb19Cd0dxZGhXVEJJSExIS09XaThXbUFvVUpjMjhRUW5NODNPUndEay1FcnNPSmZnUU1DM2cxTm5XY0J5TDZJY254WWZaNmwwTHpmS2tfWG8wM2xaa25POE5HN0N5TTk0cU9nb3pqaDhfcTUzMC1OaHdwMHA?oc=5",
+          "domain": "serrarigroup.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-11-30T07:39:06+00:00",
+          "quality": 0.65,
+          "title": "Maybank Bitcoin Fund Signals Malaysia\u2019s Digital Shift",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa3BSQkpnUVI0Q3JDRzBlVVhZX3NCeFBobW84RmgxZDMySFBBMzFtUmRRYUt6TzZQWDY4blZwcWRhblhwalJ6TUJHUGlveEJ4OE9Ec08wWHgxT3o4T0ZpYW1ROHNuYlVSRXh2NTBSVWVnNC1LYXVFdFZNVGZZOHd4OEhwbmhLUkNCQTVPdkVSZ2hSWncxb2F4NUJsWTY?oc=5",
+          "domain": "app.dealroom.co",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-11-30T04:41:06+00:00",
+          "quality": 0.65,
+          "title": "Maybank launches Bitcoin fund as Malaysia sees 18 new launches",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 2,
+        "polarity_mean": 0.0,
+        "sources": 2,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -173,15 +297,126 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-29",
+          "known_at": "2026-11-30",
           "label": "FinBERT headline tone",
-          "period_end": "2026-11-29",
+          "period_end": "2026-11-30",
           "source": "finbert_tone",
-          "value": "0.14"
+          "value": "0.17"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZjYwaUJLekh0dW8wcXN4VzRVWVVBNjc2UE13XzhCR1BvdjlibkhRNGtLbmRDOEcwcEdkaTkyaEI0eUhYT2ZIbmNiZ3JYUzE2M2xYZlJ3b2ZpYTV0NkNSYV9zU25zcF9fZ2w0NTAxVE5sbFVWUVBFbHpJRUozbElYdE8wZGQ1SW5KZEZOcUVaZE5xRGdPN1Z4V0d6ZUxVbFB4S21abng4Rk9LdWJlRWowWGt3?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-11-30T09:38:00+00:00",
+          "quality": 0.8,
+          "title": "TNB to develop renewable energy capacity for Google",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrcFZHdmZIR1RyRG9RZUxUckF0RUMwLVdERkVLc05BaV9KaVJ5NDI3VkhvZFZ3ZDIzM3RXdlFXWG5BS3Z5MS14Y19ZeUNDZUNP?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-11-30T08:31:50+00:00",
+          "quality": 0.8,
+          "title": "Tenaga Nasional, Google explore clean energy, AI partnership",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQk1Kb2VmeWxScnp4blFxVWp3TjVMNUFSS09TNW1Va24zSy14S0VSX04zVjd4ZTF4X3NBVDJBSk9CMmlRMGpvV3QxejBKMFFOVHFnVHlTVTVFR0NBZ0h6RXlST2NaMWtFTW1wQ0x5SnVsc3JOZ0lfaEppR1hMR0hGOTJTbU85dThpMDZoWnFTSmVRRy1DWmYwb2tTMkpGTnRNUWxJaXdreVRPUkJCdTZsWUl2S2ZQZlpzSUxMOUM2LVVuQTFObk1iR1l6a3TSAdIBQVVfeXFMT0xFYjluNDRxTHlIZGpCcE8wZmNNLW5nVWhZbWR5U2VwNmpwWTR4bjREUzRwS190X2NQeHI4WkNrLVRjQUozM1F1dmY4bVIzYlFVWFAtUkhuYy1xT0JpVTk1V3EtbHFKY2FTUHBwbVZodHlMLTRKNTNKN3BMUTAzbDlOTDRwREpjNEw0WGdpQTdkRkNvX2N5bWI0NVlFU0p6XzhRV0JMTW5KLUV0YjZLckxOVnZMMGNsRGdDa0N3QVlqXzJJaGRXQnVKcjAyU29mSUpn?oc=5",
+          "domain": "www.malaymail.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-11-30T04:03:31+00:00",
+          "quality": 0.8,
+          "title": "TNB: Smart meters equipped with cybersecurity features to prevent tampering",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qZ1QzdEpEa3p5MVJGR0VhVjY3ZnJLX3NpamphU1JqUkt4bTRVOVJFbGcxRHJyNnd0b0I2dWJkeWpiVndYeTlvdkYwamVhRU5D?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-11-30T03:30:00+00:00",
+          "quality": 0.8,
+          "title": "Venture Capital: TNB Aura eyes Malaysian deals with Jelawang-backed third fund",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRTZBM2huYmlBUHlubnl3bXd4dklwRzlFN3dfb1pNX0gxRFkyMlhkX2xmS09QN2NqbTk4ekM2N29LTzBqNHZiOTBuZ2ZPdmd1LU1JMV9DaXBkNXZpNWlKRWRkaUZTaENoU2Q4ZmZ4TFJZYURWSm9seC1qR1RaS2FJNHFrb25VY3hOUXVaV3J2ZERfUFQzcUVj?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-11-29T23:50:52+00:00",
+          "quality": 0.8,
+          "title": "TNB\u2019s regulated capex to pick up",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTEd0UkExWEliekNxX3c1U0dnTjZuU0tKSEJ3UXZ2UWtxZ1JyVjN4NTh2WV9hNEFIU1JnUXRRWElsc29sYWk4cG5TY3lPcUlCV0VBQ0lGNTFLWXRfWWRxSURNMGowWXJkMXZrV2RIRHNuTTZkTWpORTdCTXlHSHg5eXpLZmFJTGtOWkxLeTRhUEp0MF9yNEt5aUQ2c3hQWm5IQk85blZPX1NIazM1Zmc?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-11-29T23:11:36+00:00",
+          "quality": 0.8,
+          "title": "TNB and GSPARX expand green initiatives with McDonald\u2019s Malaysia",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb25hckpZWEhrejJocW03OWpTOFpjMFl5MVpBUUF1Nk1tRzB5c1FMdDBnY0FmRkRTQzN5WlJzQURpSmpLdVdRSVhZdlJ5VjhEM3UwRVFpdWM2ZzMtN1JiVkpYRlF5TUhiZWtKcDk4U0ZGLS1VVFlVWkN6aUp3ekNZbWIzWQ?oc=5",
+          "domain": "www.renews.biz",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-11-30T08:22:36+00:00",
+          "quality": 0.65,
+          "title": "TNB and Google forge clean energy alliance | Other News",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUWwzS3F4bFJmdWtMcnpCbGlqVFZiN1J4Qk0tcXZHTk5pNThaNEMxdGxMSFBSWXNsc21QT0x0S0NvbDNjdWlEcVpEYWdPcm1tQlM4WFpndmNyRW5xU2RFd3ZQOWJmX0UyQzJhWDZwcUhwS2tSWEVxbmtzYjhxOU85amlwbE50N1dUNVdfV1lDczZRZ29iUldFT0VZOGxXVnpNcWcxdDhFN0w?oc=5",
+          "domain": "www.moomoo.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-11-30T07:25:00+00:00",
+          "quality": 0.65,
+          "title": "TNB, Google Explore Clean Energy Supply For Malaysia's Growing Data Centre Demand",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 8,
+        "polarity_mean": 0.0,
+        "sources": 5,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -213,55 +448,141 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-29",
+          "known_at": "2026-11-30",
           "label": "FinBERT headline tone",
-          "period_end": "2026-11-28",
+          "period_end": "2026-11-30",
           "source": "finbert_tone",
-          "value": "0.91"
+          "value": "0.06"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOWjJmRF90RUstY05nbmRSSXRiSDVZdjZjVW45N0ZVQWxIYTNVX29OYVR4R1RzbUNLcm1nWG95SEpqQ0EwQXhlWDVzbl9pTWJtOU1sVWxTRGFHUm4yUEFSUWppM05RYk12VlhBTG5xM1d0OXQ5UC1GV1ByUlY3eWFoeGEzakdOTU5ETE94MHNxMUMyZWlkaWJFOS1nM1hKa2h6M2xsMlV3NEd3MVQ5ZkhxVDdyNVNUNmVYWjBqV1kydUNwczJGVzdGQk9WWmlrbndETFBla1BoN1lNajJvVnpuMGxjcFAyekdPWS1lU25XYTZXZFgzcnBZd2hhTk05SUNrR0Eta2xrYmUyUkdkbHhxY1dYRzdkNElneEc1UmxmYzNDeFhabmZn?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-11-30T00:33:00+00:00",
+          "quality": 0.8,
+          "title": "Trading ideas: Reservoir Link, AirAsia, Bintulu, Allianz, IHH, Malakoff, RHB, Axiata, PetDag, Farm Fresh, Exsim, D&O, Hibiscus, Vestland, TIME, OSK, Spritzer",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 1,
+        "polarity_mean": 0.0,
+        "sources": 1,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 1,
       "events": [],
       "instrument_id": "MYX:8869",
       "label": "Press Metal",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-29",
+          "known_at": "2026-11-30",
           "label": "FinBERT headline tone",
-          "period_end": "2026-11-28",
+          "period_end": "2026-11-29",
           "source": "finbert_tone",
-          "value": "0.39"
+          "value": "0.17"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPazZ3TUZEQlZsVEZtQXBvQjFNUEVURWpGX08ya2x5bFZ1ZmdlRW1zV2RkWV9XVE9zT2xvSFZhZzZfSVNTellEbU5lWEFJUjZOVW5BOW5BZFNUc0N0eU9pLURHbVpac2VmdVVSMWE3cHoxOXNRT1EwdUlfcFVJNDFDM29aYjFhcUVnNm9rM3E0MWxwYnZLNF9SM1hsbzBhS3Y3NEoyU2pwc2NoUQ?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": true,
+          "intensity": 0.3333333333333333,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-11-29T23:50:52+00:00",
+          "quality": 0.8,
+          "title": "Press Metal on track for record 2026 earnings",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.333,
+        "n": 1,
+        "polarity_mean": 1.0,
+        "sources": 1,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 1,
       "events": [],
       "instrument_id": "MYX:3182",
       "label": "Genting",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-28",
+          "known_at": "2026-11-30",
           "label": "FinBERT headline tone",
-          "period_end": "2026-11-27",
+          "period_end": "2026-11-30",
           "source": "finbert_tone",
-          "value": "-0.41"
+          "value": "-0.66"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSC1mV2ZfdzFZQ3E2Wng0STZ1SmJKOW1WN0NiZzNybkNYZ1VRaHBBTy01dVN2ZjJmenRTcE4wUEdGSjZjR0UxUXIwWWhGdjh1bVFlcVZqcmVlcElXYlpaa2Y5cklyVGlxTEgwY1F0dFFtdjlHRVItODVRSzlSamZLQ1Zpa3pHRzRYcHRXMzR3QTFwRlN6bXI5MG02Sjd5Rk1uVWNSMHB4R0pMUjFyZ0xkSGo1a3QxX0ZSbU1reE1iV1NCM3A0LXoyaXVvQk52bzc3bXlSaDdTUGFnV3NzdXY2SGFTbVVlLUNXalpJMnlkSXNidWZPcE1sbw?oc=5",
+          "domain": "e.vnexpress.net",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-11-30T00:05:23+00:00",
+          "quality": 0.65,
+          "title": "Shares of Malaysian tycoon Lim Kok Thay's Genting tumble to near 20-year low after second quarterly loss",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50QnMxVnpudnphaGs0U0ptRElEUFRqbS0xVVJqdkJ3dm9WZ1lvcEpocWdlZ2paeTEtYXRERERfcVJUQm1hNTNwTEpTTmpTM29GbmZmaHl3Q001N1JmdGtXWkJqS2UyUUtf?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-11-30T09:20:23+00:00",
+          "quality": 0.8,
+          "title": "E5: Genting group succeeds in halting GM Aero Support's Sky City project",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWmZNQlVCOTFQei1nZ0lSeHlHRkJGbzE2NmFndm03OE11UHJTdXdrNnB6OFlhZW0yMlVqQnVtN1prcGV6dVRIWUhXSkJFbXdKOWJJS1Z3WFJvNnhHQXFYVGE4dnNNYlZTUEZqS3Q2WkZaQUpKWE1ka3pORjFFM2xubHlXQk13MkRWTDd5dll1WWlSajc4LU5mS1lQS0FtUTRIdW5sWExGMWdBZE9TZURMRzNB?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-11-29T23:36:51+00:00",
+          "quality": 0.8,
+          "title": "F1 Grand Prix poised to lift Genting\u2019s US operations",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 3,
+        "polarity_mean": -0.333,
+        "sources": 3,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -516,10 +837,10 @@
       ],
       "tone": {
         "intensity_max": 0.333,
-        "n": 69,
-        "polarity_mean": -0.029,
-        "sources": 36,
-        "uncertainty_mean": 0.07
+        "n": 74,
+        "polarity_mean": -0.027,
+        "sources": 38,
+        "uncertainty_mean": 0.065
       },
       "upcoming": []
     },
@@ -981,6 +1302,19 @@
         },
         {
           "day": null,
+          "doc_id": "https://www.nst.com.my/property/2026/11/1589016/european-opposition-mounts-ai-data-centre-boom",
+          "domain": "www.nst.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-11-30T04:18:47+00:00",
+          "quality": 1.0,
+          "title": "European opposition mounts to AI data centre boom",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
           "doc_id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQWFJd3hGSlp5YnRSeEhtQ2ZxMDlvc1FkN01BY3VnVnI4UnRYdGNpcThjWks0UFhxazA1cnd2X1pkRUVmOTZjb2QyNGtLRlE3VWtTQmJrYjFSYUpLd2Q1LVVydE5BZVh5REVLQzJmY1FUTGxscWlUOGJWZ3dxRzI0WXdrQUU3TWJtbXNTX3NpaE9WMEh0VEpNR2Y1aldIRHhmdHVDcGxKWjNVanBIcVZCTmlR?oc=5",
           "domain": "seekingalpha.com",
           "escalated": false,
@@ -1017,26 +1351,13 @@
           "quality": 0.65,
           "title": "Substack reportedly ended Microsoft acquisition talks. Beehiiv called in a banker \u00b7 Digg",
           "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQUVRb0txQ1Ewb0R5N1E3WjNjbWtadUtVZEhZNmpfYzAtNXdaT3ZuYTR3eVF5M1hUR0tXdEkxMnpIZjlfZmhkM0piSjBxTThNMU1vQzdmTDkzR3VaMExrYXlGM0dBSzk3SVB4dXMtVEM0eDdvNHdiSEhPUmtld3Jpd2YyMWhVZw?oc=5",
-          "domain": "pluang.com",
-          "escalated": false,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-11-29T18:46:55+00:00",
-          "quality": 0.65,
-          "title": "Point72 boosts Microsoft stake to over 2 millio...",
-          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 12,
+        "n": 13,
         "polarity_mean": 0.0,
-        "sources": 10,
+        "sources": 11,
         "uncertainty_mean": 0.0
       },
       "upcoming": []

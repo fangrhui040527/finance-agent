@@ -1,29 +1,49 @@
 # Digest 2026-11-30
 
-Generated 2026-11-30 02:44 UTC · slot `all` · 47593 articles in the corpus, 9019 observations, 4433 events in the fact book.
+Generated 2026-11-30 10:07 UTC · slot `all` · 47836 articles in the corpus, 9033 observations, 4433 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- quiet: nothing collected for this name in the window
+- tone: 2 stories from 2 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-11-30 serrarigroup.com — Maybank Bitcoin Fund Signals Malaysia’s Digital Shift [q 0.65, tone +0.0]
+- 2026-11-30 app.dealroom.co — Maybank launches Bitcoin fund as Malaysia sees 18 new launches [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.22 (finbert_tone, 2026-11-30)
 
 ### Tenaga (MYX:5347)
-- quiet: nothing collected for this name in the window
+- tone: 8 stories from 5 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-11-30 www.thestar.com.my — TNB to develop renewable energy capacity for Google [q 0.80, tone +0.0]
+- 2026-11-30 theedgemalaysia.com — Tenaga Nasional, Google explore clean energy, AI partnership [q 0.80, tone +0.0]
+- 2026-11-30 www.malaymail.com — TNB: Smart meters equipped with cybersecurity features to prevent tampering [q 0.80, tone +0.0]
+- 2026-11-30 theedgemalaysia.com — Venture Capital: TNB Aura eyes Malaysian deals with Jelawang-backed third fund [q 0.80, tone +0.0]
+- 2026-11-29 www.thestar.com.my — TNB’s regulated capex to pick up [q 0.80, tone +0.0]
+- 2026-11-29 theedgemalaysia.com — TNB and GSPARX expand green initiatives with McDonald’s Malaysia [q 0.80, tone +0.0]
+- 2026-11-30 www.renews.biz — TNB and Google forge clean energy alliance | Other News [q 0.65, tone +0.0]
+- 2026-11-30 www.moomoo.com — TNB, Google Explore Clean Energy Supply For Malaysia's Growing Data Centre Demand [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.17 (finbert_tone, 2026-11-30)
 
 ### Petronas Chemicals (MYX:5183)
 - quiet: nothing collected for this name in the window
 
 ### IHH (MYX:5225)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-11-30 www.thestar.com.my — Trading ideas: Reservoir Link, AirAsia, Bintulu, Allianz, IHH, Malakoff, RHB, Axiata, PetDag, Farm Fresh, Exsim, D&O, Hibiscus, Vestland, TIME, OSK, Spritzer [q 0.80, tone +0.0]
+- snapshot: FinBERT headline tone 0.06 (finbert_tone, 2026-11-30)
 
 ### Press Metal (MYX:8869)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +1.00, peak intensity 0.33, uncertainty 0.00 · 1 escalated
+- 2026-11-29 www.thestar.com.my — Press Metal on track for record 2026 earnings [q 0.80, tone +1.0] ★
+- snapshot: FinBERT headline tone 0.17 (finbert_tone, 2026-11-30)
 
 ### Genting (MYX:3182)
-- quiet: nothing collected for this name in the window
+- tone: 3 stories from 3 sources, polarity -0.33, peak intensity 0.00, uncertainty 0.00 · 1 escalated
+- 2026-11-30 e.vnexpress.net — Shares of Malaysian tycoon Lim Kok Thay's Genting tumble to near 20-year low after second quarterly loss [q 0.65, tone -1.0] ★
+- 2026-11-30 theedgemalaysia.com — E5: Genting group succeeds in halting GM Aero Support's Sky City project [q 0.80, tone +0.0]
+- 2026-11-29 www.thestar.com.my — F1 Grand Prix poised to lift Genting’s US operations [q 0.80, tone +0.0]
+- snapshot: FinBERT headline tone -0.66 (finbert_tone, 2026-11-30)
 
 ### NVIDIA (XNAS:NVDA)
-- tone: 69 stories from 36 sources, polarity -0.03, peak intensity 0.33, uncertainty 0.07 · 12 escalated
+- tone: 74 stories from 38 sources, polarity -0.03, peak intensity 0.33, uncertainty 0.07 · 12 escalated
 - 2026-11-29 Yahoo — Jobs Report, Huang’s Testimony, Salesforce Earnings, and More to Watch This Week [q 0.85, tone +0.0] ★
 - 2026-11-29 Yahoo — Arm Is Down 25% in a Month, but Rene Haas Calls $2 Billion in Chip Sales “Now Very Achievable” [q 0.85, tone -1.0] ★
 - 2026-11-29 Yahoo — Nomura Lifts Its 2027 Nvidia Rack Forecast to 75,000, Mostly on SpaceX. Can SpaceX Pay for 10 More Gigawatts? [q 0.85, tone +0.0] ★
@@ -47,15 +67,15 @@ Generated 2026-11-30 02:44 UTC · slot `all` · 47593 articles in the corpus, 90
 - snapshot: P/E (ttm) 39.42 (finnhub, 2026-11-29) · P/B 44.06 (finnhub, 2026-11-29) · EPS (ttm) 8.97 (finnhub, 2026-11-29) · dividend yield 0.51 (finnhub, 2026-11-29) · beta 1.06 (finnhub, 2026-11-29) · 52w high 360.83 (finnhub, 2026-11-29) · 52w low 243.42 (finnhub, 2026-11-29) · target (consensus) 341.03 (fmp, 2026-11-29) · analysts: buy 19 (finnhub, 2026-11-02) · analysts: hold 15 (finnhub, 2026-11-02) · analysts: sell 3 (finnhub, 2026-11-02) · vendor sentiment -0.23 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.16 (marketaux_news, 2026-11-29) · FinBERT headline tone -0.05 (finbert_tone, 2026-11-29) · revenue (last quarter) 114.48bn (sec_xbrl, 2026-11-03) · net income (last quarter) 30.71bn (sec_xbrl, 2026-11-03) · last EPS surprise % 3.64 (finnhub, 2026-11-08)
 
 ### Microsoft (XNAS:MSFT)
-- tone: 12 stories from 10 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 4 escalated
+- tone: 13 stories from 11 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 4 escalated
 - 2026-11-29 finance.yahoo.com — Microsoft (MSFT) Drawn Into US Air Force Cloud One Breach Questions [q 1.00, tone -1.0] ★
 - 2026-11-29 finance.yahoo.com — Billionaire Steve Cohen’s Point72 Grew Its Microsoft Stake From 31,522 Shares to 2.06 Million [q 0.80, tone +1.0] ★
 - 2026-11-29 www.thestreet.com — Apple, Microsoft, and Google share their best Cyber Monday deals [q 0.65, tone -1.0] ★
 - 2026-11-29 pluang.com — Microsoft's 12% stock drop seen as buying chance amid strong Q1 growth and Azure expansion [q 0.65, tone +1.0] ★
+- 2026-11-30 www.nst.com.my — European opposition mounts to AI data centre boom [q 1.00, tone +0.0]
 - 2026-11-29 seekingalpha.com — Microsoft: The CapEx Is Turning Into $196 Billion Of Cash From Operations [q 0.80, tone +0.0]
 - 2026-11-29 bgr.com — Why Was Microsoft Zune Discontinued? [q 0.65, tone +0.0]
 - 2026-11-29 digg.com — Substack reportedly ended Microsoft acquisition talks. Beehiiv called in a banker · Digg [q 0.65, tone +0.0]
-- 2026-11-29 pluang.com — Point72 boosts Microsoft stake to over 2 millio... [q 0.65, tone +0.0]
 - snapshot: P/E (ttm) 25.66 (finnhub, 2026-11-29) · P/B 6.26 (finnhub, 2026-11-29) · EPS (ttm) 19.15 (finnhub, 2026-11-29) · dividend yield 0.79 (finnhub, 2026-11-29) · beta 1.07 (finnhub, 2026-11-29) · 52w high 559.15 (finnhub, 2026-11-29) · 52w low 349.20 (finnhub, 2026-11-29) · target (consensus) 617.36 (fmp, 2026-11-29) · analysts: buy 40 (finnhub, 2026-11-02) · analysts: hold 3 (finnhub, 2026-11-02) · analysts: sell 0 (finnhub, 2026-11-02) · vendor sentiment 0.29 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.62 (marketaux_news, 2026-11-29) · FinBERT headline tone 0.13 (finbert_tone, 2026-11-29) · revenue (last quarter) 92.28bn (sec_xbrl, 2026-10-28) · net income (last quarter) 36.63bn (sec_xbrl, 2026-10-28) · last EPS surprise % 1.53 (finnhub, 2026-10-28)
 
 ## Macro
@@ -78,6 +98,21 @@ Generated 2026-11-30 02:44 UTC · slot `all` · 47593 articles in the corpus, 90
 | 10y minus 2y Treasury spread, % | 0.24 | 2026-11-25 | -0.04 | fred |
 | US unemployment rate, % | 4.10 | 2026-10-01 | -0.1 | fred |
 | CBOE VIX, index | 26.80 | 2026-11-26 | -1.49 | fred |
+
+## Collection
+
+| at (UTC) | source | status | fetched | kept | stored | detail |
+|---|---|---|---|---|---|---|
+| 10:06 | finbert_tone | ok | 14 | 0 | 0 | facts 14; scored 17 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
+| 10:06 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 10:06 | twse_openapi | ok | 8 | 0 | 0 | facts 0;  |
+| 10:06 | jin10_flash | degraded | 15 | 14 | 13 | facts 0; window not covered back to 2026-11-29 22:41Z; the oldest item read is 2 |
+| 10:06 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 10:06 | nst_business | degraded | 150 | 149 | 145 | window overflow: all 150 dated items are newer than the window's start (2026-11- |
+| 10:06 | fmt_business | degraded | 50 | 50 | 49 | window overflow: all 50 dated items are newer than the window's start (2026-11-2 |
+| 10:06 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Press Metal, Genting, Maybank, Tenaga, Petronas Chemicals, IHH |
+| 10:06 | google_news | ok | 43 | 39 | 36 | named the company: 16 of 39 (lowest: Petronas Chemicals 0/1, IHH 1/6, Press Meta |
+| 10:06 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 
 ---
 
