@@ -1,6 +1,87 @@
 {
   "collection": [
     {
+      "at": "2026-12-01T22:45:21.824233+00:00",
+      "detail": "facts 11; scored 427 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 12,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-01T22:45:19.058224+00:00",
+      "detail": "skipped: every asked name was refused: outside the plan or over today's credits (XNAS:MSFT, XNAS:NVDA)",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-01T22:45:18.552852+00:00",
+      "detail": "facts 0; ",
+      "fetched": 0,
+      "kept": 0,
+      "source": "jin10_flash",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-01T22:45:17.366257+00:00",
+      "detail": "facts 8; XNAS:NVDA: 2026-12-01 not aggregated - 8 full pages ended part-way through that day",
+      "fetched": 29,
+      "kept": 29,
+      "source": "marketaux_news",
+      "status": "ok",
+      "stored": 27
+    },
+    {
+      "at": "2026-12-01T22:45:05.979787+00:00",
+      "detail": "facts 39; ",
+      "fetched": 321,
+      "kept": 285,
+      "source": "finnhub",
+      "status": "ok",
+      "stored": 233
+    },
+    {
+      "at": "2026-12-01T22:45:00.579796+00:00",
+      "detail": "facts 1; ",
+      "fetched": 1,
+      "kept": 0,
+      "source": "edgar",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-01T22:45:00.416031+00:00",
+      "detail": "named the company: 28 of 56 (lowest: Microsoft 5/20, Apple 11/18, NVIDIA 12/18)",
+      "fetched": 56,
+      "kept": 56,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 48
+    },
+    {
+      "at": "2026-12-01T22:44:59.602916+00:00",
+      "detail": "no name could be read (3 failed, 0 not reached). First: google_news:US fetch failed: HTTP Error 503: Service Unavailable",
+      "fetched": 0,
+      "kept": 0,
+      "source": "google_news",
+      "status": "failed",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-01T22:43:45.208085+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked)",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    },
+    {
       "at": "2026-12-01T22:42:52.648985+00:00",
       "detail": "dbnomics fetch failed: The read operation timed out",
       "fetched": 0,
@@ -128,18 +209,18 @@
     }
   ],
   "counts": {
-    "articles": 48525,
+    "articles": 48848,
     "documents": 0,
-    "escalated": 6452,
-    "events": 4435,
-    "failed_sweeps": 118,
-    "linked": 23714,
-    "observations": 9139,
+    "escalated": 6518,
+    "events": 4436,
+    "failed_sweeps": 119,
+    "linked": 23911,
+    "observations": 9197,
     "series": 31,
-    "sweeps": 1997
+    "sweeps": 2006
   },
   "day": "2026-12-01",
-  "generated_at": "2026-12-01 22:42 UTC",
+  "generated_at": "2026-12-01 22:50 UTC",
   "macro": [
     {
       "change": "-0.08",
@@ -341,6 +422,19 @@
           "uncertainty": 0.0
         },
         {
+          "day": "2026-12-01",
+          "doc_id": "web_search:https://bernama.com/en/market/news.php?id=2641676",
+          "domain": "bernama.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-01T15:59:59+00:00",
+          "quality": 1.0,
+          "title": "BERNAMA - Bursa Malaysia Ends At Intraday High As Late Buying Lifts Banking, Utility Stocks",
+          "uncertainty": 0.0
+        },
+        {
           "day": null,
           "doc_id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWXdPdzY4OUlBajQtdldOLTY4RlExTGlrenJ2ZzBSN3ZuLUJuSHlwZHllMi1RQXY4elp1a3UxcENfdENUWmZMYUNJWV9YczlYOWxYajU1ZmRoU3JJVVpUOW1Jam1aam5CMUVkaDVVcGNzTGVGek9nOGxoVUtzSWxGeVVHQWcyZzN0VFFHQU1mTDFObm5qYVh6YlBQS2FJc1ZrRUVhMG8tV2lyXzBHS1pid3Fn?oc=5",
           "domain": "www.thestar.com.my",
@@ -369,16 +463,16 @@
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 6,
-        "polarity_mean": 0.667,
-        "sources": 6,
-        "uncertainty_mean": 0.038
+        "n": 7,
+        "polarity_mean": 0.571,
+        "sources": 7,
+        "uncertainty_mean": 0.032
       },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 4,
+      "escalated": 5,
       "events": [],
       "instrument_id": "MYX:5347",
       "label": "Tenaga",
@@ -433,6 +527,19 @@
           "uncertainty": 0.0
         },
         {
+          "day": "2026-12-02",
+          "doc_id": "web_search:https://thelibraryestate.com/malaysia-markets-pre-market-briefing-klci-closes-above-1600-on-late-bank-and-utility-buying-dec-1-2026/",
+          "domain": "thelibraryestate.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-01T22:49:52.306733+00:00",
+          "quality": 0.85,
+          "title": "Malaysia Markets \u2014 Pre-Market Briefing: KLCI Closes Above 1,600 on Late Bank and Utility Buying (Dec 1, 2026) - The Library",
+          "uncertainty": 0.0
+        },
+        {
           "day": null,
           "doc_id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUXJTVXAxYlpwWW1zQXh5ZEtXYV9LSXllNTVXbjBrVWVrb29UbURzWkZQbzNHaHNZODc5dlFnc1psTjcxZnJsWlZxVThLY0FPSU9OMU4tU0lxbGlCYnlYeVRIWDUxMWM5aEZ0THgzYUlMaEExQmZjMGlvZmcwSFFNWXg2bWVPMlBYY01RZERUaVhKSS1BeTBwY2dmZVE4a3ppRU9GRXBVQ1Q?oc=5",
           "domain": "www.klsescreener.com",
@@ -443,6 +550,19 @@
           "published_at": "2026-12-01T04:07:32+00:00",
           "quality": 0.65,
           "title": "TNB growth outlook remains bright on data centre demand",
+          "uncertainty": 0.0
+        },
+        {
+          "day": "2026-12-01",
+          "doc_id": "web_search:https://bernama.com/en/market/news.php?id=2641676",
+          "domain": "bernama.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-01T15:59:59+00:00",
+          "quality": 1.0,
+          "title": "BERNAMA - Bursa Malaysia Ends At Intraday High As Late Buying Lifts Banking, Utility Stocks",
           "uncertainty": 0.0
         },
         {
@@ -470,46 +590,20 @@
           "quality": 0.85,
           "title": "Most Active Stocks Malaysia Today (30 November 2026)",
           "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUHg5UTZoUUVuMy1QVXRRbjdfZlBGZEE1OXVUZWl5VnMzVTRCdVg3dzN2Uy1CdWc1Y0RaT3p2R2dHOXdqRFloaG4tOENqSkN5MmZKSjBrcERqZlIteFBwM2dyQVJHQ1BQbkNHQ2JJLXJyeEtsdENIZy1YWkE4aldDV1A3Tk44cThUNEZSdEdpam9jODFlOWNRV0d4SVNFa2hnNlVj?oc=5",
-          "domain": "themalaysianreserve.com",
-          "escalated": false,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-12-01T10:03:01+00:00",
-          "quality": 0.8,
-          "title": "Anwar: ADB keen to support TNB, confident in its management",
-          "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc3oxRWx4cjNQWWlScDgzVmpKU2ZjaUJMeU81TUFVdUU0V09xell6TXBrajd3SVUyQ0hxQV9YVFFLNW1wa3A4VGtIcUExazNMUmh4d2wtRkNRUEdoTE9fd0laNXJCbnpXU2RfdC12S1N1WF80RVRlQmpldG96dkR0Y0xVem1LMEdkd0R5c0E4QTkybEMxQ01ZQThZNkcyeE80VC04QXBOTXBiWnV0bDY4aExobkFjR1NkcURubERKdWNIREl5bTRWWUQ0MEVSOWZ5bVFXMmZZVHVza21KQmc?oc=5",
-          "domain": "www.thestar.com.my",
-          "escalated": false,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-12-01T09:52:00+00:00",
-          "quality": 0.8,
-          "title": "Anwar: Google\u2019s US$15bil investment reflects confidence in TNB\u2019s power supply capability",
-          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 11,
-        "polarity_mean": 0.273,
-        "sources": 7,
-        "uncertainty_mean": 0.021
+        "n": 13,
+        "polarity_mean": 0.308,
+        "sources": 9,
+        "uncertainty_mean": 0.017
       },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 1,
       "events": [],
       "instrument_id": "MYX:5183",
       "label": "Petronas Chemicals",
@@ -523,13 +617,59 @@
           "value": "-0.18"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": "2026-12-02",
+          "doc_id": "web_search:https://wilayah.com.my/bursa-malaysia-remains-lower-as-selling-pressure-on-banking-and-industrial-stocks-persists/",
+          "domain": "wilayah.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-01T22:49:52.306733+00:00",
+          "quality": 0.85,
+          "title": "Bursa Malaysia Remains Lower as Selling Pressure on Banking and Industrial Stocks Persists",
+          "uncertainty": 0.0
+        },
+        {
+          "day": "2026-12-02",
+          "doc_id": "web_search:https://www.freemalaysiatoday.com/category/business/2026/12/01/bursa-retreats-on-swift-profit-taking-after-higher-opening",
+          "domain": "www.freemalaysiatoday.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-01T22:49:52.306733+00:00",
+          "quality": 1.0,
+          "title": "Bursa retreats on swift profit-taking after higher opening",
+          "uncertainty": 0.0
+        },
+        {
+          "day": "2026-12-02",
+          "doc_id": "web_search:https://www.thestar.com.my/business/business-news/2026/12/01/press-metal-petronas-linked-stocks-drag-fbm-klci-lower-at-midday",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-01T22:49:52.306733+00:00",
+          "quality": 1.0,
+          "title": "Press Metal, PETRONAS-linked stocks drag FBM KLCI lower at midday",
+          "uncertainty": 0.4310344827586207
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 3,
+        "polarity_mean": -0.333,
+        "sources": 3,
+        "uncertainty_mean": 0.144
+      },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 2,
+      "escalated": 3,
       "events": [],
       "instrument_id": "MYX:5225",
       "label": "IHH",
@@ -545,6 +685,32 @@
       ],
       "stories": [
         {
+          "day": "2026-12-02",
+          "doc_id": "web_search:https://www.businesstoday.com.my/2026/12/01/klci-loses-1600-mark-despite-wall-streets-ai-led-rebound/",
+          "domain": "www.businesstoday.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-01T22:50:16.396997+00:00",
+          "quality": 1.0,
+          "title": "KLCI Loses 1,600 Mark Despite Wall Street\u2019s AI-Led Rebound",
+          "uncertainty": 0.0
+        },
+        {
+          "day": "2026-12-02",
+          "doc_id": "web_search:https://retailnews.asia/ihh-healthcare-lifts-third-quarter-net-profit-10-2-to-rm679-million",
+          "domain": "retailnews.asia",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-01T22:50:16.396997+00:00",
+          "quality": 0.85,
+          "title": "IHH Healthcare Lifts Third-Quarter Net Profit 10.2% To RM679 Million",
+          "uncertainty": 0.23584905660377356
+        },
+        {
           "day": null,
           "doc_id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWJ1OWZuQ2Y1X1hKNDZnR0RZSFk5Y3pHVFZEdUxWQjdDaENRUWJER2pLYlN2bnZNZldZRVBfYXNGMjYyWmRZVFkzdEM4Mk5BdWF0WWxfRHItc0RSUkJvblJoc0RuVWw0d0NmaEl0Wnl5NWx1bExnN0pESGVoTTh0T3NRSVJjWVV2b0ZzdVVHVjVkLWZRRzYtWTVBSTRSMlFPeDlaLUNNdFY5ZlVuOFE4?oc=5",
           "domain": "www.thestar.com.my",
@@ -558,31 +724,31 @@
           "uncertainty": 0.0
         },
         {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVUNDUTlzN1VROVRqODR3YzdwaDNwZlFmeTdkMGY1UzVYam1KSjIwakJtenVjN0Npc2lBTE9mbFNIWldnODRkTGx1VThLejRSRGctZzhLVWxQakpNcTZjVWdYcXZqT0VlTjdSbzg5M29kUTBQLTlxRmJtQ2Y4cHRqckJmVnM0bk5IeDR6MW82eEhDVzhmdlE?oc=5",
-          "domain": "retailnews.asia",
-          "escalated": true,
+          "day": "2026-12-01",
+          "doc_id": "web_search:https://www.minichart.com.sg/2026/11/30/ihh-healthcare-keeps-buy-rating-as-singapore-turnaround-builds/",
+          "domain": "www.minichart.com.sg",
+          "escalated": false,
           "intensity": 0.0,
           "kind": "",
-          "polarity": 1.0,
-          "published_at": "2026-12-01T06:45:10+00:00",
-          "quality": 0.65,
-          "title": "IHH Healthcare Lifts Third-Quarter Net Profit 10.2% To RM679 Million",
+          "polarity": 0.0,
+          "published_at": "2026-12-01T15:59:59+00:00",
+          "quality": 0.85,
+          "title": "IHH Healthcare Keeps BUY Rating as Singapore Turnaround Builds",
           "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 2,
-        "polarity_mean": 0.5,
-        "sources": 2,
-        "uncertainty_mean": 0.0
+        "n": 4,
+        "polarity_mean": 0.0,
+        "sources": 4,
+        "uncertainty_mean": 0.059
       },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 1,
+      "escalated": 6,
       "events": [],
       "instrument_id": "MYX:8869",
       "label": "Press Metal",
@@ -598,6 +764,71 @@
       ],
       "stories": [
         {
+          "day": "2026-12-02",
+          "doc_id": "web_search:https://www.businesstoday.com.my/2026/12/01/klci-loses-1600-mark-despite-wall-streets-ai-led-rebound/",
+          "domain": "www.businesstoday.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-01T22:50:16.396997+00:00",
+          "quality": 1.0,
+          "title": "KLCI Loses 1,600 Mark Despite Wall Street\u2019s AI-Led Rebound",
+          "uncertainty": 0.0
+        },
+        {
+          "day": "2026-12-02",
+          "doc_id": "web_search:https://www.thestar.com.my/business/business-news/2026/12/01/fbm-klci-snaps-five-day-rally-holds-above-1600",
+          "domain": "www.thestar.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-01T22:49:52.306733+00:00",
+          "quality": 1.0,
+          "title": "FBM KLCI snaps five-day rally, holds above 1,600",
+          "uncertainty": 0.0
+        },
+        {
+          "day": "2026-12-01",
+          "doc_id": "web_search:https://www.businesstoday.com.my/2026/12/01/stock-picks-press-metal-and-inari-amertron/",
+          "domain": "www.businesstoday.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-01T15:59:59+00:00",
+          "quality": 1.0,
+          "title": "Stock Picks: Press Metal And Inari Amertron",
+          "uncertainty": 0.0
+        },
+        {
+          "day": "2026-12-02",
+          "doc_id": "web_search:https://thelibraryestate.com/malaysia-markets-pre-market-briefing-klci-closes-above-1600-on-late-bank-and-utility-buying-dec-1-2026/",
+          "domain": "thelibraryestate.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-01T22:49:52.306733+00:00",
+          "quality": 0.85,
+          "title": "Malaysia Markets \u2014 Pre-Market Briefing: KLCI Closes Above 1,600 on Late Bank and Utility Buying (Dec 1, 2026) - The Library",
+          "uncertainty": 0.0
+        },
+        {
+          "day": "2026-12-02",
+          "doc_id": "web_search:https://wilayah.com.my/bursa-malaysia-remains-lower-as-selling-pressure-on-banking-and-industrial-stocks-persists/",
+          "domain": "wilayah.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-01T22:49:52.306733+00:00",
+          "quality": 0.85,
+          "title": "Bursa Malaysia Remains Lower as Selling Pressure on Banking and Industrial Stocks Persists",
+          "uncertainty": 0.0
+        },
+        {
           "day": "2026-11-30",
           "doc_id": "web_search:https://www.klsescreener.com/v2/news/view/1837602/Press_Metal_on_track_for_record_2026_earnings&gsessionid=HQ0MQEyjz0VUFNlj8Uftf0ONoiYobvSLjiGT5pq3c9vmzW2IgOqFRA",
           "domain": "www.klsescreener.com",
@@ -611,44 +842,44 @@
           "uncertainty": 0.1582278481012658
         },
         {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUncyYV9iazFRZGc2Z1hlcVM3azhieG5QX0hCQWlLYXc1aXdSYVJLbVg2V0hjWnJ5M25JTXFVd3piRS1LaVA2UWlJbFhnZXkwakk3aUxrZHY0Mnp2ODlBTUZsQWdFcFdSM0l6TkZPeDBkSXNXWkVoZXNRQ1JWeXJZOGlMWXlTUEdqLTBlTGM1OWkzeWJUNkRHSk52YTRWZUJjNnI0dWFlbTRmdGRmaHNqSmh6QW9jSTFlc2dLdVhORl9vSWc?oc=5",
+          "day": "2026-12-02",
+          "doc_id": "web_search:https://www.freemalaysiatoday.com/category/business/2026/12/01/bursa-retreats-on-swift-profit-taking-after-higher-opening",
+          "domain": "www.freemalaysiatoday.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-01T22:49:52.306733+00:00",
+          "quality": 1.0,
+          "title": "Bursa retreats on swift profit-taking after higher opening",
+          "uncertainty": 0.0
+        },
+        {
+          "day": "2026-12-02",
+          "doc_id": "web_search:https://www.thestar.com.my/business/business-news/2026/12/01/press-metal-petronas-linked-stocks-drag-fbm-klci-lower-at-midday",
           "domain": "www.thestar.com.my",
           "escalated": false,
           "intensity": 0.0,
           "kind": "",
           "polarity": 0.0,
-          "published_at": "2026-12-01T04:45:00+00:00",
-          "quality": 0.8,
+          "published_at": "2026-12-01T22:49:52.306733+00:00",
+          "quality": 1.0,
           "title": "Press Metal, PETRONAS-linked stocks drag FBM KLCI lower at midday",
-          "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYV9KZ1Q4WnctUEd1QjZsaWdlc1Axak9mVzF4d0I1Q0lBUlpqSUxVWEVINTJidmZsMEx4NWJfMnpvbzYyVDlGN0JZMzVDOXNySnQxWE0teGY0ZHNEa3BtYjhUTy14d1RZQWVxLTZZOExsN2ExSWQzR1l2c0dhMW5FVTBFNnZLTjdoaWt4OE5YMkc?oc=5",
-          "domain": "www.businesstoday.com.my",
-          "escalated": false,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-12-01T00:15:10+00:00",
-          "quality": 0.8,
-          "title": "Stock Picks: Press Metal And Inari Amertron",
-          "uncertainty": 0.0
+          "uncertainty": 0.4310344827586207
         }
       ],
       "tone": {
         "intensity_max": 0.333,
-        "n": 3,
-        "polarity_mean": 0.333,
-        "sources": 3,
-        "uncertainty_mean": 0.053
+        "n": 8,
+        "polarity_mean": 0.0,
+        "sources": 6,
+        "uncertainty_mean": 0.074
       },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 1,
+      "escalated": 2,
       "events": [],
       "instrument_id": "MYX:3182",
       "label": "Genting",
@@ -663,6 +894,19 @@
         }
       ],
       "stories": [
+        {
+          "day": "2026-12-02",
+          "doc_id": "web_search:https://www.thestar.com.my/business/business-news/2026/12/01/fbm-klci-snaps-five-day-rally-holds-above-1600",
+          "domain": "www.thestar.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-01T22:49:52.306733+00:00",
+          "quality": 1.0,
+          "title": "FBM KLCI snaps five-day rally, holds above 1,600",
+          "uncertainty": 0.0
+        },
         {
           "day": null,
           "doc_id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ0ZMcW9Dd2NaMWNGWTdOaTAzSHhUVjRQMGxjUlAwbU5hdWE5eDc4SlNMREZON3N0Z2tvSEJQREU2TnduWDhhZFlRdEJfOTZ3Qms3UjhPZmRoZEI4Wk1Mazk3NlRFR180V0wxYU1nOFFuNVE5cTVubjF1ZEZiQVBDNGJHVEx5U2NBVElhcTRQbXlXRUYtS0tn?oc=5",
@@ -718,23 +962,23 @@
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 4,
-        "polarity_mean": 0.0,
-        "sources": 4,
-        "uncertainty_mean": 0.449
+        "n": 5,
+        "polarity_mean": -0.2,
+        "sources": 5,
+        "uncertainty_mean": 0.359
       },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 32,
+      "escalated": 71,
       "events": [],
       "instrument_id": "XNAS:NVDA",
       "label": "NVIDIA",
       "snapshot": [
         {
           "concept": "pe_ttm",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "P/E (ttm)",
           "period_end": null,
           "source": "finnhub",
@@ -742,7 +986,7 @@
         },
         {
           "concept": "pb",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "P/B",
           "period_end": null,
           "source": "finnhub",
@@ -750,7 +994,7 @@
         },
         {
           "concept": "eps_ttm",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "EPS (ttm)",
           "period_end": null,
           "source": "finnhub",
@@ -758,7 +1002,7 @@
         },
         {
           "concept": "dividend_yield",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "dividend yield",
           "period_end": null,
           "source": "finnhub",
@@ -766,7 +1010,7 @@
         },
         {
           "concept": "beta",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "beta",
           "period_end": null,
           "source": "finnhub",
@@ -774,7 +1018,7 @@
         },
         {
           "concept": "high_52w",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "52w high",
           "period_end": null,
           "source": "finnhub",
@@ -782,7 +1026,7 @@
         },
         {
           "concept": "low_52w",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "52w low",
           "period_end": null,
           "source": "finnhub",
@@ -838,11 +1082,11 @@
         },
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "FinBERT headline tone",
-          "period_end": "2026-11-30",
+          "period_end": "2026-12-01",
           "source": "finbert_tone",
-          "value": "0.10"
+          "value": "0.16"
         },
         {
           "concept": "revenue",
@@ -937,71 +1181,79 @@
         },
         {
           "day": null,
-          "doc_id": "marketaux:https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-market-rises-as-alphabet-leads-ai-stock-rebound-sp-500-gains-for-second-day/articleshow/136307461.cms",
-          "domain": "economictimes.indiatimes.com",
+          "doc_id": "https://www.tikr.com/blog/intel-soars-6-as-chip-stocks-rebound-from-november-rout-and-trump-eyes-nvidia-stake?ref=yahoofinance&tlnk=yf-261201-wrw2m558&.tsrc=rss",
+          "domain": "www.tikr.com",
           "escalated": true,
-          "intensity": 0.3333333333333333,
+          "intensity": 0.0,
           "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-11-30T21:12:30+00:00",
+          "polarity": 1.0,
+          "published_at": "2026-12-01T22:18:00+00:00",
           "quality": 0.85,
-          "title": "US market rises as Alphabet leads AI stock rebound, S&P 500 gains for second day",
+          "title": "Intel Soars 6% as Chip Stocks Rebound From November Rout and Trump Eyes Nvidia Stake",
           "uncertainty": 0.0
         },
         {
           "day": null,
-          "doc_id": "finnhub:144238627",
+          "doc_id": "finnhub:144270669",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-01T21:28:06+00:00",
+          "quality": 0.85,
+          "title": "Stocks Climb Buoyed By AI Trade as Nvidia Gains on Report of Trump Admin Considering a Stake in the Company",
+          "uncertainty": 0.5434782608695652
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144270670",
           "domain": "Yahoo",
           "escalated": true,
           "intensity": 0.0,
           "kind": "",
           "polarity": 0.0,
-          "published_at": "2026-11-30T19:26:56+00:00",
+          "published_at": "2026-12-01T21:20:32+00:00",
           "quality": 0.85,
-          "title": "Still Unclear 'Who Dropped The Ball' On Nvidia Chips, Says Rep. Issa",
-          "uncertainty": 0.3731343283582089
-        },
-        {
-          "day": null,
-          "doc_id": "finnhub:144237442",
-          "domain": "Yahoo",
-          "escalated": true,
-          "intensity": 0.3333333333333333,
-          "kind": "",
-          "polarity": 1.0,
-          "published_at": "2026-11-30T17:52:48+00:00",
-          "quality": 0.85,
-          "title": "Nvidia Stocks Slip 1.28% as Huang Faces Capitol Hill Week and GTC DC Opens",
-          "uncertainty": 0.0
+          "title": "Opinion: SemiAnalysis Sees a Shorter Chip Downturn After the \u201cWorst Start\u201d Since 1994. Nvidia Is the Test",
+          "uncertainty": 0.20833333333333334
         }
       ],
       "tone": {
         "intensity_max": 0.667,
-        "n": 96,
-        "polarity_mean": 0.097,
-        "sources": 26,
-        "uncertainty_mean": 0.134
+        "n": 213,
+        "polarity_mean": 0.075,
+        "sources": 35,
+        "uncertainty_mean": 0.118
       },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 9,
-      "events": [],
+      "escalated": 20,
+      "events": [
+        {
+          "kind": "insider_filing",
+          "source": "edgar",
+          "title": "4: FORM 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046128/xslF345X06/form4.xml",
+          "when": "2026-11-30T00:00:00+00:00"
+        }
+      ],
       "instrument_id": "XNAS:AAPL",
       "label": "Apple",
       "snapshot": [
         {
           "concept": "pe_ttm",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "P/E (ttm)",
           "period_end": null,
           "source": "finnhub",
-          "value": "39.42"
+          "value": "38.89"
         },
         {
           "concept": "pb",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "P/B",
           "period_end": null,
           "source": "finnhub",
@@ -1009,7 +1261,7 @@
         },
         {
           "concept": "eps_ttm",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "EPS (ttm)",
           "period_end": null,
           "source": "finnhub",
@@ -1017,7 +1269,7 @@
         },
         {
           "concept": "dividend_yield",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "dividend yield",
           "period_end": null,
           "source": "finnhub",
@@ -1025,7 +1277,7 @@
         },
         {
           "concept": "beta",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "beta",
           "period_end": null,
           "source": "finnhub",
@@ -1033,7 +1285,7 @@
         },
         {
           "concept": "high_52w",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "52w high",
           "period_end": null,
           "source": "finnhub",
@@ -1041,7 +1293,7 @@
         },
         {
           "concept": "low_52w",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "52w low",
           "period_end": null,
           "source": "finnhub",
@@ -1089,19 +1341,19 @@
         },
         {
           "concept": "mx_news_sentiment",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "Marketaux sentiment",
-          "period_end": "2026-11-30",
+          "period_end": "2026-12-01",
           "source": "marketaux_news",
-          "value": "0.45"
+          "value": "0.12"
         },
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "FinBERT headline tone",
-          "period_end": "2026-11-30",
+          "period_end": "2026-12-01",
           "source": "finbert_tone",
-          "value": "0.12"
+          "value": "0.01"
         },
         {
           "concept": "revenue",
@@ -1131,6 +1383,45 @@
       "stories": [
         {
           "day": null,
+          "doc_id": "https://finance.yahoo.com/media-advertising/articles/newsmax-partners-apple-bring-reporting-210500215.html?.tsrc=rss",
+          "domain": "finance.yahoo.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-01T21:05:00+00:00",
+          "quality": 1.0,
+          "title": "Newsmax Partners with Apple to Bring Its Reporting to Siri AI",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-move-lower-openai-182618592.html?.tsrc=rss",
+          "domain": "finance.yahoo.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-01T18:26:18+00:00",
+          "quality": 1.0,
+          "title": "Apple Stocks Move Lower as OpenAI Lawsuit Expands to 481 Trade Secrets",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://finance.yahoo.com/m/772608c7-b29a-3633-bb18-67b752328fdb/anthropic-has-a-path-to-be.html?.tsrc=rss",
+          "domain": "finance.yahoo.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-01T17:07:00+00:00",
+          "quality": 1.0,
+          "title": "Anthropic Has a Path to Be the Next Apple. There\u2019s a Darker Path Too.",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
           "doc_id": "https://finance.yahoo.com/technology/articles/sports-technology-global-strategic-business-160300021.html?.tsrc=rss",
           "domain": "finance.yahoo.com",
           "escalated": true,
@@ -1157,102 +1448,63 @@
         },
         {
           "day": null,
-          "doc_id": "https://www.tikr.com/blog/micron-soars-7-as-memory-rebound-extends-kb-securities-says-ai-demand-is-still-being-underestimated?ref=yahoofinance&tlnk=yf-261130-g7v63cvw&.tsrc=rss",
+          "doc_id": "https://www.tikr.com/blog/ai-will-root-around-the-app-store-predicts-leopold-aschenbrenner-thats-a-risk-for-apple-near-all-time-highs?ref=yahoofinance&tlnk=yf-261201-46xw8v87&.tsrc=rss",
           "domain": "www.tikr.com",
           "escalated": true,
           "intensity": 0.0,
           "kind": "",
-          "polarity": 1.0,
-          "published_at": "2026-11-30T15:22:10+00:00",
+          "polarity": 0.0,
+          "published_at": "2026-12-01T21:58:20+00:00",
           "quality": 0.85,
-          "title": "Micron Soars 7% as Memory Rebound Extends: KB Securities Says AI Demand Is \u201cStill Being Underestimated\u201d",
-          "uncertainty": 0.2232142857142857
+          "title": "AI Will \u201cRoot Around the App Store,\u201d Predicts Leopold Aschenbrenner. That\u2019s a Risk for Apple Near All-Time Highs",
+          "uncertainty": 0.1953125
         },
         {
           "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNTVRUi1uRUpDdXVLZEJ2NWxpbWFZRVg3SFVWXzlFczNueVFzOXpKWThaSnI3aHRJLWJ2Sk1aS1lSMWVNUUpudV83NjN5RDZ2c1pWMmZCZ1hjRXY2YkFLTFRzYzY0bnZPNnVhTU1ZNFRFcFMzejJiWVp3ZWMyTUNEdkZhZ2lNZjRMVUpDSzNQd2Z5YlBCV04w?oc=5",
-          "domain": "finance.yahoo.com",
+          "doc_id": "https://www.trefis.com/stock/aapl/articles/630152/what-could-derail-apple-stock-near-its-high/2026-12-01?.tsrc=rss",
+          "domain": "www.trefis.com",
           "escalated": true,
           "intensity": 0.0,
           "kind": "",
           "polarity": 1.0,
-          "published_at": "2026-11-30T12:56:21+00:00",
-          "quality": 0.8,
-          "title": "Apple Revenue Rose 12%, but the Stock Gained 32%. What Has to Go Right Next?",
-          "uncertainty": 0.0
+          "published_at": "2026-12-01T17:56:20+00:00",
+          "quality": 0.85,
+          "title": "What Could Derail Apple Stock Near Its High?",
+          "uncertainty": 0.375
         },
         {
           "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbUU5TGlXUW92VjYxRDBiZjRBdFBYclJFNU01V2VCSHEtSnh4T0tDNHRuaWN6MVZiQ1V0T3lJdnRJbTdsYmFPVmNRVFdxUWUwNHJRWEdyNjk3ZGxJWUVLamk3STFSUUE0a0JJR1FpMmxTeURoWkR4ZEYzbmlSTFZvRFR3TXo0NXViQk84RVB4dk0wU204Q2MzckVDUXVrNjVPY2taeXdDNjJuVWc?oc=5",
-          "domain": "www.gadgetreview.com",
+          "doc_id": "finnhub:144269721",
+          "domain": "Yahoo",
           "escalated": true,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-11-30T18:59:16+00:00",
-          "quality": 0.65,
-          "title": "OpenAI Says Apple Is Trying to Sabotage Its Plans to Enter the Hardware Market",
-          "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNamVmdVowbXZXdnk3ZlpkYkduaDdtSHNWb2hvWmZwX1F6QmJIRnJSX0d1aWR2VjV3dWlvWE9EcGJsNnVva1JkbVRRbXFNd1hCRjQ0ZmFoVTYwWDhXanN0S3BGX3U4Si1iUlkySzVLaURBWW4zUms0UTl5anVzbzN0Vm5tNGlpbmJRdWpuZWxOTHhMTmFTNksyQ3V3WlVhQ0FZWFFXaHBsdWdwSWgwYm8yUkxiaw?oc=5",
-          "domain": "www.tradingview.com",
-          "escalated": true,
-          "intensity": 0.0,
+          "intensity": 0.3333333333333333,
           "kind": "",
           "polarity": 1.0,
-          "published_at": "2026-11-30T17:56:23+00:00",
-          "quality": 0.65,
-          "title": "Apple Partners With CNN, BBC and AP to Upgrade Siri AI",
-          "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdXJfTTVmSFRHMjZwclFRempyT2g4ak9sVzhBRVIySVd2aTdBRE5qTWJDbDRvdzQtVllMQ0ZXT1NIRGpHckE3N3ZYbk82V1EwVEt2ZmhtbGh2RkVNQjhVTlBkRVA3YktzRC10eFJZX2NtUEVyTldkbVh4dFJRZ0pqYXBJUHFaa3lsSGhyOEJSTmg?oc=5",
-          "domain": "tradersunion.com",
-          "escalated": true,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": -1.0,
-          "published_at": "2026-11-30T16:23:33+00:00",
-          "quality": 0.65,
-          "title": "OpenAI lawsuit coincides as Apple stock price faces short-term support pressure",
-          "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOVRiLVhrNW82d3NWQkZldTVvMmtUNk9DZ1FrNXhRV0Vmd0hnYVZjUmpHWmRiOVhOQ2tzWVhLZTFCa1pmWnQ1X0h4S3VMQnBLV0N1NEFrZnhXYWsySUdFZHkxQ2lFVkJKZjRlLWFteV9LOTV3V0w3eDJ6eU1kSHkzcnQ2WmRvWnhvOGVndG5CN1k?oc=5",
-          "domain": "tradersunion.com",
-          "escalated": true,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-11-30T14:45:28+00:00",
-          "quality": 0.65,
-          "title": "Apple stock forecast: Break above $360 could open the way to $380",
-          "uncertainty": 1.0
+          "published_at": "2026-12-01T16:33:08+00:00",
+          "quality": 0.85,
+          "title": "The New Tariffs Spare Taiwan\u2019s Chips. What It Means for Taiwan Semiconductor and Apple Stock",
+          "uncertainty": 0.24038461538461536
         }
       ],
       "tone": {
-        "intensity_max": 0.0,
-        "n": 35,
-        "polarity_mean": 0.114,
-        "sources": 23,
-        "uncertainty_mean": 0.096
+        "intensity_max": 0.333,
+        "n": 61,
+        "polarity_mean": 0.115,
+        "sources": 30,
+        "uncertainty_mean": 0.097
       },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 7,
+      "escalated": 16,
       "events": [],
       "instrument_id": "XNAS:MSFT",
       "label": "Microsoft",
       "snapshot": [
         {
           "concept": "pe_ttm",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "P/E (ttm)",
           "period_end": null,
           "source": "finnhub",
@@ -1260,7 +1512,7 @@
         },
         {
           "concept": "pb",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "P/B",
           "period_end": null,
           "source": "finnhub",
@@ -1268,7 +1520,7 @@
         },
         {
           "concept": "eps_ttm",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "EPS (ttm)",
           "period_end": null,
           "source": "finnhub",
@@ -1276,7 +1528,7 @@
         },
         {
           "concept": "dividend_yield",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "dividend yield",
           "period_end": null,
           "source": "finnhub",
@@ -1284,7 +1536,7 @@
         },
         {
           "concept": "beta",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "beta",
           "period_end": null,
           "source": "finnhub",
@@ -1292,7 +1544,7 @@
         },
         {
           "concept": "high_52w",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "52w high",
           "period_end": null,
           "source": "finnhub",
@@ -1300,7 +1552,7 @@
         },
         {
           "concept": "low_52w",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "52w low",
           "period_end": null,
           "source": "finnhub",
@@ -1348,19 +1600,19 @@
         },
         {
           "concept": "mx_news_sentiment",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "Marketaux sentiment",
-          "period_end": "2026-11-30",
+          "period_end": "2026-12-01",
           "source": "marketaux_news",
-          "value": "0.59"
+          "value": "0.35"
         },
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "FinBERT headline tone",
-          "period_end": "2026-11-30",
+          "period_end": "2026-12-01",
           "source": "finbert_tone",
-          "value": "0.15"
+          "value": "0.17"
         },
         {
           "concept": "revenue",
@@ -1403,102 +1655,102 @@
         },
         {
           "day": null,
-          "doc_id": "https://www.tikr.com/blog/jim-chanos-says-irens-higher-ai-contract-prices-never-actually-show-up-in-its-financials?ref=yahoofinance&tlnk=yf-261130-7x9vgj4v&.tsrc=rss",
-          "domain": "www.tikr.com",
+          "doc_id": "https://www.cbsnews.com/news/tech-outages-november-2026/?.tsrc=rss",
+          "domain": "www.cbsnews.com",
           "escalated": true,
           "intensity": 0.0,
           "kind": "",
-          "polarity": 1.0,
-          "published_at": "2026-11-30T16:08:37+00:00",
+          "polarity": -1.0,
+          "published_at": "2026-12-01T22:08:34+00:00",
           "quality": 0.85,
-          "title": "Jim Chanos Says IREN\u2019s Higher AI Contract Prices \u201cNever Actually Show Up\u201d in Its Financials",
+          "title": "Tech fails now do more economic harm than many natural disasters",
           "uncertainty": 0.0
         },
         {
           "day": null,
-          "doc_id": "finnhub:144236037",
+          "doc_id": "https://www.marketbeat.com/instant-alerts/event-microsofts-copilot-daily-users-surge-5-fold-as-outage-hits-cloud-metric-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+          "domain": "www.marketbeat.com",
+          "escalated": true,
+          "intensity": 0.3333333333333333,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-01T20:12:14+00:00",
+          "quality": 0.85,
+          "title": "Microsoft\u2019s Copilot Daily Users Surge 5-Fold as Outage Hits Cloud Metric",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144269727",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.3333333333333333,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-01T17:02:20+00:00",
+          "quality": 0.85,
+          "title": "Anthropic Gains 3% as Dan Ives Starts Coverage at Outperform With $120 Target; Microsoft Slides 3%, Alphabet Ticks Up",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144269072",
           "domain": "Yahoo",
           "escalated": true,
           "intensity": 0.0,
           "kind": "",
           "polarity": 1.0,
-          "published_at": "2026-11-30T14:00:00+00:00",
+          "published_at": "2026-12-01T15:13:02+00:00",
           "quality": 0.85,
-          "title": "TierPoint Earns Azure Expert MSP Designation, Expands Azure Managed Services",
-          "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTmFBanp2YzdWNGk5czJwaFNTQmpGT3luN1phYnBRM0ZTdWFCbXpldDZLRG8yRjNXblhDamZTX3dzRlp4UGdZeTljQ2JlQXhJSEhtV3pfd0xPQl9zSklSMHVvLWNzNmdLR3hIemlRX2NVMC13WWdzanFHbDV4dWx2aEdBYTZOcG1zSEVQLTY5X2xLbE5UQzV2NEdwNEdEWWtpbldac1FnUFN0SUZlYlVVazJjTm5rSER1blRqTThFVTh2bHdGbk1ITkJ1TFdndw?oc=5",
-          "domain": "247wallst.com",
-          "escalated": true,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 1.0,
-          "published_at": "2026-11-30T16:47:00+00:00",
-          "quality": 0.65,
-          "title": "Microsoft Has Grown Its Dividend Over 650% Since 2009. These 3 Tech Stocks Keep Paying More",
-          "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMUdXcXBxTlhqbWZxX3BxZHlrS0M5RnQ0dkxrd0tuamdvR1JoVF9lcXhMREdBQkdJRGJSLWQwaFFKX0FaMnJMbzR5Q1NQeUpTZDJtSEZtZ2ItUEg2QjNFc1JzbDJWVVBhVWNvS21VeDIwZ3dkX1NHeEJYVm5PZ05EMGFKR3NDZTBJOFNpNm5hWlhmaVNJS2Fz?oc=5",
-          "domain": "tradersunion.com",
-          "escalated": true,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-11-30T15:51:22+00:00",
-          "quality": 0.65,
-          "title": "Microsoft stock forecast: Failure to clear $500 raises risk of return to $480",
+          "title": "Nasdaq Correction: 3 Tech Stocks I'd Buy if the Sell-Off Deepens",
           "uncertainty": 1.0
         },
         {
           "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSEc0TGpGakg3bXNDQzZPUXZVdHhER1B1X29WYnpTbHpDVjZhTUYwZUFmTXRwYktQc3ZhbjBsSjZsSkZNMnE3U3NBd2Q3LTgxXzF6TnUwcEFuMWV2REwtd1NSQ1paX214YlhrZldUZlh0ZHZQRGNPbjE0Sk85bHNHdkljYlJySk1ucUlCVVRrSFBYNlRPdzJWVjZWdGNWWFlnN1c4Ry1FRmdSNmhVR0FPbFRhOXQ0VHZVNXBKWEdGVnAyclpVY0VoMg?oc=5",
-          "domain": "www.billionaires.africa",
-          "escalated": true,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 1.0,
-          "published_at": "2026-11-30T15:22:44+00:00",
-          "quality": 0.65,
-          "title": "American billionaire Steve Ballmer to collect $327 million from one Microsoft dividend",
-          "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "finnhub:144233878",
+          "doc_id": "finnhub:144269068",
           "domain": "Yahoo",
           "escalated": true,
           "intensity": 0.0,
           "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-11-30T12:57:32+00:00",
-          "quality": 0.65,
-          "title": "Why Can't Google, Microsoft And Amazon Slow Down?",
+          "polarity": 1.0,
+          "published_at": "2026-12-01T14:28:00+00:00",
+          "quality": 0.85,
+          "title": "Artificial Intelligence (AI) for Customer Service Market Report 2026 | Capture the $51.21B Market by 2030 as Microsoft, IBM, Oracle, Salesforce and ServiceNow Scale Generative AI",
           "uncertainty": 0.0
         },
         {
           "day": null,
-          "doc_id": "https://finance.yahoo.com/technology/ai/articles/nice-tase-nice-expands-microsoft-201502072.html?.tsrc=rss",
-          "domain": "finance.yahoo.com",
-          "escalated": false,
+          "doc_id": "finnhub:144269059",
+          "domain": "Yahoo",
+          "escalated": true,
           "intensity": 0.0,
           "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-11-30T20:15:02+00:00",
-          "quality": 1.0,
-          "title": "NICE (TASE:NICE) Expands Microsoft AI Tie Up As Undervalued View Stays In Focus",
+          "polarity": 1.0,
+          "published_at": "2026-12-01T14:26:00+00:00",
+          "quality": 0.85,
+          "title": "Global In-App Content Filtering Market Report 2026 | Capitalize on $6.52B by 2030 as Apple, Google, Microsoft and Meta Accelerate AI Moderation and Cloud Compliance",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144269071",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-01T12:22:18+00:00",
+          "quality": 0.85,
+          "title": "Nadella Calls Outlook Outage a \u201cPerfect Storm.\u201d Microsoft\u2019s 48% Azure Growth Must Carry January",
           "uncertainty": 0.0
         }
       ],
       "tone": {
-        "intensity_max": 0.0,
-        "n": 27,
-        "polarity_mean": 0.185,
-        "sources": 13,
-        "uncertainty_mean": 0.053
+        "intensity_max": 0.333,
+        "n": 49,
+        "polarity_mean": 0.184,
+        "sources": 16,
+        "uncertainty_mean": 0.1
       },
       "upcoming": []
     }
