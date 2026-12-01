@@ -1,38 +1,57 @@
 # Digest 2026-12-01
 
-Generated 2026-12-01 02:59 UTC · slot `all` · 48273 articles in the corpus, 9102 observations, 4434 events in the fact book.
+Generated 2026-12-01 10:07 UTC · slot `all` · 48514 articles in the corpus, 9127 observations, 4434 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- tone: 1 stories from 1 sources, polarity +1.00, peak intensity 0.00, uncertainty 0.23 · 1 escalated
+- tone: 6 stories from 6 sources, polarity +0.67, peak intensity 0.00, uncertainty 0.04 · 4 escalated
 - 2026-12-01 (date only) www.bernama.com — BERNAMA - Bursa Malaysia Stays Higher At Midday [q 1.00, tone +1.0] ★
-- snapshot: FinBERT headline tone 0.22 (finbert_tone, 2026-11-30)
+- 2026-12-01 www.businesstoday.com.my — Maybank Aims To Support Mid-Tier Companies Accelerate Their Growth And Expand [q 0.80, tone +1.0] ★
+- 2026-12-01 www.nst.com.my — Maybank, MCMTC team up to fuel mid-tier firms' regional expansion [q 0.80, tone +1.0] ★
+- 2026-12-01 technode.global — GoTo's fintech business to drive growth as delivery cap looms - Maybank [q 0.65, tone +1.0] ★
+- 2026-12-01 www.thestar.com.my — Maybank, MCMTC partner to support mid-tier companies [q 0.80, tone +0.0]
+- 2026-12-01 fintechnews.my — Maybank Partners MCMTC to Support Malaysia’s Mid-Tier Companies [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.49 (finbert_tone, 2026-12-01)
 
 ### Tenaga (MYX:5347)
-- tone: 4 stories from 4 sources, polarity +0.50, peak intensity 0.00, uncertainty 0.06 · 3 escalated
+- tone: 11 stories from 7 sources, polarity +0.27, peak intensity 0.00, uncertainty 0.02 · 4 escalated
 - 2026-12-01 (date only) www.bernama.com — BERNAMA - Bursa Malaysia Stays Higher At Midday [q 1.00, tone +1.0] ★
 - 2026-12-01 (date only) www.businesstoday.com.my — KLCI Closes November’s Final Session Just Shy Of 1,600 [q 1.00, tone +1.0] ★
 - 2026-12-01 (date only) www.thestar.com.my — TNB to develop renewable energy capacity for Google [q 1.00, tone +0.0] ★
+- 2026-12-01 www.klsescreener.com — TNB growth outlook remains bright on data centre demand [q 0.65, tone +1.0] ★
+- 2026-12-01 www.nst.com.my — Anwar: Google confident in Malaysia's stability, TNB's power capacity [q 1.00, tone +0.0]
 - 2026-12-01 (date only) rates.my — Most Active Stocks Malaysia Today (30 November 2026) [q 0.85, tone +0.0]
-- snapshot: FinBERT headline tone 0.17 (finbert_tone, 2026-11-30)
+- 2026-12-01 themalaysianreserve.com — Anwar: ADB keen to support TNB, confident in its management [q 0.80, tone +0.0]
+- 2026-12-01 www.thestar.com.my — Anwar: Google’s US$15bil investment reflects confidence in TNB’s power supply capability [q 0.80, tone +0.0]
+- snapshot: FinBERT headline tone 0.54 (finbert_tone, 2026-12-01)
 
 ### Petronas Chemicals (MYX:5183)
 - quiet: nothing collected for this name in the window
 
 ### IHH (MYX:5225)
-- quiet: nothing collected for this name in the window
+- tone: 2 stories from 2 sources, polarity +0.50, peak intensity 0.00, uncertainty 0.00 · 2 escalated
+- 2026-11-30 www.thestar.com.my — IHH Healthcare 4Q performance forecast to be flat [q 0.80, tone +0.0] ★
+- 2026-12-01 retailnews.asia — IHH Healthcare Lifts Third-Quarter Net Profit 10.2% To RM679 Million [q 0.65, tone +1.0] ★
+- snapshot: FinBERT headline tone 0.89 (finbert_tone, 2026-12-01)
 
 ### Press Metal (MYX:8869)
-- tone: 1 stories from 1 sources, polarity +1.00, peak intensity 0.33, uncertainty 0.16 · 1 escalated
+- tone: 3 stories from 3 sources, polarity +0.33, peak intensity 0.33, uncertainty 0.05 · 1 escalated
 - 2026-11-30 (date only) www.klsescreener.com — Press Metal on track for record 2026 earnings [q 0.85, tone +1.0] ★
-- snapshot: FinBERT headline tone 0.17 (finbert_tone, 2026-11-30)
+- 2026-12-01 www.thestar.com.my — Press Metal, PETRONAS-linked stocks drag FBM KLCI lower at midday [q 0.80, tone +0.0]
+- 2026-12-01 www.businesstoday.com.my — Stock Picks: Press Metal And Inari Amertron [q 0.80, tone +0.0]
+- snapshot: FinBERT headline tone -0.30 (finbert_tone, 2026-12-01)
 
 ### Genting (MYX:3182)
-- quiet: nothing collected for this name in the window
+- tone: 4 stories from 4 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.45 · 1 escalated
+- 2026-11-30 tradersunion.com — Genting faces a negative outlook from Moody’s as debt reduction remains uncertain [q 0.65, tone +0.0] ★
+- 2026-11-30 theedgemalaysia.com — Moody’s turns negative on Genting, Genting Singapore and Genting Overseas as deleveraging remains uncertain [q 0.80, tone +0.0]
+- 2026-12-01 asgam.com — Moody’s expresses doubt over Genting’s near-term ability to deleverage - IAG [q 0.65, tone +0.0]
+- 2026-11-30 www.klsescreener.com — Telekom Malaysia, Genting, IOI Corp, MN Holdings, Mah Sing, MSM, Berjaya Corp, UEM Sunrise, IOI Properties, Tenaga, Mega First, Axiata & Zetrix AI [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone -0.07 (finbert_tone, 2026-12-01)
 
 ### NVIDIA (XNAS:NVDA)
-- tone: 93 stories from 24 sources, polarity +0.10, peak intensity 0.67, uncertainty 0.14 · 32 escalated
+- tone: 96 stories from 26 sources, polarity +0.10, peak intensity 0.67, uncertainty 0.13 · 32 escalated
 - 2026-11-30 finance.yahoo.com — NVIDIA (NVDA) Is Expanding Its Buyback Program as AI Spending Drives Revenue Growth [q 1.00, tone +1.0] ★
 - 2026-11-30 finance.yahoo.com — Point72 Makes a Big Bet as NVIDIA (NVDA) Continues to Benefit from Strong AI Demand [q 1.00, tone +1.0] ★
 - 2026-11-30 finance.yahoo.com — US stocks climb as tech firms extend recovery [q 1.00, tone +1.0] ★
@@ -87,6 +106,21 @@ Generated 2026-12-01 02:59 UTC · slot `all` · 48273 articles in the corpus, 91
 | 10y minus 2y Treasury spread, % | 0.19 | 2026-11-30 | -0.06 | fred |
 | US unemployment rate, % | 4.10 | 2026-10-01 | -0.1 | fred |
 | CBOE VIX, index | 23.81 | 2026-11-27 | -2.99 | fred |
+
+## Collection
+
+| at (UTC) | source | status | fetched | kept | stored | detail |
+|---|---|---|---|---|---|---|
+| 10:06 | finbert_tone | ok | 20 | 0 | 0 | facts 20; scored 40 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
+| 10:06 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 10:06 | twse_openapi | ok | 8 | 0 | 0 | facts 5;  |
+| 10:06 | jin10_flash | degraded | 16 | 16 | 16 | facts 0; window not covered back to 2026-11-30 22:44Z; the oldest item read is 2 |
+| 10:06 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 10:06 | nst_business | degraded | 150 | 144 | 131 | window overflow: all 150 dated items are newer than the window's start (2026-11- |
+| 10:06 | fmt_business | degraded | 50 | 50 | 50 | window overflow: all 50 dated items are newer than the window's start (2026-11-3 |
+| 10:06 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: IHH, Press Metal, Genting, Maybank, Tenaga, Petronas Chemicals |
+| 10:06 | google_news | ok | 53 | 49 | 44 | named the company: 25 of 49 (lowest: Genting 4/15, Tenaga 6/18, Petronas Chemica |
+| 10:06 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 
 ---
 

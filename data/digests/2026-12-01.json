@@ -1,18 +1,109 @@
 {
-  "collection": [],
+  "collection": [
+    {
+      "at": "2026-12-01T10:06:58.629353+00:00",
+      "detail": "facts 20; scored 40 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 20,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-01T10:06:56.516445+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-01T10:06:56.514522+00:00",
+      "detail": "facts 5; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-01T10:06:51.463455+00:00",
+      "detail": "facts 0; window not covered back to 2026-11-30 22:44Z; the oldest item read is 2026-12-01 09:34Z, so 10.8h of the window was never served",
+      "fetched": 16,
+      "kept": 16,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 16
+    },
+    {
+      "at": "2026-12-01T10:06:50.217006+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-01T10:06:48.114203+00:00",
+      "detail": "window overflow: all 150 dated items are newer than the window's start (2026-11-30 10:06Z); the oldest is 2026-11-30 14:02Z, so 3.9h scrolled off unseen; read 3 pages, the most this feed may; page 2 starts 3.2h before page 1 ends (2026-12-01 04:37Z under 2026-12-01 07:49Z): the items between were served by neither",
+      "fetched": 150,
+      "kept": 144,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 131
+    },
+    {
+      "at": "2026-12-01T10:06:43.555404+00:00",
+      "detail": "window overflow: all 50 dated items are newer than the window's start (2026-11-30 10:06Z); the oldest is 2026-11-30 13:28Z, so 3.4h scrolled off unseen",
+      "fetched": 50,
+      "kept": 50,
+      "source": "fmt_business",
+      "status": "degraded",
+      "stored": 50
+    },
+    {
+      "at": "2026-12-01T10:06:42.670425+00:00",
+      "detail": "read but empty: IHH, Press Metal, Genting, Maybank, Tenaga, Petronas Chemicals",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-01T10:06:41.961058+00:00",
+      "detail": "named the company: 25 of 49 (lowest: Genting 4/15, Tenaga 6/18, Petronas Chemicals 1/2)",
+      "fetched": 53,
+      "kept": 49,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 44
+    },
+    {
+      "at": "2026-12-01T10:06:39.728166+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: Maybank, Tenaga, Petronas Chemicals",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    }
+  ],
   "counts": {
-    "articles": 48273,
+    "articles": 48514,
     "documents": 0,
-    "escalated": 6444,
+    "escalated": 6452,
     "events": 4434,
     "failed_sweeps": 117,
-    "linked": 23686,
-    "observations": 9102,
+    "linked": 23714,
+    "observations": 9127,
     "series": 31,
-    "sweeps": 1983
+    "sweeps": 1993
   },
   "day": "2026-12-01",
-  "generated_at": "2026-12-01 02:59 UTC",
+  "generated_at": "2026-12-01 10:07 UTC",
   "macro": [
     {
       "change": "-0.09",
@@ -146,18 +237,18 @@
   "names": [
     {
       "earnings": [],
-      "escalated": 1,
+      "escalated": 4,
       "events": [],
       "instrument_id": "MYX:1155",
       "label": "Maybank",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "FinBERT headline tone",
-          "period_end": "2026-11-30",
+          "period_end": "2026-12-01",
           "source": "finbert_tone",
-          "value": "0.22"
+          "value": "0.49"
         }
       ],
       "stories": [
@@ -173,31 +264,96 @@
           "quality": 1.0,
           "title": "BERNAMA - Bursa Malaysia Stays Higher At Midday",
           "uncertainty": 0.22727272727272727
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNODNubnRyLWNacjZUeFBpX2cyTDZxSHAxMUpOYjNyb0YxXzBFYWFGQkhOY3BHVk9VeEdMUUVHZS16Q3ZGaEhhUmRpRS1ONnJBTzdkS2hzazU2SDkzS01RaDU3SEl0bXptTmJUbW9yTi1sakw1ZXhpeHdlcVNxc3ZJd01YTGp6V2VTUUEyYmIzeTVVR29CaG5HVjRWM21rUm1meUVBaGJ3UDkxa0l4NkI5S1B4R2RXMzlRQjdERUR5SQ?oc=5",
+          "domain": "www.businesstoday.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-01T02:33:10+00:00",
+          "quality": 0.8,
+          "title": "Maybank Aims To Support Mid-Tier Companies Accelerate Their Growth And Expand",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVZSSk5VUGdJWGY4MDg5WTUwTF8tbWQ3czNCeGpXeUV6bUNTaVNEZktSZjE0cFpqN2hGSS1MODlKOHBDVjg4VnJGcHRURFBoSTZ1TXZzSldFMTR2UERNSDdOM0RVOGprRzgwUDE5blE5eTdkaldxQnBPZ1J5QUxobkxZR29GSC1xb09veHdER29sbzE3OFhZTU4yeDQ2QkEtOFU4bjExaTd3OHlTSnM5bU5xS3NzZ9IBuwFBVV95cUxQRzRwbXFoeW9PdU55d3FzbFpEaDVKQndGdFVYRzJQeHpsME9taldfTUdMX0M3aGNzWVk2aXhzR0hMZjkwaGM0VzFxSUN4T3RabW1xZVVacE45dVVRVEllUGhpM2YzSE5vYTktZjRjamgyb0w4dzRNR3JtTkEwbF90Mkg4aUxYbklXcFRaRkV5RmM1ZFlVY0czdjlMSzBxWEZjMlA5VXJ6YkZ6bGNBNk9WTWpBVmpMZHBDYlZ3?oc=5",
+          "domain": "www.nst.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-01T02:24:57+00:00",
+          "quality": 0.8,
+          "title": "Maybank, MCMTC team up to fuel mid-tier firms' regional expansion",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYTRWcllwaUlnRS12UDdvb2hRa3pzbEJEc3Fsem4wVVBmZTMzQnhJWDdtblZhYng2LXk5bWZLREhDTFVRcDJZTzZyUXZSdDNMS1NaZVZVNzN1ZTc2NUtxOGsyN0d6QXpFWHdDU0tjaEYySmU3VXJjcm4xRkMtZ0xHZkg3Wi1xMXVQYjZRS1dsN3EyazVDUXpOaEdUZVJpM2Q0cWpvZnZGOA?oc=5",
+          "domain": "technode.global",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-01T08:33:46+00:00",
+          "quality": 0.65,
+          "title": "GoTo's fintech business to drive growth as delivery cap looms - Maybank",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWXdPdzY4OUlBajQtdldOLTY4RlExTGlrenJ2ZzBSN3ZuLUJuSHlwZHllMi1RQXY4elp1a3UxcENfdENUWmZMYUNJWV9YczlYOWxYajU1ZmRoU3JJVVpUOW1Jam1aam5CMUVkaDVVcGNzTGVGek9nOGxoVUtzSWxGeVVHQWcyZzN0VFFHQU1mTDFObm5qYVh6YlBQS2FJc1ZrRUVhMG8tV2lyXzBHS1pid3Fn?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-01T01:53:00+00:00",
+          "quality": 0.8,
+          "title": "Maybank, MCMTC partner to support mid-tier companies",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNUF5S1NBWGEzdTRmdTh5d0R6bVFWLUpSLXdSbWtuaXh1NUV6Z3VSVWY4RElJSUdRTUJZTHVEZWhkQmFDSGJwcnpsWkJxc3kyR3dxb2lteFhxSGZiblhwbllVUHRkVDl3UkEyVTZiZF9fS0FGRncxekt6QzJ1M2szQlJqUXlMZzA3bU9j?oc=5",
+          "domain": "fintechnews.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-01T05:12:21+00:00",
+          "quality": 0.65,
+          "title": "Maybank Partners MCMTC to Support Malaysia\u2019s Mid-Tier Companies",
+          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 1,
-        "polarity_mean": 1.0,
-        "sources": 1,
-        "uncertainty_mean": 0.227
+        "n": 6,
+        "polarity_mean": 0.667,
+        "sources": 6,
+        "uncertainty_mean": 0.038
       },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 3,
+      "escalated": 4,
       "events": [],
       "instrument_id": "MYX:5347",
       "label": "Tenaga",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "FinBERT headline tone",
-          "period_end": "2026-11-30",
+          "period_end": "2026-12-01",
           "source": "finbert_tone",
-          "value": "0.17"
+          "value": "0.54"
         }
       ],
       "stories": [
@@ -241,6 +397,32 @@
           "uncertainty": 0.0
         },
         {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUXJTVXAxYlpwWW1zQXh5ZEtXYV9LSXllNTVXbjBrVWVrb29UbURzWkZQbzNHaHNZODc5dlFnc1psTjcxZnJsWlZxVThLY0FPSU9OMU4tU0lxbGlCYnlYeVRIWDUxMWM5aEZ0THgzYUlMaEExQmZjMGlvZmcwSFFNWXg2bWVPMlBYY01RZERUaVhKSS1BeTBwY2dmZVE4a3ppRU9GRXBVQ1Q?oc=5",
+          "domain": "www.klsescreener.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-01T04:07:32+00:00",
+          "quality": 0.65,
+          "title": "TNB growth outlook remains bright on data centre demand",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://www.nst.com.my/news/nation/2026/12/1590134/anwar-google-confident-malaysias-stability-tnbs-power-capacity",
+          "domain": "www.nst.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-01T09:34:12+00:00",
+          "quality": 1.0,
+          "title": "Anwar: Google confident in Malaysia's stability, TNB's power capacity",
+          "uncertainty": 0.0
+        },
+        {
           "day": "2026-12-01",
           "doc_id": "web_search:https://rates.my/trending-stocks",
           "domain": "rates.my",
@@ -252,14 +434,40 @@
           "quality": 0.85,
           "title": "Most Active Stocks Malaysia Today (30 November 2026)",
           "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUHg5UTZoUUVuMy1QVXRRbjdfZlBGZEE1OXVUZWl5VnMzVTRCdVg3dzN2Uy1CdWc1Y0RaT3p2R2dHOXdqRFloaG4tOENqSkN5MmZKSjBrcERqZlIteFBwM2dyQVJHQ1BQbkNHQ2JJLXJyeEtsdENIZy1YWkE4aldDV1A3Tk44cThUNEZSdEdpam9jODFlOWNRV0d4SVNFa2hnNlVj?oc=5",
+          "domain": "themalaysianreserve.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-01T10:03:01+00:00",
+          "quality": 0.8,
+          "title": "Anwar: ADB keen to support TNB, confident in its management",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc3oxRWx4cjNQWWlScDgzVmpKU2ZjaUJMeU81TUFVdUU0V09xell6TXBrajd3SVUyQ0hxQV9YVFFLNW1wa3A4VGtIcUExazNMUmh4d2wtRkNRUEdoTE9fd0laNXJCbnpXU2RfdC12S1N1WF80RVRlQmpldG96dkR0Y0xVem1LMEdkd0R5c0E4QTkybEMxQ01ZQThZNkcyeE80VC04QXBOTXBiWnV0bDY4aExobkFjR1NkcURubERKdWNIREl5bTRWWUQ0MEVSOWZ5bVFXMmZZVHVza21KQmc?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-01T09:52:00+00:00",
+          "quality": 0.8,
+          "title": "Anwar: Google\u2019s US$15bil investment reflects confidence in TNB\u2019s power supply capability",
+          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 4,
-        "polarity_mean": 0.5,
-        "sources": 4,
-        "uncertainty_mean": 0.057
+        "n": 11,
+        "polarity_mean": 0.273,
+        "sources": 7,
+        "uncertainty_mean": 0.021
       },
       "upcoming": []
     },
@@ -285,22 +493,55 @@
     },
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 2,
       "events": [],
       "instrument_id": "MYX:5225",
       "label": "IHH",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "FinBERT headline tone",
-          "period_end": "2026-11-30",
+          "period_end": "2026-12-01",
           "source": "finbert_tone",
-          "value": "0.06"
+          "value": "0.89"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWJ1OWZuQ2Y1X1hKNDZnR0RZSFk5Y3pHVFZEdUxWQjdDaENRUWJER2pLYlN2bnZNZldZRVBfYXNGMjYyWmRZVFkzdEM4Mk5BdWF0WWxfRHItc0RSUkJvblJoc0RuVWw0d0NmaEl0Wnl5NWx1bExnN0pESGVoTTh0T3NRSVJjWVV2b0ZzdVVHVjVkLWZRRzYtWTVBSTRSMlFPeDlaLUNNdFY5ZlVuOFE4?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-11-30T23:08:07+00:00",
+          "quality": 0.8,
+          "title": "IHH Healthcare 4Q performance forecast to be flat",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVUNDUTlzN1VROVRqODR3YzdwaDNwZlFmeTdkMGY1UzVYam1KSjIwakJtenVjN0Npc2lBTE9mbFNIWldnODRkTGx1VThLejRSRGctZzhLVWxQakpNcTZjVWdYcXZqT0VlTjdSbzg5M29kUTBQLTlxRmJtQ2Y4cHRqckJmVnM0bk5IeDR6MW82eEhDVzhmdlE?oc=5",
+          "domain": "retailnews.asia",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-01T06:45:10+00:00",
+          "quality": 0.65,
+          "title": "IHH Healthcare Lifts Third-Quarter Net Profit 10.2% To RM679 Million",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 2,
+        "polarity_mean": 0.5,
+        "sources": 2,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -312,11 +553,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "FinBERT headline tone",
-          "period_end": "2026-11-29",
+          "period_end": "2026-12-01",
           "source": "finbert_tone",
-          "value": "0.17"
+          "value": "-0.30"
         }
       ],
       "stories": [
@@ -332,35 +573,120 @@
           "quality": 0.85,
           "title": "Press Metal on track for record 2026 earnings",
           "uncertainty": 0.1582278481012658
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUncyYV9iazFRZGc2Z1hlcVM3azhieG5QX0hCQWlLYXc1aXdSYVJLbVg2V0hjWnJ5M25JTXFVd3piRS1LaVA2UWlJbFhnZXkwakk3aUxrZHY0Mnp2ODlBTUZsQWdFcFdSM0l6TkZPeDBkSXNXWkVoZXNRQ1JWeXJZOGlMWXlTUEdqLTBlTGM1OWkzeWJUNkRHSk52YTRWZUJjNnI0dWFlbTRmdGRmaHNqSmh6QW9jSTFlc2dLdVhORl9vSWc?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-01T04:45:00+00:00",
+          "quality": 0.8,
+          "title": "Press Metal, PETRONAS-linked stocks drag FBM KLCI lower at midday",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYV9KZ1Q4WnctUEd1QjZsaWdlc1Axak9mVzF4d0I1Q0lBUlpqSUxVWEVINTJidmZsMEx4NWJfMnpvbzYyVDlGN0JZMzVDOXNySnQxWE0teGY0ZHNEa3BtYjhUTy14d1RZQWVxLTZZOExsN2ExSWQzR1l2c0dhMW5FVTBFNnZLTjdoaWt4OE5YMkc?oc=5",
+          "domain": "www.businesstoday.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-01T00:15:10+00:00",
+          "quality": 0.8,
+          "title": "Stock Picks: Press Metal And Inari Amertron",
+          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.333,
-        "n": 1,
-        "polarity_mean": 1.0,
-        "sources": 1,
-        "uncertainty_mean": 0.158
+        "n": 3,
+        "polarity_mean": 0.333,
+        "sources": 3,
+        "uncertainty_mean": 0.053
       },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 1,
       "events": [],
       "instrument_id": "MYX:3182",
       "label": "Genting",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-30",
+          "known_at": "2026-12-01",
           "label": "FinBERT headline tone",
-          "period_end": "2026-11-30",
+          "period_end": "2026-12-01",
           "source": "finbert_tone",
-          "value": "-0.66"
+          "value": "-0.07"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ0ZMcW9Dd2NaMWNGWTdOaTAzSHhUVjRQMGxjUlAwbU5hdWE5eDc4SlNMREZON3N0Z2tvSEJQREU2TnduWDhhZFlRdEJfOTZ3Qms3UjhPZmRoZEI4Wk1Mazk3NlRFR180V0wxYU1nOFFuNVE5cTVubjF1ZEZiQVBDNGJHVEx5U2NBVElhcTRQbXlXRUYtS0tn?oc=5",
+          "domain": "tradersunion.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-11-30T14:11:56+00:00",
+          "quality": 0.65,
+          "title": "Genting faces a negative outlook from Moody\u2019s as debt reduction remains uncertain",
+          "uncertainty": 0.9615384615384615
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQUGVuZk5yUGRVSnZUZi1uZlBJc2RxeUdTUkdoNUZKX3FyWDVxSDQ3RTJzUW1IUEdzelBFYzlBSTI4aFNjUTNZclZTVm5rUDZF?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-11-30T13:54:31+00:00",
+          "quality": 0.8,
+          "title": "Moody\u2019s turns negative on Genting, Genting Singapore and Genting Overseas as deleveraging remains uncertain",
+          "uncertainty": 0.8333333333333334
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYWpzakM4ck4yOEZXSkFPSjJ3VzEzbWdaVVVCTkJjbHdhMlN2Y1pkSWxjbkdDaDRUUm1qSmgtV3NDY0hpdkt3Z18wS2lHRkZXRHFXYlI1S1V2ZmNiTXJjSHdGNm5TQ2hSZ0ZGWWpHSVpFcktHSjVtcW1jazdtd0xjRndsOXdaMVRkQWN4cXZkZXJRTmdoNi1fYVEtSHBPOG8?oc=5",
+          "domain": "asgam.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-01T07:03:58+00:00",
+          "quality": 0.65,
+          "title": "Moody\u2019s expresses doubt over Genting\u2019s near-term ability to deleverage - IAG",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNMmJOSW1pUEt1SEI2LXdBMlJPSUl2N0VwekJMbzJMYjJYaTkzYnp3WW01UjdEU3pCdjM3VmFMWVdxSmcyV1hFekg1dlV5YUhrd3FyWU91M19QbE1mLVVwcVoxeFNvdjJ6Y0ZfQ3pRNFFOcnhnTkU0MFpHdHJvQ1lqV1dHRkFDTk9MZUJLVWx3SERYdU1LUDhUN0s4emRsZDU0MjBFVVhFQkZ1ZkMzaUUxSjVrR3lQdVZJUmVDOFg3STJwTnhsOExfVXQ4Y3FvYnJ1cHZFckJvcXdGdDFBNmsyWVVrWVpYaTRMVURYODRDejM3c25GTE1XLVpGSlUzNmtYOFlUdGl3ZW1zUmFnN3ZqdA?oc=5",
+          "domain": "www.klsescreener.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-11-30T14:57:05+00:00",
+          "quality": 0.65,
+          "title": "Telekom Malaysia, Genting, IOI Corp, MN Holdings, Mah Sing, MSM, Berjaya Corp, UEM Sunrise, IOI Properties, Tenaga, Mega First, Axiata & Zetrix AI",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 4,
+        "polarity_mean": 0.0,
+        "sources": 4,
+        "uncertainty_mean": 0.449
+      },
       "upcoming": []
     },
     {
@@ -615,10 +941,10 @@
       ],
       "tone": {
         "intensity_max": 0.667,
-        "n": 93,
-        "polarity_mean": 0.1,
-        "sources": 24,
-        "uncertainty_mean": 0.137
+        "n": 96,
+        "polarity_mean": 0.097,
+        "sources": 26,
+        "uncertainty_mean": 0.134
       },
       "upcoming": []
     },
