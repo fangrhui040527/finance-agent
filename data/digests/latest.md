@@ -1,33 +1,43 @@
 # Digest 2026-12-02
 
-Generated 2026-12-02 06:57 UTC · slot `all` · 48848 articles in the corpus, 9197 observations, 4436 events in the fact book.
+Generated 2026-12-02 10:08 UTC · slot `all` · 49086 articles in the corpus, 9222 observations, 4436 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- tone: 4 stories from 3 sources, polarity +0.25, peak intensity 0.00, uncertainty 0.25 · 2 escalated
+- 2026-12-02 www.klsescreener.com — Maybank in MCMTC tie-up to support mid-tier companies’ growth [q 0.65, tone +1.0] ★
+- 2026-12-01 nextinsight.net — MAYBANK’S TOP PICKS: Attractive Targets, Different Risks [q 0.65, tone +0.0] ★
 - 2026-12-01 (date only) bernama.com — BERNAMA - Bursa Malaysia Ends At Intraday High As Late Buying Lifts Banking, Utility Stocks [q 1.00, tone +0.0]
-- snapshot: FinBERT headline tone 0.49 (finbert_tone, 2026-12-01)
+- 2026-12-01 www.klsescreener.com — PetDag, Microlink, Nexgram, Zetrix AI, Cypark, Astro, Maybank, EcoWorld, Datasonic, UMS Integration, Johan, Warisan TC & Lien Hoe [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.64 (finbert_tone, 2026-12-02)
 
 ### Tenaga (MYX:5347)
-- tone: 2 stories from 2 sources, polarity +0.50, peak intensity 0.00, uncertainty 0.00 · 1 escalated
+- tone: 6 stories from 6 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.17 · 4 escalated
 - 2026-12-02 (date only) thelibraryestate.com — Malaysia Markets — Pre-Market Briefing: KLCI Closes Above 1,600 on Late Bank and Utility Buying (Dec 1, 2026) - The Library [q 0.85, tone +1.0] ★
+- 2026-12-02 www.businesstoday.com.my — Adnex Secures RM28 Million Fit Out Contract At Menara TNB Gold [q 0.80, tone +1.0] ★
+- 2026-12-02 theedgemalaysia.com — BIMB cuts Tenaga's outlook amid data centre, tariff uncertainties [q 0.80, tone -1.0] ★
+- 2026-12-02 tradersunion.com — BIMB Securities cuts Tenaga forecasts amid data centre and tariff uncertainty [q 0.65, tone -1.0] ★
 - 2026-12-01 (date only) bernama.com — BERNAMA - Bursa Malaysia Ends At Intraday High As Late Buying Lifts Banking, Utility Stocks [q 1.00, tone +0.0]
-- snapshot: FinBERT headline tone 0.54 (finbert_tone, 2026-12-01)
+- 2026-12-02 newswav.com — A rival to TNB? Govt says proposal for second electricity utility company needs closer scrutiny [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone -0.14 (finbert_tone, 2026-12-02)
 
 ### Petronas Chemicals (MYX:5183)
 - tone: 3 stories from 3 sources, polarity -0.33, peak intensity 0.00, uncertainty 0.14 · 1 escalated
 - 2026-12-02 (date only) wilayah.com.my — Bursa Malaysia Remains Lower as Selling Pressure on Banking and Industrial Stocks Persists [q 0.85, tone -1.0] ★
 - 2026-12-02 (date only) www.freemalaysiatoday.com — Bursa retreats on swift profit-taking after higher opening [q 1.00, tone +0.0]
 - 2026-12-02 (date only) www.thestar.com.my — Press Metal, PETRONAS-linked stocks drag FBM KLCI lower at midday [q 1.00, tone +0.0]
-- snapshot: FinBERT headline tone -0.18 (finbert_tone, 2026-11-28)
+- snapshot: FinBERT headline tone -0.66 (finbert_tone, 2026-12-02)
 
 ### IHH (MYX:5225)
-- tone: 3 stories from 3 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.08 · 2 escalated
+- tone: 6 stories from 5 sources, polarity +0.33, peak intensity 0.00, uncertainty 0.04 · 4 escalated
 - 2026-12-02 (date only) www.businesstoday.com.my — KLCI Loses 1,600 Mark Despite Wall Street’s AI-Led Rebound [q 1.00, tone -1.0] ★
 - 2026-12-02 (date only) retailnews.asia — IHH Healthcare Lifts Third-Quarter Net Profit 10.2% To RM679 Million [q 0.85, tone +1.0] ★
+- 2026-12-02 retailnews.asia — IHH Healthcare Lifts Third-Quarter Net Profit To RM679 Million [q 0.65, tone +1.0] ★
+- 2026-12-02 www.ad-hoc-news.de — IHH Healthcare stock: Q3 net profit rises 10% to MYR679 million - ad-hoc-news.de [q 0.65, tone +1.0] ★
 - 2026-12-01 (date only) www.minichart.com.sg — IHH Healthcare Keeps BUY Rating as Singapore Turnaround Builds [q 0.85, tone +0.0]
-- snapshot: FinBERT headline tone 0.89 (finbert_tone, 2026-12-01)
+- 2026-12-02 www.tipranks.com — EPF Reports Disposal of IHH Healthcare Shares [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.58 (finbert_tone, 2026-12-02)
 
 ### Press Metal (MYX:8869)
 - tone: 7 stories from 5 sources, polarity -0.14, peak intensity 0.00, uncertainty 0.06 · 5 escalated
@@ -38,15 +48,16 @@ Generated 2026-12-02 06:57 UTC · slot `all` · 48848 articles in the corpus, 91
 - 2026-12-02 (date only) wilayah.com.my — Bursa Malaysia Remains Lower as Selling Pressure on Banking and Industrial Stocks Persists [q 0.85, tone -1.0] ★
 - 2026-12-02 (date only) www.freemalaysiatoday.com — Bursa retreats on swift profit-taking after higher opening [q 1.00, tone +0.0]
 - 2026-12-02 (date only) www.thestar.com.my — Press Metal, PETRONAS-linked stocks drag FBM KLCI lower at midday [q 1.00, tone +0.0]
-- snapshot: FinBERT headline tone -0.30 (finbert_tone, 2026-12-01)
+- snapshot: FinBERT headline tone -0.05 (finbert_tone, 2026-12-02)
 
 ### Genting (MYX:3182)
-- tone: 1 stories from 1 sources, polarity -1.00, peak intensity 0.00, uncertainty 0.00 · 1 escalated
+- tone: 2 stories from 2 sources, polarity -1.00, peak intensity 0.00, uncertainty 0.00 · 2 escalated
 - 2026-12-02 (date only) www.thestar.com.my — FBM KLCI snaps five-day rally, holds above 1,600 [q 1.00, tone -1.0] ★
-- snapshot: FinBERT headline tone -0.07 (finbert_tone, 2026-12-01)
+- 2026-12-02 www.businesstoday.com.my — Genting Faces Earnings Pressure, As Weaker Performance In Malaysia And Singapore Weighs, CreditSights [q 0.80, tone -1.0] ★
+- snapshot: FinBERT headline tone -0.71 (finbert_tone, 2026-12-02)
 
 ### NVIDIA (XNAS:NVDA)
-- tone: 63 stories from 11 sources, polarity +0.11, peak intensity 0.33, uncertainty 0.08 · 20 escalated
+- tone: 66 stories from 13 sources, polarity +0.11, peak intensity 0.33, uncertainty 0.08 · 20 escalated
 - 2026-12-01 www.tikr.com — Intel Soars 6% as Chip Stocks Rebound From November Rout and Trump Eyes Nvidia Stake [q 0.85, tone +1.0] ★
 - 2026-12-01 Yahoo — Stocks Climb Buoyed By AI Trade as Nvidia Gains on Report of Trump Admin Considering a Stake in the Company [q 0.85, tone -1.0] ★
 - 2026-12-01 Yahoo — Opinion: SemiAnalysis Sees a Shorter Chip Downturn After the “Worst Start” Since 1994. Nvidia Is the Test [q 0.85, tone +0.0] ★
@@ -101,6 +112,21 @@ Generated 2026-12-02 06:57 UTC · slot `all` · 48848 articles in the corpus, 91
 | 10y minus 2y Treasury spread, % | 0.19 | 2026-11-30 | -0.06 | fred |
 | US unemployment rate, % | 4.10 | 2026-10-01 | -0.1 | fred |
 | CBOE VIX, index | 21.96 | 2026-11-30 | -1.85 | fred |
+
+## Collection
+
+| at (UTC) | source | status | fetched | kept | stored | detail |
+|---|---|---|---|---|---|---|
+| 10:07 | finbert_tone | ok | 20 | 0 | 0 | facts 20; scored 47 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
+| 10:07 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 10:07 | twse_openapi | ok | 8 | 0 | 0 | facts 5;  |
+| 10:07 | jin10_flash | degraded | 15 | 15 | 15 | facts 0; window not covered back to 2026-12-01 22:45Z; the oldest item read is 2 |
+| 10:07 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 10:07 | nst_business | degraded | 150 | 146 | 140 | window overflow: all 150 dated items are newer than the window's start (2026-12- |
+| 10:06 | fmt_business | degraded | 50 | 50 | 50 | window overflow: all 50 dated items are newer than the window's start (2026-12-0 |
+| 10:06 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Genting, Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal |
+| 10:06 | google_news | ok | 38 | 37 | 33 | named the company: 18 of 37 (lowest: Genting 2/12, Tenaga 5/13, Maybank 6/7) |
+| 10:06 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 
 ---
 

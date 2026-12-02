@@ -1,18 +1,109 @@
 {
-  "collection": [],
+  "collection": [
+    {
+      "at": "2026-12-02T10:07:09.962732+00:00",
+      "detail": "facts 20; scored 47 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 20,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-02T10:07:08.919479+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-02T10:07:08.902410+00:00",
+      "detail": "facts 5; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-02T10:07:03.798531+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-01 22:45Z; the oldest item read is 2026-12-02 09:47Z, so 11.0h of the window was never served",
+      "fetched": 15,
+      "kept": 15,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 15
+    },
+    {
+      "at": "2026-12-02T10:07:02.639854+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-02T10:07:00.818385+00:00",
+      "detail": "window overflow: all 150 dated items are newer than the window's start (2026-12-01 10:06Z); the oldest is 2026-12-01 11:51Z, so 1.7h scrolled off unseen; read 3 pages, the most this feed may; page 2 starts 4.4h before page 1 ends (2026-12-02 02:41Z under 2026-12-02 07:02Z): the items between were served by neither",
+      "fetched": 150,
+      "kept": 146,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 140
+    },
+    {
+      "at": "2026-12-02T10:06:54.606961+00:00",
+      "detail": "window overflow: all 50 dated items are newer than the window's start (2026-12-01 10:06Z); the oldest is 2026-12-01 21:20Z, so 11.2h scrolled off unseen",
+      "fetched": 50,
+      "kept": 50,
+      "source": "fmt_business",
+      "status": "degraded",
+      "stored": 50
+    },
+    {
+      "at": "2026-12-02T10:06:53.797137+00:00",
+      "detail": "read but empty: Genting, Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-02T10:06:52.757016+00:00",
+      "detail": "named the company: 18 of 37 (lowest: Genting 2/12, Tenaga 5/13, Maybank 6/7)",
+      "fetched": 38,
+      "kept": 37,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 33
+    },
+    {
+      "at": "2026-12-02T10:06:50.412689+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: Petronas Chemicals, IHH, Press Metal",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    }
+  ],
   "counts": {
-    "articles": 48848,
+    "articles": 49086,
     "documents": 0,
-    "escalated": 6518,
+    "escalated": 6527,
     "events": 4436,
     "failed_sweeps": 119,
-    "linked": 23911,
-    "observations": 9197,
+    "linked": 23932,
+    "observations": 9222,
     "series": 31,
-    "sweeps": 2006
+    "sweeps": 2016
   },
   "day": "2026-12-02",
-  "generated_at": "2026-12-02 06:57 UTC",
+  "generated_at": "2026-12-02 10:08 UTC",
   "macro": [
     {
       "change": "-0.08",
@@ -146,21 +237,47 @@
   "names": [
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 2,
       "events": [],
       "instrument_id": "MYX:1155",
       "label": "Maybank",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-01",
+          "known_at": "2026-12-02",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-01",
+          "period_end": "2026-12-02",
           "source": "finbert_tone",
-          "value": "0.49"
+          "value": "0.64"
         }
       ],
       "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN0hNc3dHM3VZU1ltUmlQNUoxcnE1SGgxenlRUktoYTI3TVNLa0o2a250RlhPb0lOMjZhV01lSTBHWnFxMFRlN3o3ZzBOYkd4cFFUVTFrRUVrQVBhZml3c2VnS0J6SkVCVExOb2R3bFlpTXgtV3ZiWktya1FKWHZsdkpfcDNvSDBQVWZaV1dNa2ZndFozWm5ZU0NLTnhkMllmVjJzblZGNVpDUTBsZ0hN?oc=5",
+          "domain": "www.klsescreener.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-02T01:09:41+00:00",
+          "quality": 0.65,
+          "title": "Maybank in MCMTC tie-up to support mid-tier companies\u2019 growth",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY3ZFdWcxa1VmQXROVHpzbE43V1pTcDRMY1NsSG02OUstNGdVdnhPNk9KRlBOWG4yTnZoY3JmdlkzMHhjZk9odDdCaTRiSHMyNGJva01HdVkzOE5zR0R4UnJkdHZ1WmpzanBPSUlnWURlaTZsa3hrUTFKSUVFQWtweE9HUDVmN3NmTUhzMDEtZFRMMnBmN05XYzNWS25tbHVVUF8yUzJMTWlmWFg0dlVFUk9fNVZHelZ1UkE?oc=5",
+          "domain": "nextinsight.net",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-01T21:47:50+00:00",
+          "quality": 0.65,
+          "title": "MAYBANK\u2019S TOP PICKS: Attractive Targets, Different Risks",
+          "uncertainty": 1.0
+        },
         {
           "day": "2026-12-01",
           "doc_id": "web_search:https://bernama.com/en/market/news.php?id=2641676",
@@ -173,31 +290,44 @@
           "quality": 1.0,
           "title": "BERNAMA - Bursa Malaysia Ends At Intraday High As Late Buying Lifts Banking, Utility Stocks",
           "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQc0JXTkZJRGRnbVlEQktuMlQyVktKR0NEMEJLbWREcTVQSW0tSHFXRmJGb1NwQy1vUWFZRkJENjlId1RnbXRpdlhxZmEtb3JyaFBEaXJNeFpEMXkzN0xWZWhMVkRScXJVMFhfZjJHOWtNTVcydDdGM0F4ei04dm1leTB4cENBU0RabUNkNzR0eC04RkoyR09NWC0yWWtSMHE1djMwdUhEYVo4ZXVoSUpiU1NvQzRfUXNZSGJGUUVBMFRTUHluYnJvaV9xWXdfYWtNNHJwUWR2RUtscm5UWmlOOWJLMHpmTzhOTUdkLVFEX0hhY0NOWjMzSDdB?oc=5",
+          "domain": "www.klsescreener.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-01T14:35:05+00:00",
+          "quality": 0.65,
+          "title": "PetDag, Microlink, Nexgram, Zetrix AI, Cypark, Astro, Maybank, EcoWorld, Datasonic, UMS Integration, Johan, Warisan TC & Lien Hoe",
+          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 1,
-        "polarity_mean": 0.0,
-        "sources": 1,
-        "uncertainty_mean": 0.0
+        "n": 4,
+        "polarity_mean": 0.25,
+        "sources": 3,
+        "uncertainty_mean": 0.25
       },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 1,
+      "escalated": 4,
       "events": [],
       "instrument_id": "MYX:5347",
       "label": "Tenaga",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-01",
+          "known_at": "2026-12-02",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-01",
+          "period_end": "2026-12-02",
           "source": "finbert_tone",
-          "value": "0.54"
+          "value": "-0.14"
         }
       ],
       "stories": [
@@ -215,6 +345,45 @@
           "uncertainty": 0.0
         },
         {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTk1KMnpka000QjItbExLOG1Qamd2RjlqT0J2LWtsa3NyamZldy1GOXNCZk5kbXRydXV0VGF0bDFRTGtRN3U5TWpXYWtfUEk5MHctcVRWamNzRkxYZGdZVG9tLVNoN09BTW5YeUVXTEJYS3lVdFJPS2tqNDNMMWJVN0FibzNmenpXNlJYR2h6a1AzUHFrUTZ2UUFoQ210Q2t1S1lhRGVWXzlJMjA?oc=5",
+          "domain": "www.businesstoday.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-02T09:35:22+00:00",
+          "quality": 0.8,
+          "title": "Adnex Secures RM28 Million Fit Out Contract At Menara TNB Gold",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TWFBVTkF5YnVqa09RWkdnVXEtRTFFUHY3VUVCaW5YaTgyU2dpaHM2Wk1vcGpWa2dJai1zSTZTU3R5TVZ6WXYwVlZVcFNlYUdv?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-02T02:17:25+00:00",
+          "quality": 0.8,
+          "title": "BIMB cuts Tenaga's outlook amid data centre, tariff uncertainties",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa3Rtc3A5Zm9Qb0VsRUoxZzVWTTVhNlNoQW9ELXBQSXRtSWJBQmljX0dUS3BKSVh1TGtqMXhGOVNwZkdyU0Zxb2VYNEM1dXV3SjN4eEgxVUwwWnpEVkl0VmQ0QkZwbkJJSFU1TFBfM1gzM3NVVVlIVVRVcWM5eWNuWkdqb3ZKRER2ZFd6XzNjUldZdnNkaHc1bFQtQQ?oc=5",
+          "domain": "tradersunion.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-02T02:25:44+00:00",
+          "quality": 0.65,
+          "title": "BIMB Securities cuts Tenaga forecasts amid data centre and tariff uncertainty",
+          "uncertainty": 1.0
+        },
+        {
           "day": "2026-12-01",
           "doc_id": "web_search:https://bernama.com/en/market/news.php?id=2641676",
           "domain": "bernama.com",
@@ -226,14 +395,27 @@
           "quality": 1.0,
           "title": "BERNAMA - Bursa Malaysia Ends At Intraday High As Late Buying Lifts Banking, Utility Stocks",
           "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbnhGeVc5c1U1VjJNVUR5djlEZ01Bak84eUEwdEdqUkU2LTd2R011d2pGZVhPbFA5Smg0MEZRakZEQUFwOFhNU3FPS29OdXJ2a1lRZUxCVkgyTjVGSjBQOHJHM3F3WUV4MXdHdWt0UTRhdXQtOVFyWGF6X09wLXJ6SlNTS3ZOMjZLWjNVSGxyZk16dktDZVZZalhRU1doQ1B3SU44Mm9WQWVRdEY1aWlRbmZ5eHk3SDA?oc=5",
+          "domain": "newswav.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-02T08:13:00+00:00",
+          "quality": 0.65,
+          "title": "A rival to TNB? Govt says proposal for second electricity utility company needs closer scrutiny",
+          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 2,
-        "polarity_mean": 0.5,
-        "sources": 2,
-        "uncertainty_mean": 0.0
+        "n": 6,
+        "polarity_mean": 0.0,
+        "sources": 6,
+        "uncertainty_mean": 0.167
       },
       "upcoming": []
     },
@@ -246,11 +428,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-11-28",
+          "known_at": "2026-12-02",
           "label": "FinBERT headline tone",
-          "period_end": "2026-11-27",
+          "period_end": "2026-12-01",
           "source": "finbert_tone",
-          "value": "-0.18"
+          "value": "-0.66"
         }
       ],
       "stories": [
@@ -305,18 +487,18 @@
     },
     {
       "earnings": [],
-      "escalated": 2,
+      "escalated": 4,
       "events": [],
       "instrument_id": "MYX:5225",
       "label": "IHH",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-01",
+          "known_at": "2026-12-02",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-01",
+          "period_end": "2026-12-02",
           "source": "finbert_tone",
-          "value": "0.89"
+          "value": "0.58"
         }
       ],
       "stories": [
@@ -347,6 +529,32 @@
           "uncertainty": 0.23584905660377356
         },
         {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYlpsM1RzeUo0S0MyYUdmWFhKNHZkQUYwOFBuclBUcDBuOGE0d2Nwa2R4OWJvZnNmNWRNVmdZdFFfekJrYUI3RzlLUFpWcmt5V1E2OHFrR3M1dGFLM25idjBvZFVYbU1nTlNMRWJtVnJGMnBnc3N1Zmc4bTJUNUpvdG9qWmFsSjdFZ2hfYXF2OA?oc=5",
+          "domain": "retailnews.asia",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-02T06:48:41+00:00",
+          "quality": 0.65,
+          "title": "IHH Healthcare Lifts Third-Quarter Net Profit To RM679 Million",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYmN6M2lEMVU0dXQ5enFvc0RrQkZsUlYxU1JPUGtHcVoyU1ZkQURxZndjakVvZzRQa253c2JnS0VpVElIaDZwb0xDQUcxc1dndmMwV0xjeVpDMmpmUHdaR3RzUmZqSVBlQXBwTzBhd0ZaVTVaOFhzaDU1cWhTdU91M0toZ29lVnZFZ0ZJQmQ2UjROV2ZLcVRDY0NaVUZpVmVDNVBJeFJ6UGpUdUJMb1gwcTZVd1d6cVNsX1FGTg?oc=5",
+          "domain": "www.ad-hoc-news.de",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-02T00:10:35+00:00",
+          "quality": 0.65,
+          "title": "IHH Healthcare stock: Q3 net profit rises 10% to MYR679 million - ad-hoc-news.de",
+          "uncertainty": 0.0
+        },
+        {
           "day": "2026-12-01",
           "doc_id": "web_search:https://www.minichart.com.sg/2026/11/30/ihh-healthcare-keeps-buy-rating-as-singapore-turnaround-builds/",
           "domain": "www.minichart.com.sg",
@@ -358,14 +566,27 @@
           "quality": 0.85,
           "title": "IHH Healthcare Keeps BUY Rating as Singapore Turnaround Builds",
           "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVUJmaUxTSEhnd2hvS3dPalp2dy1ib0xMdHFZanFzOWVudnJJOGV1NDVGQ25XeDNaa2FiQ2hxUFV3MnpjbWcwZ1RDWnM4RkwweHQtVUtYNVZ2bS0wZ3ZNaE5STllyNWlNSmRfVGlPWG45d21aWS1yVHdna2R1ajBzV3hVNlpOUVJ4THRSdGZreGQwbmlFVlVKa21kRF9uUQ?oc=5",
+          "domain": "www.tipranks.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-02T09:33:41+00:00",
+          "quality": 0.65,
+          "title": "EPF Reports Disposal of IHH Healthcare Shares",
+          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 3,
-        "polarity_mean": 0.0,
-        "sources": 3,
-        "uncertainty_mean": 0.079
+        "n": 6,
+        "polarity_mean": 0.333,
+        "sources": 5,
+        "uncertainty_mean": 0.039
       },
       "upcoming": []
     },
@@ -378,11 +599,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-01",
+          "known_at": "2026-12-02",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-01",
           "source": "finbert_tone",
-          "value": "-0.30"
+          "value": "-0.05"
         }
       ],
       "stories": [
@@ -489,18 +710,18 @@
     },
     {
       "earnings": [],
-      "escalated": 1,
+      "escalated": 2,
       "events": [],
       "instrument_id": "MYX:3182",
       "label": "Genting",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-01",
+          "known_at": "2026-12-02",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-01",
+          "period_end": "2026-12-02",
           "source": "finbert_tone",
-          "value": "-0.07"
+          "value": "-0.71"
         }
       ],
       "stories": [
@@ -516,13 +737,26 @@
           "quality": 1.0,
           "title": "FBM KLCI snaps five-day rally, holds above 1,600",
           "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOEQ5bXZFemtILVRuYXFiLXdWa3psRDVmZ2E5QlZQLXlkSnZMVEZRa1RSTmo2NkVxUU14X3BWV0xrcERhSTlIaW10ZmRiSUxUc0l1cXdPQ0xGY0ZzdjNpeU0yQ1lzOWxDLVo1LVpJWDJZN3FzamdNRTFKUWw3UTUyQzlSUEI2Um1uZDZDNHBOWTNLR1lyM0tFbm9LNzE2R0pySUZTNEpOOVJTWVZuYzRQeGFwU3NPZzJHTlhCR0xSaTVYLVR3WjdyRTRHcHVZemszLTdaR1M3TzZ3Q3NQ?oc=5",
+          "domain": "www.businesstoday.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-02T03:07:57+00:00",
+          "quality": 0.8,
+          "title": "Genting Faces Earnings Pressure, As Weaker Performance In Malaysia And Singapore Weighs, CreditSights",
+          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 1,
+        "n": 2,
         "polarity_mean": -1.0,
-        "sources": 1,
+        "sources": 2,
         "uncertainty_mean": 0.0
       },
       "upcoming": []
@@ -779,10 +1013,10 @@
       ],
       "tone": {
         "intensity_max": 0.333,
-        "n": 63,
-        "polarity_mean": 0.111,
-        "sources": 11,
-        "uncertainty_mean": 0.083
+        "n": 66,
+        "polarity_mean": 0.106,
+        "sources": 13,
+        "uncertainty_mean": 0.079
       },
       "upcoming": []
     },
