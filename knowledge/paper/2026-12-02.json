@@ -1,0 +1,456 @@
+{
+  "day": "2026-12-02",
+  "written_at": "2026-12-02T22:47:00Z",
+  "phase": "full",
+  "week": 13,
+  "equity_usd": 1000.0,
+  "cash_usd": 1000.0,
+  "control_equity_usd": 849.48,
+  "control_return_to_date": -0.1505,
+  "drawdown": 0.0,
+  "control_drawdown": 0.1505,
+  "halted": false,
+  "marks": 64,
+  "positions": [],
+  "changes": [],
+  "control_changes": [],
+  "control_mark": {
+    "marked_on": "2026-12-02",
+    "equity_usd": 849.48,
+    "cash_usd": 196.68,
+    "positions_usd": 652.8,
+    "day_return": -0.0122,
+    "halted": true,
+    "note": "no change; the five 12-01 control_rebalance targets equal the held units; halted reads yes though docs/22 gives the control no halt"
+  },
+  "index_book": {
+    "mark": {
+      "marked_on": "2026-12-02",
+      "equity_usd": 953998.79,
+      "cash_usd": 191374.55,
+      "positions_usd": 762624.24,
+      "day_return": -0.0024,
+      "drawdown": 0.0467,
+      "held": 102,
+      "pending": 13
+    },
+    "cost_to_date_share_of_notional": 0.0119,
+    "since_2026_09_30": {
+      "index": -0.046,
+      "decided": 0.0,
+      "control": -0.1332
+    },
+    "dividends": [],
+    "changes": {
+      "position_changes": 46,
+      "add": 10,
+      "dividend": 1,
+      "open": 2,
+      "trim": 33,
+      "fees_usd": 113.41,
+      "fx_spread_usd": 220.34,
+      "slippage_usd": 410.03,
+      "cash_usd": -8536.9,
+      "no_change": 12,
+      "skipped_cash_floor": 40
+    },
+    "note": "the 12-01 monthly index_rebalance applied at the 12-02 Bursa close; the status line reads '102 of 98 names held'"
+  },
+  "caps": [
+    {
+      "cap": "largest name",
+      "value": "0.00%",
+      "limit": "25%",
+      "breached": false
+    },
+    {
+      "cap": "invested",
+      "value": "0.00%",
+      "limit": "80%",
+      "breached": false
+    },
+    {
+      "cap": "cash floor",
+      "value": "100.00%",
+      "limit": "20%",
+      "breached": false
+    },
+    {
+      "cap": "names held",
+      "value": "0",
+      "limit": "0",
+      "breached": false
+    },
+    {
+      "cap": "drawdown from peak",
+      "value": "0.00%",
+      "limit": "8% halts entries",
+      "breached": false
+    },
+    {
+      "cap": "turnover, 5 weekdays",
+      "value": "USD 0.00",
+      "limit": "USD 500.00",
+      "breached": false
+    }
+  ],
+  "prices": {
+    "bursa": "Wednesday 2026-12-02 closes",
+    "us": "Wednesday 2026-12-02 closes",
+    "fx": "MYR 4.157 per USD (bnm, 2026-12-02)"
+  },
+  "fundable": [
+    {
+      "instrument_id": "MYX:1155",
+      "lot_usd": 248.26,
+      "share": 0.248,
+      "round_trip": 0.0115,
+      "lots": 1
+    },
+    {
+      "instrument_id": "MYX:5183",
+      "lot_usd": 92.37,
+      "share": 0.092,
+      "round_trip": 0.0234,
+      "lots": 2
+    },
+    {
+      "instrument_id": "MYX:5225",
+      "lot_usd": 187.64,
+      "share": 0.188,
+      "round_trip": 0.0122,
+      "lots": 1
+    },
+    {
+      "instrument_id": "MYX:8869",
+      "lot_usd": 157.08,
+      "share": 0.157,
+      "round_trip": 0.0143,
+      "lots": 1
+    },
+    {
+      "instrument_id": "MYX:3182",
+      "lot_usd": 31.99,
+      "share": 0.032,
+      "round_trip": 0.0651,
+      "lots": 7
+    },
+    {
+      "instrument_id": "XNAS:NVDA",
+      "lot_usd": 151.72,
+      "share": 0.152,
+      "round_trip": 0.0159,
+      "lots": 1
+    }
+  ],
+  "over_cap": {
+    "MYX:5347": 0.314,
+    "XNAS:AAPL": 0.351,
+    "XNAS:MSFT": 0.477
+  },
+  "ledger": {
+    "mark_days": 39,
+    "gap": "no routine ran 2026-10-02..10-06; no paper page and no decision for those days; no decision is backdated"
+  },
+  "attribution": null,
+  "decision": {
+    "recorded": true,
+    "weights": {},
+    "thesis": "All cash, the seventy-sixth all-cash row. On 12-01 Press Metal fell 6.16% at 3.74 sigma and IHH 2.53% at 2.31 sigma, and the feedback page finds no collected cause for either; Genting's +3.85% came the session after a negative Moody's outlook, with Genting Malaysia rising alongside. On 12-02 Press Metal fell again to 6.53. No fundable name has a measured, sourced reason to beat cash over 21 sessions, and the control book is down 15.05% to date.",
+    "prediction_id": "paper-2026-12-02-allcash-21d-56e5",
+    "grades_on": "2027-01-04",
+    "confidence": 0.55,
+    "horizon": 21
+  },
+  "stores": {
+    "decided_targets": 76,
+    "predictions": 76,
+    "outcomes": 48,
+    "index_targets": 512,
+    "control_targets": 21,
+    "index_pending": 13,
+    "made_at": "2026-12-02T22:46:59Z"
+  },
+  "evidence": {
+    "feedback_pages": "knowledge/feedback/2026-12-01.md (0f5af0c)",
+    "session_2026_12_01": "Press Metal -6.16% (3.74 sigma) and IHH -2.53% (2.31 sigma), no collected cause; Genting +3.85% (1.91 sigma) with Genting Malaysia after a negative Moody's outlook",
+    "session_2026_12_02": "marked here; measured on the 2026-12-02 feedback page",
+    "phase": "week 13, full caps"
+  },
+  "mistakes": [
+    "Checked, holds: paper-2026-12-01-allcash-21d-95ea reason 2; Press Metal's 12-01 fall measured at 3.74 sigma with no cause.",
+    "Open: paper-2026-11-22-allcash-21d-88be is wrong if the control ends its 21 sessions to 2026-12-22 above USD 829.28; it is 849.48."
+  ],
+  "mistakes_checked": [
+    "paper-2026-12-01-allcash-21d-95ea: reason 2, Press Metal 11-30 rise without dated cause (holds)"
+  ],
+  "grades_due": [
+    {
+      "prediction_id": "paper-2026-11-03-allcash-21d-4d6c",
+      "on": "2026-12-03"
+    }
+  ],
+  "lessons": [
+    "A name crossing the single-name cap is a sizing fact, not a signal: Maybank's lot fell under 25% of equity on a 0.39% price fall."
+  ],
+  "dividend_boundary": {
+    "decided": "2026-10-10T15:25:31Z",
+    "control": "2026-10-10T15:25:31Z",
+    "index": "2026-10-10T15:25:31Z",
+    "note": "marks before it are not restated; no credit to the decided or control book yet"
+  },
+  "graded": [
+    {
+      "prediction_id": "paper-2026-09-11-allcash-21d-8bf9",
+      "benchmark": -0.024,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-12-allcash-21d-1661",
+      "benchmark": -0.024,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-13-allcash-21d-5baf",
+      "benchmark": -0.0237,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-14-allcash-21d-9d7e",
+      "benchmark": -0.0441,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-15-allcash-21d-af55",
+      "benchmark": -0.0466,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-16-allcash-21d-3865",
+      "benchmark": -0.0616,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-17-allcash-21d-7667",
+      "benchmark": -0.0616,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-18-allcash-21d-667a",
+      "benchmark": -0.0616,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-19-allcash-21d-b7bd",
+      "benchmark": -0.0557,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-20-allcash-21d-dbaf",
+      "benchmark": -0.0557,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-21-allcash-21d-c04f",
+      "benchmark": -0.0533,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-22-allcash-21d-33c5",
+      "benchmark": -0.0533,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-23-allcash-21d-b999",
+      "benchmark": -0.0469,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-24-allcash-21d-e5b2",
+      "benchmark": -0.0446,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-25-allcash-21d-468d",
+      "benchmark": -0.0433,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-26-allcash-21d-cf74",
+      "benchmark": -0.0435,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-27-allcash-21d-9d18",
+      "benchmark": -0.0435,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-28-allcash-21d-111e",
+      "benchmark": -0.0418,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-29-allcash-21d-7831",
+      "benchmark": -0.0266,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-30-allcash-21d-ee21",
+      "benchmark": -0.0253,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-01-allcash-21d-5a1e",
+      "benchmark": -0.009,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-07-allcash-21d-2b2c",
+      "benchmark": -0.0466,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-08-allcash-21d-7bb6",
+      "benchmark": -0.0539,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-09-allcash-21d-81d7",
+      "benchmark": -0.0592,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-10-allcash-21d-f51e",
+      "benchmark": -0.0674,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-11-allcash-21d-071b",
+      "benchmark": -0.0674,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-12-allcash-21d-a3c9",
+      "benchmark": -0.0757,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-13-allcash-21d-8010",
+      "benchmark": -0.0499,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-14-allcash-21d-a9b4",
+      "benchmark": -0.0584,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-15-allcash-21d-8274",
+      "benchmark": -0.0583,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-16-allcash-21d-2b02",
+      "benchmark": -0.0509,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-17-allcash-21d-30d1",
+      "benchmark": -0.0509,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-18-allcash-21d-a632",
+      "benchmark": -0.0509,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-19-allcash-21d-1a60",
+      "benchmark": -0.0605,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-20-allcash-21d-ee1f",
+      "benchmark": -0.0825,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-21-allcash-21d-2c51",
+      "benchmark": -0.0901,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-22-allcash-21d-b718",
+      "benchmark": -0.1251,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-23-allcash-21d-ad68",
+      "benchmark": -0.0863,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-24-allcash-21d-e08b",
+      "benchmark": -0.0863,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-25-allcash-21d-46fb",
+      "benchmark": -0.0863,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-26-allcash-21d-67b8",
+      "benchmark": -0.0939,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-27-allcash-21d-076d",
+      "benchmark": -0.1046,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-28-allcash-21d-bc1b",
+      "benchmark": -0.106,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-29-allcash-21d-2ead",
+      "benchmark": -0.0972,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-30-allcash-21d-2d1d",
+      "benchmark": -0.0905,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-31-allcash-21d-2c78",
+      "benchmark": -0.0905,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-11-01-allcash-21d-2da8",
+      "benchmark": -0.0905,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-11-02-allcash-21d-245e",
+      "benchmark": -0.1149,
+      "correct": true
+    }
+  ],
+  "closes": {
+    "MYX:1155": 10.32,
+    "MYX:5347": 13.04,
+    "MYX:5183": 3.84,
+    "MYX:5225": 7.8,
+    "MYX:8869": 6.53,
+    "MYX:3182": 1.33,
+    "XNAS:NVDA": 151.72,
+    "XNAS:AAPL": 350.95,
+    "XNAS:MSFT": 476.54
+  },
+  "closes_note": "Bursa and US 2026-12-02 closes"
+}
