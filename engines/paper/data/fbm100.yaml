@@ -1,6 +1,7 @@
 # The index book's universe: Bursa's FTSE Bursa Malaysia Top 100 (FBM100) -
-# the 30 FBM KLCI names plus the 70 FBM Mid 70 names - after the June 2026
-# semi-annual review (effective 2026-06-22).
+# the 50 FBM KLCI names plus the 50 FBM Mid Cap (formerly Mid 70) names -
+# after the December 2026 semi-annual review (effective 2026-12-21), applied
+# only as far as it can be cited (see DECEMBER 2026 REVIEW below).
 #
 # STILL NOT the official constituent list. Bursa publishes that as
 # FBM100_Constituents_List_<Mon><YYYY>.pdf after each June and December review;
@@ -48,6 +49,34 @@
 #   https://www.nst.com.my/amp/business/corporate/2026/08/1515699/bursa-malaysia-ftse-russell-enhance-fbm-klci-fbm-70
 #   https://www.lseg.com/content/dam/ftse-russell/en_us/documents/policy-documents/ftse-bursa-malaysia-index-series-enhancement-faq.pdf
 #
+# DECEMBER 2026 REVIEW (announced 2026-12-03, effective at the start of
+# business 2026-12-21; read through web-search extracts on 2026-12-04, the
+# pages themselves not opened - this session cannot reach the hosts) [DEC26]:
+#   - KLCI 30 -> 50: all 30 existing constituents stay; 20 Mid 70 names are
+#     promoted, entering at 50% of final weight, the rest at the June 2027
+#     review. All 20 were already in this file as MID70; their segment is now
+#     KLCI.
+#   - FBM Mid 70 -> FTSE Bursa Malaysia Mid Cap Index (FBMMCAP), 70 -> 50. The
+#     segment key stays MID70 so nothing that reads it breaks.
+#   - Leaving the Mid 70 besides the 20 promoted: AirAsia Group, Hap Seng
+#     Consolidated, Oriental Holdings, Tanco Holdings and Zetrix AI. Four are
+#     removed below. "AirAsia Group" is NOT applied: this file holds both
+#     Capital A (MYX:5099) and AirAsia X (MYX:5238) and no extract names the
+#     code, so which one leaves is not cited.
+#   - Joining FBMMCAP (so the FBM100): MTT Shipping and Logistics, NationGate
+#     Holdings, SkyeChip, Southern Cable Group and TMK Chemical. NOT added: no
+#     extract gives their Bursa codes. Add them when the codes are cited.
+#   - KLCI reserve list: Bursa Malaysia, Genting Malaysia, Sunway REIT, UWC,
+#     Yinson Holdings.
+#   So this file holds 94 names (50 + 44) where the FBM100 holds 100; the
+#   index book skips what it does not hold, as before.
+#   https://www.lseg.com/en/media-centre/press-releases/ftse-russell/2026/ftse-rusel-bursa-malaysia-announce-first-phase-index-enhance-semi-annual-review-dec-2026
+#   https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-expands-to-50-stocks-who-made-the-cut
+#   https://www.nst.com.my/business/corporate/2026/12/1591650/bursa-malaysia-ftse-russell-name-20-new-constituents-fbm-klci
+#   https://www.businesstoday.com.my/2026/12/03/bursa-expands-fbm-klci-to-50-stocks-names-20-new-constituents-effective-dec-21/
+#   https://themalaysianreserve.com/2026/12/03/fbm-klci-expands-to-50-stocks-on-dec-21-adding-alliance-bank-sime-darby-and-18-others/
+#   https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810
+#
 # Sources for the changes below, by review:
 #   [JUN24]  https://www.bursamalaysia.com/sites/5d809dcf39fba22790cad230/assets/667a3b3acd34aa3200ac1f8c/FBMKLCI_Constituents_List_Jun24.pdf
 #            https://www.exchange-handbook.co.uk/media-and-resources/news/ftse-bursa-malaysia-index-series-semi-annual-review-june-2024-202466/
@@ -65,6 +94,8 @@
 #            https://www.klsescreener.com/v2/news/view/1733015/ioi-properties-enters-fbm-klci-sime-darby-drops-to-mid-70
 #
 # Removed from the memory list, each out of the FBM100 and not re-added since:
+#   MYX:0138 Zetrix AI, MYX:4006 Oriental Holdings, MYX:2429 Tanco Holdings,
+#     MYX:3034 Hap Seng Consolidated - Mid 70 exclusions [DEC26]
 #   MYX:6599 AEON Co. (M), MYX:6399 Astro Malaysia Holdings, MYX:5199 Hibiscus
 #     Petroleum - Mid 70 exclusions [JUN24]
 #   MYX:4162 British American Tobacco (Malaysia), MYX:5284 Lotte Chemical Titan,
@@ -81,10 +112,10 @@
 #     had already stopped quoting it (knowledge/paper/2026-09-30.md: HTTP 404).
 #     https://www.nst.com.my/amp/business/corporate/2025/08/1265182/fgv-exit-bursa-ending-13-year-run-mega-ipo
 #     https://bernama.com/lite/news.php?id=2461790
-as_of: 2026-10-28
-source: "June 2026 review and every review since June 2024 replayed over a list first written from memory (2026-09-25); Mid 70 names no review touched still unchecked; two Mid 70 names unidentified"
-review: "June 2026"
-segments: {KLCI: 30, MID70: 68}
+as_of: 2026-12-04
+source: "December 2026 review (announced 2026-12-03, effective 2026-12-21) and every review since June 2024 replayed over a list first written from memory (2026-09-25); Mid 70 names no review touched still unchecked; two Mid 70 names unidentified; one December 2026 exit and five inclusions not applied (see header)"
+review: "December 2026"
+segments: {KLCI: 50, MID70: 44}
 names:
   # FBM KLCI (30)
   - {id: "MYX:1155", name: "Malayan Banking", segment: KLCI}
@@ -120,12 +151,12 @@ names:
   # FBM Mid 70 (68 here; two members unidentified - see above)
   - {id: "MYX:3182", name: "Genting", segment: MID70} # was KLCI; KLCI exclusion, Mid 70 inclusion [DEC24]
   - {id: "MYX:4715", name: "Genting Malaysia", segment: MID70} # was KLCI; KLCI exclusion, Mid 70 inclusion [DEC24]
-  - {id: "MYX:4197", name: "Sime Darby", segment: MID70} # was KLCI; KLCI exclusion, Mid 70 inclusion [JUN26]
-  - {id: "MYX:7084", name: "QL Resources", segment: MID70}
-  - {id: "MYX:5246", name: "Westports Holdings", segment: MID70}
-  - {id: "MYX:0166", name: "Inari Amertron", segment: MID70}
-  - {id: "MYX:3336", name: "IJM Corporation", segment: MID70}
-  - {id: "MYX:2488", name: "Alliance Bank Malaysia", segment: MID70}
+  - {id: "MYX:4197", name: "Sime Darby", segment: KLCI} # promoted from Mid 70, phase 1 at half weight [DEC26]
+  - {id: "MYX:7084", name: "QL Resources", segment: KLCI} # promoted from Mid 70, phase 1 at half weight [DEC26]
+  - {id: "MYX:5246", name: "Westports Holdings", segment: KLCI} # promoted from Mid 70, phase 1 at half weight [DEC26]
+  - {id: "MYX:0166", name: "Inari Amertron", segment: KLCI} # promoted from Mid 70, phase 1 at half weight [DEC26]
+  - {id: "MYX:3336", name: "IJM Corporation", segment: KLCI} # promoted from Mid 70, phase 1 at half weight [DEC26]
+  - {id: "MYX:2488", name: "Alliance Bank Malaysia", segment: KLCI} # promoted from Mid 70, phase 1 at half weight [DEC26]
   - {id: "MYX:5258", name: "Bank Islam Malaysia", segment: MID70}
   # Malaysia Building Society renamed itself MBSB Berhad, code unchanged; Yahoo
   # lists 1171.KL as "MBSB Berhad" (price_cache.db listed_name, 2026-10-28).
@@ -138,37 +169,36 @@ names:
   - {id: "MYX:1818", name: "Bursa Malaysia", segment: MID70}
   - {id: "MYX:5264", name: "Malakoff Corporation", segment: MID70}
   - {id: "MYX:3069", name: "Mega First Corporation", segment: MID70}
-  - {id: "MYX:5209", name: "Gas Malaysia", segment: MID70}
-  - {id: "MYX:7277", name: "Dialog Group", segment: MID70}
+  - {id: "MYX:5209", name: "Gas Malaysia", segment: KLCI} # promoted from Mid 70, phase 1 at half weight [DEC26]
+  - {id: "MYX:7277", name: "Dialog Group", segment: KLCI} # promoted from Mid 70, phase 1 at half weight [DEC26]
   - {id: "MYX:1899", name: "Batu Kawan", segment: MID70}
-  - {id: "MYX:2089", name: "United Plantations", segment: MID70}
+  - {id: "MYX:2089", name: "United Plantations", segment: KLCI} # promoted from Mid 70, phase 1 at half weight [DEC26]
   - {id: "MYX:5126", name: "Sarawak Oil Palms", segment: MID70}
-  - {id: "MYX:5031", name: "TIME dotCom", segment: MID70}
+  - {id: "MYX:5031", name: "TIME dotCom", segment: KLCI} # promoted from Mid 70, phase 1 at half weight [DEC26]
   # MY E.G. Services renamed Zetrix AI on 2025-07-03, code unchanged:
   # https://www.businesstoday.com.my/2025/06/30/myeg-rebrands-to-zetrix-ai-effective-july-3/
-  - {id: "MYX:0138", name: "Zetrix AI", segment: MID70}
   - {id: "MYX:3255", name: "Heineken Malaysia", segment: MID70}
   - {id: "MYX:2836", name: "Carlsberg Brewery Malaysia", segment: MID70}
   - {id: "MYX:5306", name: "Farm Fresh", segment: MID70}
   - {id: "MYX:5102", name: "Guan Chong", segment: MID70}
   - {id: "MYX:6633", name: "Leong Hup International", segment: MID70}
   - {id: "MYX:5318", name: "DXN Holdings", segment: MID70}
-  - {id: "MYX:5878", name: "KPJ Healthcare", segment: MID70}
+  - {id: "MYX:5878", name: "KPJ Healthcare", segment: KLCI} # promoted from Mid 70, phase 1 at half weight [DEC26]
   - {id: "MYX:7153", name: "Kossan Rubber Industries", segment: MID70}
-  - {id: "MYX:7113", name: "Top Glove Corporation", segment: MID70}
+  - {id: "MYX:7113", name: "Top Glove Corporation", segment: KLCI} # promoted from Mid 70, phase 1 at half weight [DEC26]
   - {id: "MYX:5168", name: "Hartalega Holdings", segment: MID70}
-  - {id: "MYX:3794", name: "Malayan Cement", segment: MID70}
+  - {id: "MYX:3794", name: "Malayan Cement", segment: KLCI} # promoted from Mid 70, phase 1 at half weight [DEC26]
   - {id: "MYX:4731", name: "Scientex", segment: MID70}
-  - {id: "MYX:5263", name: "Sunway Construction Group", segment: MID70}
+  - {id: "MYX:5263", name: "Sunway Construction Group", segment: KLCI} # promoted from Mid 70, phase 1 at half weight [DEC26]
   - {id: "MYX:7161", name: "Kerjaya Prospek Group", segment: MID70}
-  - {id: "MYX:5288", name: "Sime Darby Property", segment: MID70}
+  - {id: "MYX:5288", name: "Sime Darby Property", segment: KLCI} # promoted from Mid 70, phase 1 at half weight [DEC26]
   - {id: "MYX:5099", name: "Capital A", segment: MID70}
   - {id: "MYX:5032", name: "Bintulu Port Holdings", segment: MID70}
   - {id: "MYX:5005", name: "Unisem (M)", segment: MID70}
-  - {id: "MYX:0097", name: "ViTrox Corporation", segment: MID70}
+  - {id: "MYX:0097", name: "ViTrox Corporation", segment: KLCI} # promoted from Mid 70, phase 1 at half weight [DEC26]
   - {id: "MYX:7160", name: "Pentamaster Corporation", segment: MID70}
-  - {id: "MYX:0128", name: "Frontken Corporation", segment: MID70}
-  - {id: "MYX:3867", name: "Malaysian Pacific Industries", segment: MID70}
+  - {id: "MYX:0128", name: "Frontken Corporation", segment: KLCI} # promoted from Mid 70, phase 1 at half weight [DEC26]
+  - {id: "MYX:3867", name: "Malaysian Pacific Industries", segment: KLCI} # promoted from Mid 70, phase 1 at half weight [DEC26]
   - {id: "MYX:0208", name: "Greatech Technology", segment: MID70}
   - {id: "MYX:9822", name: "SAM Engineering & Equipment (M)", segment: MID70}
   - {id: "MYX:8664", name: "S P Setia", segment: MID70}
@@ -178,12 +208,9 @@ names:
   - {id: "MYX:5235SS", name: "KLCC Property Holdings", segment: MID70}
   - {id: "MYX:5176", name: "Sunway Real Estate Investment Trust", segment: MID70}
   - {id: "MYX:5212", name: "Pavilion Real Estate Investment Trust", segment: MID70}
-  - {id: "MYX:5227", name: "IGB Real Estate Investment Trust", segment: MID70}
+  - {id: "MYX:5227", name: "IGB Real Estate Investment Trust", segment: KLCI} # promoted from Mid 70, phase 1 at half weight [DEC26]
   # Not in the memory list; each a Mid 70 inclusion not excluded since.
-  - {id: "MYX:4006", name: "Oriental Holdings", segment: MID70} # [DEC24]
-  - {id: "MYX:2429", name: "Tanco Holdings", segment: MID70} # [DEC24]
-  - {id: "MYX:5337", name: "Eco-Shop Marketing", segment: MID70} # [DEC25]
-  - {id: "MYX:3034", name: "Hap Seng Consolidated", segment: MID70} # [DEC25]
+  - {id: "MYX:5337", name: "Eco-Shop Marketing", segment: KLCI} # promoted from Mid 70, phase 1 at half weight [DEC26]
   - {id: "MYX:3301", name: "Hong Leong Industries", segment: MID70} # [DEC25]
   - {id: "MYX:0151", name: "Kelington Group", segment: MID70} # [DEC25]
   - {id: "MYX:5038", name: "KSL Holdings", segment: MID70} # [DEC25]
