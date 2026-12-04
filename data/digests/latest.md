@@ -1,6 +1,6 @@
 # Digest 2026-12-04
 
-Generated 2026-12-04 21:07 UTC · slot `all` · 50534 articles in the corpus, 9422 observations, 4450 events in the fact book.
+Generated 2026-12-04 22:41 UTC · slot `all` · 50980 articles in the corpus, 9477 observations, 4452 events in the fact book.
 
 ## The book
 
@@ -38,40 +38,42 @@ Generated 2026-12-04 21:07 UTC · slot `all` · 50534 articles in the corpus, 94
 - snapshot: FinBERT headline tone -0.44 (finbert_tone, 2026-12-04)
 
 ### NVIDIA (XNAS:NVDA)
-- tone: 108 stories from 32 sources, polarity -0.03, peak intensity 0.33, uncertainty 0.10 · 37 escalated
+- tone: 269 stories from 58 sources, polarity -0.13, peak intensity 0.67, uncertainty 0.10 · 107 escalated
+- 2026-12-04 finance.yahoo.com — NVIDIA delays quarterly filing amid Huang probe and control failures [q 1.00, tone -1.0] ★
+- 2026-12-04 finance.yahoo.com — Three money managers who won't touch crypto, and one who will [q 1.00, tone +0.0] ★
+- 2026-12-04 seekingalpha.com — Nvidia: The Huang Handicap Is Now 9.2x [q 1.00, tone +1.0] ★
 - 2026-12-04 www.nst.com.my — Wall Street ends mixed after US senators grill Nvidia CEO [q 1.00, tone +1.0] ★
 - 2026-12-03 finance.yahoo.com — Bitcoin slides after encryption alert, Nvidia dips as CEO grilled [q 1.00, tone -1.0] ★
-- 2026-12-03 www.fool.com — Is Nvidia Stock a Buy Right Now? [q 0.85, tone +1.0] ★
-- 2026-12-03 Yahoo — NVDA, MU: Why BofA Sees No Slowdown in Chip Demand [q 0.85, tone +1.0] ★
-- 2026-12-03 Yahoo — How major US stock indexes fared Thursday 12/3/2026 [q 0.85, tone -1.0] ★
-- 2026-12-03 Yahoo — Nebius Group (NBIS) Just Gave Investors Something To Think About [q 0.85, tone -1.0] ★
-- 2026-12-03 Yahoo — Nvidia's Huang Faced a Grilling in Congress. Stocks Were Mixed. [q 0.85, tone +0.0] ★
-- 2026-12-03 Yahoo — Jensen Huang Sheds Usual Bravado in Senate Hearing [q 0.85, tone -1.0] ★
-- snapshot: P/E (ttm) 16.16 (finnhub, 2026-12-03) · P/B 28.81 (finnhub, 2026-12-03) · EPS (ttm) 9.31 (finnhub, 2026-12-03) · dividend yield 0.03 (finnhub, 2026-12-03) · beta 2.37 (finnhub, 2026-12-03) · 52w high 243.37 (finnhub, 2026-12-03) · 52w low 124.50 (finnhub, 2026-12-03) · target (consensus) 255.81 (fmp, 2026-12-04) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.06 (marketaux_news, 2026-12-02) · FinBERT headline tone -0.00 (finbert_tone, 2026-12-03) · revenue (last quarter) 96.22bn (sec_xbrl, 2026-08-26) · net income (last quarter) 59.69bn (sec_xbrl, 2026-08-26) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
+- 2026-12-04 www.tikr.com — If AI Slows, Trump’s Top Economist Says US Growth “Would Be Slightly Negative.” Nvidia Carries That Weight [q 0.85, tone +0.3] ★
+- 2026-12-04 Yahoo — Nvidia's Delayed 10-Q Adds to Anxiety [q 0.85, tone -0.5] ★
+- 2026-12-04 Yahoo — Nvidia Is Plunging on Expected Delay of 10-Q Filing. Experts Weigh in on Why. [q 0.85, tone -1.0] ★
+- event 2026-12-04 insider_filing — 4: FORM 4 (edgar)
+- snapshot: P/E (ttm) 16.16 (finnhub, 2026-12-04) · P/B 28.81 (finnhub, 2026-12-04) · EPS (ttm) 9.31 (finnhub, 2026-12-04) · dividend yield 0.03 (finnhub, 2026-12-04) · beta 2.37 (finnhub, 2026-12-04) · 52w high 243.37 (finnhub, 2026-12-04) · 52w low 124.50 (finnhub, 2026-12-04) · target (consensus) 255.81 (fmp, 2026-12-04) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.06 (marketaux_news, 2026-12-02) · FinBERT headline tone -0.15 (finbert_tone, 2026-12-04) · revenue (last quarter) 96.22bn (sec_xbrl, 2026-08-26) · net income (last quarter) 59.69bn (sec_xbrl, 2026-08-26) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
 
 ### Apple (XNAS:AAPL)
-- tone: 42 stories from 27 sources, polarity +0.10, peak intensity 0.33, uncertainty 0.03 · 11 escalated
+- tone: 82 stories from 42 sources, polarity +0.11, peak intensity 0.33, uncertainty 0.05 · 24 escalated
+- 2026-12-04 finance.yahoo.com — Three money managers who won't touch crypto, and one who will [q 1.00, tone +0.0] ★
 - 2026-12-03 finance.yahoo.com — Thrive Security Advisory: Emerging Threats to Cryptographic Security [q 1.00, tone +0.0] ★
+- 2026-12-04 Yahoo — Global Wearable and IoMT Medical Devices Market Report 2026-2030 | Capitalize on AI Remote Monitoring with Key Players Apple, Samsung, Abbott, and Medtronic [q 0.85, tone +1.0] ★
+- 2026-12-04 Yahoo — General Electric (GE) Stock Is Facing A Michael Burry Short Bet [q 0.85, tone +0.0] ★
+- 2026-12-04 Yahoo — Anthropic Stock Joins Nasdaq 100 As Encryption Warning Draws Attention [q 0.85, tone -1.0] ★
+- 2026-12-04 Yahoo — SpaceX’s 2027 EPS Estimate Rose From 15 Cents to $4.45. At 35x, It Trades Cheaper Than Apple [q 0.85, tone +1.0] ★
+- 2026-12-04 livemint.com — Anthropic to join Nasdaq 100: Artificial intelligence company goes elite along with tech giants like Apple, Nvidia [q 0.85, tone +0.0] ★
 - 2026-12-03 Yahoo — Cybersecurity stocks pop on new encryption warnings [q 0.85, tone +1.0] ★
-- 2026-12-03 Yahoo — How Investors May Respond To Apple (AAPL) Backing Quantum Safe Encryption [q 0.85, tone +0.0] ★
-- 2026-12-03 finance.yahoo.com — Apple's HomeView Could Lift Shrinking Wearables, Evercore Says [q 0.80, tone -1.0] ★
-- 2026-12-03 kalkinemedia.com — Apple (NASDAQ:AAPL) Balances Strong Performance With Emerging Challenges [q 0.65, tone +1.0] ★
-- 2026-12-03 macdailynews.com — Apple’s iPhone captures record 50 percent of global smartphone revenue in Q3 2026 [q 0.65, tone +1.0] ★
-- 2026-12-03 www.fool.com — Will Greg Abel Keep Berkshire Hathaway’s Stakes in Apple, American Express, Coca-Cola, and Alphabet After Warren Buffett? [q 0.65, tone +0.0] ★
-- 2026-12-03 www.gurufocus.com — Buffett's Apple (AAPL) Bet Earns $150 Billion in Profit [q 0.65, tone +1.0] ★
-- snapshot: P/E (ttm) 37.99 (finnhub, 2026-12-03) · P/B 44.06 (finnhub, 2026-12-03) · EPS (ttm) 8.97 (finnhub, 2026-12-03) · dividend yield 0.51 (finnhub, 2026-12-03) · beta 1.09 (finnhub, 2026-12-03) · 52w high 360.83 (finnhub, 2026-12-03) · 52w low 243.42 (finnhub, 2026-12-03) · target (consensus) 341.03 (fmp, 2026-12-04) · analysts: buy 21 (finnhub, 2026-12-02) · analysts: hold 13 (finnhub, 2026-12-02) · analysts: sell 3 (finnhub, 2026-12-02) · vendor sentiment -0.23 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.26 (marketaux_news, 2026-12-03) · FinBERT headline tone 0.02 (finbert_tone, 2026-12-03) · revenue (last quarter) 114.48bn (sec_xbrl, 2026-11-03) · net income (last quarter) 30.71bn (sec_xbrl, 2026-11-03) · last EPS surprise % 3.64 (finnhub, 2026-11-08)
+- event 2026-12-03 insider_filing — 4: FORM 4 (edgar)
+- snapshot: P/E (ttm) 37.99 (finnhub, 2026-12-04) · P/B 44.06 (finnhub, 2026-12-04) · EPS (ttm) 8.97 (finnhub, 2026-12-04) · dividend yield 0.51 (finnhub, 2026-12-04) · beta 1.09 (finnhub, 2026-12-04) · 52w high 360.83 (finnhub, 2026-12-04) · 52w low 243.42 (finnhub, 2026-12-04) · target (consensus) 341.03 (fmp, 2026-12-04) · analysts: buy 21 (finnhub, 2026-12-02) · analysts: hold 13 (finnhub, 2026-12-02) · analysts: sell 3 (finnhub, 2026-12-02) · vendor sentiment -0.23 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.45 (marketaux_news, 2026-12-04) · FinBERT headline tone 0.11 (finbert_tone, 2026-12-04) · revenue (last quarter) 114.48bn (sec_xbrl, 2026-11-03) · net income (last quarter) 30.71bn (sec_xbrl, 2026-11-03) · last EPS surprise % 3.64 (finnhub, 2026-11-08)
 
 ### Microsoft (XNAS:MSFT)
-- tone: 41 stories from 21 sources, polarity +0.23, peak intensity 0.00, uncertainty 0.14 · 17 escalated
+- tone: 87 stories from 39 sources, polarity +0.08, peak intensity 0.67, uncertainty 0.08 · 38 escalated
+- 2026-12-04 finance.yahoo.com — OpenAI's miss exposes the AI trade's concentration problem [q 1.00, tone -1.0] ★
+- 2026-12-04 finance.yahoo.com — Microsoft’s (MSFT) Cloud Momentum Appears Priced In for 2027 [q 1.00, tone +1.0] ★
+- 2026-12-04 finance.yahoo.com — Three money managers who won't touch crypto, and one who will [q 1.00, tone +0.0] ★
 - 2026-12-03 finance.yahoo.com — Thrive Security Advisory: Emerging Threats to Cryptographic Security [q 1.00, tone +0.0] ★
-- 2026-12-03 www.tikr.com — Snowflake Admits It: “AI Margins Are Lower.” The Microsoft Contract Is Great News, But It Can’t Save Snowflake From a Less-Profitable Future [q 0.85, tone +1.0] ★
-- 2026-12-03 www.customerexperiencedive.com — Qualtrics appoints Microsoft, Amazon veteran chief customer officer [q 0.85, tone +0.0] ★
-- 2026-12-03 Yahoo — Desktop Virtualization in Manufacturing Market Forecast to Grow from $1.55 Billion (2025) to $5.26 Billion by 2035, Profiling Microsoft, AWS, Citrix, VMware, Nutanix, Dell & Other Key Players [q 0.85, tone +1.0] ★
-- 2026-12-03 Yahoo — Brazil Digital Transformation Market Forecast to Grow from $14.50 Billion (2025) to $51.44 Billion by 2035, Profiling TOTVS, Microsoft, Vivo, Itau Unibanco, Stefanini, Nubank & Other Key Players [q 0.85, tone +1.0] ★
-- 2026-12-03 Yahoo — Nebius Soars 10% on Snowflake Expansion: Enterprise Pipeline Is “Turning Into Live Customers” [q 0.85, tone +1.0] ★
-- 2026-12-03 Yahoo — Cybersecurity stocks pop on new encryption warnings [q 0.85, tone +1.0] ★
-- 2026-12-03 Yahoo — SPYR, Inc. Outlines Short- and Long-Term Growth Strategy for Ledjr AI [q 0.85, tone +1.0] ★
-- snapshot: P/E (ttm) 24.81 (finnhub, 2026-12-03) · P/B 6.26 (finnhub, 2026-12-03) · EPS (ttm) 19.15 (finnhub, 2026-12-03) · dividend yield 0.79 (finnhub, 2026-12-03) · beta 1.06 (finnhub, 2026-12-03) · 52w high 559.15 (finnhub, 2026-12-03) · 52w low 349.20 (finnhub, 2026-12-03) · target (consensus) 617.36 (fmp, 2026-12-04) · analysts: buy 40 (finnhub, 2026-12-02) · analysts: hold 2 (finnhub, 2026-12-02) · analysts: sell 0 (finnhub, 2026-12-02) · vendor sentiment 0.29 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.26 (marketaux_news, 2026-12-03) · FinBERT headline tone 0.11 (finbert_tone, 2026-12-03) · revenue (last quarter) 92.28bn (sec_xbrl, 2026-10-28) · net income (last quarter) 36.63bn (sec_xbrl, 2026-10-28) · last EPS surprise % 1.53 (finnhub, 2026-10-28)
+- 2026-12-04 www.tikr.com — If AI Slows, Trump’s Top Economist Says US Growth “Would Be Slightly Negative.” Nvidia Carries That Weight [q 0.85, tone +0.3] ★
+- 2026-12-04 Yahoo — Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today’s Market [q 0.85, tone +0.0] ★
+- 2026-12-04 Yahoo — Bill Gates warns Congress that AI will start to erase jobs soon [q 0.85, tone -1.0] ★
+- 2026-12-04 Yahoo — Situation Awareness System - Global Strategic Business Report 2026: Capitalize on the $44.2B Market by 2032 as BAE Systems, Collins Aerospace, Honeywell, Microsoft and Qualcomm Accelerate AI Adoption [q 0.85, tone +1.0] ★
+- snapshot: P/E (ttm) 24.81 (finnhub, 2026-12-04) · P/B 6.26 (finnhub, 2026-12-04) · EPS (ttm) 19.15 (finnhub, 2026-12-04) · dividend yield 0.79 (finnhub, 2026-12-04) · beta 1.06 (finnhub, 2026-12-04) · 52w high 559.15 (finnhub, 2026-12-04) · 52w low 349.20 (finnhub, 2026-12-04) · target (consensus) 617.36 (fmp, 2026-12-04) · analysts: buy 40 (finnhub, 2026-12-02) · analysts: hold 2 (finnhub, 2026-12-02) · analysts: sell 0 (finnhub, 2026-12-02) · vendor sentiment 0.29 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.33 (marketaux_news, 2026-12-04) · FinBERT headline tone -0.17 (finbert_tone, 2026-12-04) · revenue (last quarter) 92.28bn (sec_xbrl, 2026-10-28) · net income (last quarter) 36.63bn (sec_xbrl, 2026-10-28) · last EPS surprise % 1.53 (finnhub, 2026-10-28)
 
 ## Macro
 
@@ -98,6 +100,15 @@ Generated 2026-12-04 21:07 UTC · slot `all` · 50534 articles in the corpus, 94
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 22:41 | finbert_tone | ok | 12 | 0 | 0 | facts 12; scored 525 titles with Xenova/finbert@8f269abebfdd onnx/model_quantize |
+| 22:40 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
+| 22:40 | jin10_flash | ok | 19 | 19 | 19 | facts 0;  |
+| 22:40 | marketaux_news | ok | 48 | 48 | 44 | facts 4; XNAS:AAPL: 2026-12-03 not aggregated - 8 full pages ended part-way thro |
+| 22:40 | finnhub | ok | 328 | 282 | 207 | facts 39;  |
+| 22:40 | edgar | ok | 2 | 0 | 0 | facts 2;  |
+| 22:40 | yahoo_rss | ok | 57 | 57 | 33 | named the company: 24 of 57 (lowest: Microsoft 7/20, Apple 8/19, NVIDIA 9/18) |
+| 22:40 | google_news | ok | 176 | 158 | 143 | named the company: 130 of 158 (lowest: Microsoft 33/44, Apple 34/42, NVIDIA 63/7 |
+| 22:40 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 | 21:07 | dbnomics | ok | 450 | 0 | 0 | facts 0;  |
 | 21:07 | jin10_flash | degraded | 18 | 16 | 13 | facts 0; window not covered back to 2026-12-04 10:07Z; the oldest item read is 2 |
 | 21:07 | fred | ok | 488 | 0 | 0 | facts 11; release calendar: 'FOMC Press Release' listed on 15 days of the fortni |
