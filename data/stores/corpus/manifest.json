@@ -1,5 +1,5 @@
 {
- "bytes": 40394752,
+ "bytes": 40402944,
  "file": "corpus.db",
  "format": 1,
  "page_size": 4096,
@@ -8,48 +8,48 @@
   {
    "bytes": 16777216,
    "name": "part-000",
-   "sha256": "d90dcc741f65b06b94e41a070e79895fd0ca0b1a9b6156b9714627e998479d4e"
+   "sha256": "1692357a6b2353526e8363f7fa84ac1cc5ddfaa4626ad724fcdb512df6f43af2"
   },
   {
    "bytes": 16777216,
    "name": "part-001",
-   "sha256": "8115f6e8244eb58d10b43251c0e769209fd5f5ba2c3c6adc043e99f9d9953877"
+   "sha256": "6550f2dca85836cdb799074c333e09d3f5c1a54e4857b940d75854114aa4e2f5"
   },
   {
-   "bytes": 6840320,
+   "bytes": 6848512,
    "name": "part-002",
-   "sha256": "dfda11f90a2287fbce12a5b0d5b89b3600f360af8c9ff7243f4f46775771259d"
+   "sha256": "3a4940946c099a7a7647d1453574bbe264d9ca44d5e17ab226d7ca275e0d1d2a"
   }
  ],
  "rows": {
-  "articles": 50521,
+  "articles": 50534,
   "evidence_searches": 20,
-  "sweeps": 2062
+  "sweeps": 2066
  },
- "sha256": "f020a6d428128df96b01d043c133aa3b44c6b7a4c215d3efa47e8a4f2ba8bcb4",
+ "sha256": "8db0949f9632e14e2e2eafa2c483c98fe95d5c465320894a1d3edd905f4510a9",
  "tips": {
   "articles": {
    "columns": {
-    "body": "9f0d47df362f64e3",
+    "body": "7861420b04fa1714",
     "countries_json": "727e34856737c342",
-    "doc_id": "bc54563701213dc9",
-    "dup_hash": "6c7875a9503b7998",
+    "doc_id": "d98c0c84f745efca",
+    "dup_hash": "22076940aabf502f",
     "escalated": "5feceb66ffc86f38",
     "fetched_for": "12ae32cb1ec02d01",
-    "first_seen_at": "09e27a91ee32677a",
+    "first_seen_at": "a1f72c0996d8ce88",
     "instruments_json": "b3283bf184bb082f",
     "language": "26ab4b495289822b",
-    "published_at": "c5c280a480df1a2e",
-    "quality": "d2cbad71ff333de6",
+    "published_at": "cd03744dffeb49bd",
+    "quality": "973b372a514f91db",
     "query": "12ae32cb1ec02d01",
     "relevance": "8aed642bf5118b9d",
     "source": "6c2d515a3e6b4f90",
     "source_domain": "76cde1362ba439a1",
-    "themes_json": "a057dad95751d5cf",
-    "title": "9f0d47df362f64e3",
-    "title_key": "ed5640786c737186"
+    "themes_json": "b3283bf184bb082f",
+    "title": "c87d4c10d650ebdd",
+    "title_key": "e752b3b424bf5da1"
    },
-   "rowid": 50521
+   "rowid": 50534
   },
   "evidence_searches": {
    "columns": {
@@ -74,21 +74,21 @@
   },
   "sweeps": {
    "columns": {
-    "at": "91e1f079dc2a1ab8",
-    "detail": "09e0483417c20ca8",
+    "at": "fd419e316f4fcd87",
+    "detail": "a8b00e80ae474bfa",
     "duplicates": "5feceb66ffc86f38",
     "escalated": "5feceb66ffc86f38",
-    "fetched": "6b51d431df5d7f14",
+    "fetched": "83151157c10d85af",
     "kept": "5feceb66ffc86f38",
-    "run_id": "7c286ac2dac168c9",
-    "since": "115a194497947b12",
-    "slot": "c28fbdb78b433202",
-    "source": "3a2eb8bf50077831",
+    "run_id": "6dfa376324c71394",
+    "since": "76e8de5e7e03cc08",
+    "slot": "af6d817330933ec6",
+    "source": "5cb11d0efa2e5b3d",
     "status": "c48b5b1a9776c846",
     "stored": "5feceb66ffc86f38",
     "unlinked": "5feceb66ffc86f38"
    },
-   "rowid": 2062
+   "rowid": 2066
   }
  },
  "triggers": [
