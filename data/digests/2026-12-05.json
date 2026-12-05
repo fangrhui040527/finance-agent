@@ -1,18 +1,109 @@
 {
-  "collection": [],
+  "collection": [
+    {
+      "at": "2026-12-05T18:02:13.840592+00:00",
+      "detail": "facts 8; scored 11 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 10,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-05T18:02:13.207946+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-05T18:02:13.186939+00:00",
+      "detail": "facts 5; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-05T18:02:09.191526+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-04 22:40Z; the oldest item read is 2026-12-05 14:27Z, so 15.8h of the window was never served",
+      "fetched": 17,
+      "kept": 17,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 17
+    },
+    {
+      "at": "2026-12-05T18:02:06.823520+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-05T18:02:04.904283+00:00",
+      "detail": "window overflow: all 150 dated items are newer than the window's start (2026-12-04 10:07Z); the oldest is 2026-12-04 12:44Z, so 2.6h scrolled off unseen; read 3 pages, the most this feed may; page 2 starts 4.2h before page 1 ends (2026-12-05 05:45Z under 2026-12-05 09:58Z): the items between were served by neither",
+      "fetched": 150,
+      "kept": 147,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 144
+    },
+    {
+      "at": "2026-12-05T18:02:00.418300+00:00",
+      "detail": "window overflow: all 50 dated items are newer than the window's start (2026-12-04 10:07Z); the oldest is 2026-12-04 21:15Z, so 11.1h scrolled off unseen",
+      "fetched": 50,
+      "kept": 50,
+      "source": "fmt_business",
+      "status": "degraded",
+      "stored": 50
+    },
+    {
+      "at": "2026-12-05T18:01:59.412529+00:00",
+      "detail": "read but empty: Tenaga, Petronas Chemicals, IHH, Press Metal, Genting, Maybank",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-05T18:01:58.233925+00:00",
+      "detail": "read but empty: Petronas Chemicals, Press Metal; named the company: 5 of 24 (lowest: Genting 0/4, IHH 0/1, Tenaga 1/9)",
+      "fetched": 24,
+      "kept": 24,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 18
+    },
+    {
+      "at": "2026-12-05T18:01:54.444625+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: Press Metal, Genting, Maybank",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    }
+  ],
   "counts": {
-    "articles": 50980,
+    "articles": 51223,
     "documents": 0,
-    "escalated": 6816,
+    "escalated": 6827,
     "events": 4452,
     "failed_sweeps": 119,
-    "linked": 24808,
-    "observations": 9477,
+    "linked": 24829,
+    "observations": 9490,
     "series": 31,
-    "sweeps": 2075
+    "sweeps": 2085
   },
   "day": "2026-12-05",
-  "generated_at": "2026-12-05 02:58 UTC",
+  "generated_at": "2026-12-05 18:03 UTC",
   "macro": [
     {
       "change": "0",
@@ -153,35 +244,114 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-04",
+          "known_at": "2026-12-05",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-04",
+          "period_end": "2026-12-05",
           "source": "finbert_tone",
-          "value": "0.38"
+          "value": "0.40"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTHZwV2djc3J3bDFlU1BOVjVHdXdBbGI3alBFV3A2S3VOWEFuNi1LMWpuaXhSYmdWQ2NEN3poNDNwUTJPQ2lUamhoXzBXaU9wNXRKdUJnX3dIYlBKMzR3eGxqUC1BYXVmS3dtQmpuSFI4aHhvOTN3eDM4WmhaNC1WMDl0Tm5SVmNKY1U3UGxPY2M5N2tKdl9DNTNlSTEwUEItZlo5dzVCMHd2SEFLd21XTzlmaGZSM0s3T2xHU3cwVXY4Zw?oc=5",
+          "domain": "www.minichart.com.sg",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-05T13:36:00+00:00",
+          "quality": 0.65,
+          "title": "Marco Polo Marine Ltd: Shipyard spin-off and fleet renewal set up a transition year \u2014 Maybank Research BUY, S$0.15 target",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcXlCV1JoMGtxQXJ2OXNCRjRxczVUMWtfdGtMcjF4amZFdTB5dndRaGFQbFotU2EzNjJnUG9lVVAwUHQzYmNRLWhldEJDRVdrdF9JbFo0RHc1aHFoUV9pellLM0VvVnc4aG5uTFBobG0yZkFqV2xDbGw3U1pOSUNJNnh6M1hjVHJuRUo4MUxnc0pnVVI2Z0kxV3Y3ZUtxN1plT1NXTGd2MEpVTkZVbmFUMHROVm9OakMyNmVKVGpnS3NNRnkzR2ZDcDJEUTRuVl9hQ2N5VHRPaVRudHpTNlhJ0gHkAUFVX3lxTE1xVWVKWkhUb3ZmaWhaSFZIaDZiM0pLMzBIRHlOTXBGY0E3azZocUl0UXAyaW1tbE11Q0pWN3lNSnRqemJlU1p3N0VnVlpybmhkRWs2cENubklUQnV1SEN1bXkyQmdSNmhjeTVscVlKV3FNbFNpaXVpZU90b1ZEakNRWlBrSkxsOGczQmdaSnFwNjMzTTk3N3VDLWxWQmViODNSbEQ0Y041cF9QWVc4Uzdxa25qUzhUUTBES3RQTHlmMzI3c3ZIbW1JdUsxLW5ucXhWLXRjMkhhQ1dpbDFPaDB3OWJmZA?oc=5",
+          "domain": "simplywall.st",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-05T10:12:28+00:00",
+          "quality": 0.65,
+          "title": "Maybank (KLSE:MAYBANK) Stock Looks Fairly Valued Despite Its 73% Run",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 2,
+        "polarity_mean": 0.0,
+        "sources": 2,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 2,
       "events": [],
       "instrument_id": "MYX:5347",
       "label": "Tenaga",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-04",
+          "known_at": "2026-12-05",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-03",
+          "period_end": "2026-12-05",
           "source": "finbert_tone",
-          "value": "0.25"
+          "value": "0.23"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://www.nst.com.my/sports/hockey/2026/12/1592821/terengganu-ht-face-tough-mhl-title-defence-against-tnb-thunderstar",
+          "domain": "www.nst.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-05T05:01:13+00:00",
+          "quality": 1.0,
+          "title": "Terengganu HT face tough MHL title defence against TNB Thunderstar",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://www.nst.com.my/sports/hockey/2026/12/1592549/thunderstar-battle-terengganu-mhl-final",
+          "domain": "www.nst.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-04T15:35:45+00:00",
+          "quality": 1.0,
+          "title": "Thunderstar to battle Terengganu in MHL final",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMUdqc2pWTjkwemNuRW5leGx3NUFzUHpLZTRxZmhjOGtkZ0ZHdDJxTTIzN1B1elZYbFRjTmtYRFNLVjliMF9SUmEwMUZOb3ljUENpWlpyYk84bUk4QzBiWFl4TkR6QjBSQzI0TkFCWUlWVXQ0eE1jcWtoa29qMEg5Y2RkUXJWWHVJWDVfV2J4cDdLNXlra2dyQQ?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-04T23:31:43+00:00",
+          "quality": 0.8,
+          "title": "TNB staff to remain vigilant during monsoon",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 3,
+        "polarity_mean": 0.0,
+        "sources": 2,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -253,11 +423,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-04",
+          "known_at": "2026-12-05",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-04",
           "source": "finbert_tone",
-          "value": "-0.44"
+          "value": "-0.45"
         }
       ],
       "stories": [],
@@ -266,7 +436,7 @@
     },
     {
       "earnings": [],
-      "escalated": 43,
+      "escalated": 52,
       "events": [
         {
           "kind": "insider_filing",
@@ -457,76 +627,76 @@
           "uncertainty": 0.0
         },
         {
-          "day": null,
-          "doc_id": "https://www.tikr.com/blog/if-ai-slows-trumps-top-economist-says-us-growth-would-be-slightly-negative-nvidia-carries-that-weight?ref=yahoofinance&tlnk=yf-261204-j92mhr5h&.tsrc=rss",
-          "domain": "www.tikr.com",
-          "escalated": true,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 0.3333333333333333,
-          "published_at": "2026-12-04T21:53:50+00:00",
-          "quality": 0.85,
-          "title": "If AI Slows, Trump\u2019s Top Economist Says US Growth \u201cWould Be Slightly Negative.\u201d Nvidia Carries That Weight",
-          "uncertainty": 0.3205128205128205
-        },
-        {
-          "day": null,
-          "doc_id": "finnhub:144364861",
-          "domain": "Yahoo",
-          "escalated": true,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": -0.5,
-          "published_at": "2026-12-04T19:45:09+00:00",
-          "quality": 0.85,
-          "title": "Nvidia's Delayed 10-Q Adds to Anxiety",
-          "uncertainty": 0.08992805755395683
-        },
-        {
-          "day": null,
-          "doc_id": "finnhub:144364848",
-          "domain": "Yahoo",
+          "day": "2026-12-05",
+          "doc_id": "web_search:https://247wallst.com/cards/a-first-missed-quarterly-filing-since-2006-control-weakness-low-podcast-episode-01m91r5ev0pfgpmgb99z9kg6pa",
+          "domain": "247wallst.com",
           "escalated": true,
           "intensity": 0.0,
           "kind": "",
           "polarity": -1.0,
-          "published_at": "2026-12-04T19:28:38+00:00",
+          "published_at": "2026-12-05T18:03:48.876280+00:00",
           "quality": 0.85,
-          "title": "Nvidia Is Plunging on Expected Delay of 10-Q Filing. Experts Weigh in on Why.",
-          "uncertainty": 0.3676470588235294
+          "title": "Nvidia's 10-Q Delay, Material Weaknesses, and What It Means for the AI Trade",
+          "uncertainty": 0.2976190476190476
         },
         {
-          "day": null,
-          "doc_id": "marketaux:https://www2.stockmarketwatch.com/stock-market-news/nvidia-plummets-on-filing-delay-china-conducts-unprecedented-space-weapon-test/75753/",
-          "domain": "thestockmarketwatch.com",
+          "day": "2026-12-05",
+          "doc_id": "web_search:https://finance.biggo.com/news/1704ef78-cfa2-421e-a2b9-15db18b028ea",
+          "domain": "finance.biggo.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-05T18:03:48.876280+00:00",
+          "quality": 0.85,
+          "title": "Nvidia 10-Q Delay Sinks Chip Stocks as S&P 500, Nasdaq Retreat; Bitcoin Slumps on Quantum Fears \u2014 BigGo Finance",
+          "uncertainty": 0.0
+        },
+        {
+          "day": "2026-12-05",
+          "doc_id": "web_search:https://news.futunn.com/en/post/1006557841/us-stocks-close-ai-trading-hit-again-chip-stocks-plunge",
+          "domain": "news.futunn.com",
           "escalated": true,
           "intensity": 0.3333333333333333,
           "kind": "",
           "polarity": -1.0,
-          "published_at": "2026-12-04T18:08:19+00:00",
+          "published_at": "2026-12-05T18:03:48.876280+00:00",
           "quality": 0.85,
-          "title": "Nvidia Plummets on Filing Delay; China Conducts Unprecedented Space Weapon Test",
+          "title": "U.S. stocks close",
           "uncertainty": 0.0
         },
         {
-          "day": null,
-          "doc_id": "marketaux:https://timesofindia.indiatimes.com/business/international-business/wall-street-mixed-as-nvidia-sinks-nearly-8-ai-stocks-face-fresh-selling-pressure/articleshow/136460649.cms",
-          "domain": "timesofindia.indiatimes.com",
+          "day": "2026-12-05",
+          "doc_id": "web_search:https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/",
+          "domain": "stockanalysis.com",
           "escalated": true,
           "intensity": 0.0,
           "kind": "",
           "polarity": -1.0,
-          "published_at": "2026-12-04T17:12:22+00:00",
+          "published_at": "2026-12-05T18:03:48.876280+00:00",
           "quality": 0.85,
-          "title": "Wall Street mixed as Nvidia sinks nearly 8%, AI stocks face fresh selling pressure",
+          "title": "Nvidia delays its 10-Q and reports material weaknesses in its financial controls, citing the Huang investigation",
           "uncertainty": 0.0
+        },
+        {
+          "day": "2026-12-05",
+          "doc_id": "web_search:https://www.invenglobal.com/articles/29600/nvidia-likely-to-miss-quarterly-filing-deadline-shares-drop-85",
+          "domain": "www.invenglobal.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-05T18:03:48.876280+00:00",
+          "quality": 0.85,
+          "title": "Nvidia likely to miss quarterly filing deadline, shares drop 8.5% - Inven Global",
+          "uncertainty": 0.21186440677966104
         }
       ],
       "tone": {
         "intensity_max": 0.333,
-        "n": 100,
-        "polarity_mean": -0.242,
-        "sources": 35,
+        "n": 114,
+        "polarity_mean": -0.291,
+        "sources": 46,
         "uncertainty_mean": 0.1
       },
       "upcoming": []

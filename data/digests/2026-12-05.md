@@ -1,14 +1,21 @@
 # Digest 2026-12-05
 
-Generated 2026-12-05 02:58 UTC · slot `all` · 50980 articles in the corpus, 9477 observations, 4452 events in the fact book.
+Generated 2026-12-05 18:03 UTC · slot `all` · 51223 articles in the corpus, 9490 observations, 4452 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- quiet: nothing collected for this name in the window
+- tone: 2 stories from 2 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-05 www.minichart.com.sg — Marco Polo Marine Ltd: Shipyard spin-off and fleet renewal set up a transition year — Maybank Research BUY, S$0.15 target [q 0.65, tone +0.0]
+- 2026-12-05 simplywall.st — Maybank (KLSE:MAYBANK) Stock Looks Fairly Valued Despite Its 73% Run [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.40 (finbert_tone, 2026-12-05)
 
 ### Tenaga (MYX:5347)
-- quiet: nothing collected for this name in the window
+- tone: 3 stories from 2 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 2 escalated
+- 2026-12-05 www.nst.com.my — Terengganu HT face tough MHL title defence against TNB Thunderstar [q 1.00, tone +0.0] ★
+- 2026-12-04 www.nst.com.my — Thunderstar to battle Terengganu in MHL final [q 1.00, tone +0.0] ★
+- 2026-12-04 www.thestar.com.my — TNB staff to remain vigilant during monsoon [q 0.80, tone +0.0]
+- snapshot: FinBERT headline tone 0.23 (finbert_tone, 2026-12-05)
 
 ### Petronas Chemicals (MYX:5183)
 - quiet: nothing collected for this name in the window
@@ -23,15 +30,15 @@ Generated 2026-12-05 02:58 UTC · slot `all` · 50980 articles in the corpus, 94
 - quiet: nothing collected for this name in the window
 
 ### NVIDIA (XNAS:NVDA)
-- tone: 100 stories from 35 sources, polarity -0.24, peak intensity 0.33, uncertainty 0.10 · 43 escalated
+- tone: 114 stories from 46 sources, polarity -0.29, peak intensity 0.33, uncertainty 0.10 · 52 escalated
 - 2026-12-04 finance.yahoo.com — NVIDIA delays quarterly filing amid Huang probe and control failures [q 1.00, tone -1.0] ★
 - 2026-12-04 finance.yahoo.com — Three money managers who won't touch crypto, and one who will [q 1.00, tone +0.0] ★
 - 2026-12-04 seekingalpha.com — Nvidia: The Huang Handicap Is Now 9.2x [q 1.00, tone +1.0] ★
-- 2026-12-04 www.tikr.com — If AI Slows, Trump’s Top Economist Says US Growth “Would Be Slightly Negative.” Nvidia Carries That Weight [q 0.85, tone +0.3] ★
-- 2026-12-04 Yahoo — Nvidia's Delayed 10-Q Adds to Anxiety [q 0.85, tone -0.5] ★
-- 2026-12-04 Yahoo — Nvidia Is Plunging on Expected Delay of 10-Q Filing. Experts Weigh in on Why. [q 0.85, tone -1.0] ★
-- 2026-12-04 thestockmarketwatch.com — Nvidia Plummets on Filing Delay; China Conducts Unprecedented Space Weapon Test [q 0.85, tone -1.0] ★
-- 2026-12-04 timesofindia.indiatimes.com — Wall Street mixed as Nvidia sinks nearly 8%, AI stocks face fresh selling pressure [q 0.85, tone -1.0] ★
+- 2026-12-05 (date only) 247wallst.com — Nvidia's 10-Q Delay, Material Weaknesses, and What It Means for the AI Trade [q 0.85, tone -1.0] ★
+- 2026-12-05 (date only) finance.biggo.com — Nvidia 10-Q Delay Sinks Chip Stocks as S&P 500, Nasdaq Retreat; Bitcoin Slumps on Quantum Fears — BigGo Finance [q 0.85, tone -1.0] ★
+- 2026-12-05 (date only) news.futunn.com — U.S. stocks close [q 0.85, tone -1.0] ★
+- 2026-12-05 (date only) stockanalysis.com — Nvidia delays its 10-Q and reports material weaknesses in its financial controls, citing the Huang investigation [q 0.85, tone -1.0] ★
+- 2026-12-05 (date only) www.invenglobal.com — Nvidia likely to miss quarterly filing deadline, shares drop 8.5% - Inven Global [q 0.85, tone -1.0] ★
 - event 2026-12-04 insider_filing — 4: FORM 4 (edgar)
 - snapshot: P/E (ttm) 16.16 (finnhub, 2026-12-04) · P/B 28.81 (finnhub, 2026-12-04) · EPS (ttm) 9.31 (finnhub, 2026-12-04) · dividend yield 0.03 (finnhub, 2026-12-04) · beta 2.37 (finnhub, 2026-12-04) · 52w high 243.37 (finnhub, 2026-12-04) · 52w low 124.50 (finnhub, 2026-12-04) · target (consensus) 255.81 (fmp, 2026-12-04) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.06 (marketaux_news, 2026-12-02) · FinBERT headline tone -0.15 (finbert_tone, 2026-12-04) · revenue (last quarter) 96.22bn (sec_xbrl, 2026-08-26) · net income (last quarter) 59.69bn (sec_xbrl, 2026-08-26) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
 
@@ -79,6 +86,21 @@ Generated 2026-12-05 02:58 UTC · slot `all` · 50980 articles in the corpus, 94
 | 10y minus 2y Treasury spread, % | 0.22 | 2026-12-03 | +0.01 | fred |
 | US unemployment rate, % | 4 | 2026-11-01 | -0.1 | fred |
 | CBOE VIX, index | 18.46 | 2026-12-03 | +0.08 | fred |
+
+## Collection
+
+| at (UTC) | source | status | fetched | kept | stored | detail |
+|---|---|---|---|---|---|---|
+| 18:02 | finbert_tone | ok | 10 | 0 | 0 | facts 8; scored 11 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized. |
+| 18:02 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 18:02 | twse_openapi | ok | 8 | 0 | 0 | facts 5;  |
+| 18:02 | jin10_flash | degraded | 17 | 17 | 17 | facts 0; window not covered back to 2026-12-04 22:40Z; the oldest item read is 2 |
+| 18:02 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 18:02 | nst_business | degraded | 150 | 147 | 144 | window overflow: all 150 dated items are newer than the window's start (2026-12- |
+| 18:02 | fmt_business | degraded | 50 | 50 | 50 | window overflow: all 50 dated items are newer than the window's start (2026-12-0 |
+| 18:01 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Tenaga, Petronas Chemicals, IHH, Press Metal, Genting, Maybank |
+| 18:01 | google_news | ok | 24 | 24 | 18 | read but empty: Petronas Chemicals, Press Metal; named the company: 5 of 24 (low |
+| 18:01 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 
 ---
 
