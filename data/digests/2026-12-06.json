@@ -1,5 +1,60 @@
 {
-  "collection": [],
+  "collection": [
+    {
+      "at": "2026-12-06T10:09:16.386173+00:00",
+      "detail": "facts 0; ",
+      "fetched": 4454,
+      "kept": 0,
+      "source": "sec_xbrl",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-06T10:09:15.071122+00:00",
+      "detail": "facts 5; ",
+      "fetched": 76,
+      "kept": 0,
+      "source": "finmind",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-06T10:09:13.448178+00:00",
+      "detail": "facts 0; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-06T10:09:08.577782+00:00",
+      "detail": "facts 0; ",
+      "fetched": 450,
+      "kept": 0,
+      "source": "dbnomics",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-06T10:09:06.619053+00:00",
+      "detail": "facts 26; fmp /earnings is outside the plan (HTTP 402); not collected for NVDA, AAPL, MSFT; fmp /income-statement is outside the plan (HTTP 402); not collected for NVDA, AAPL, MSFT; fmp /cash-flow-statement is outside the plan (HTTP 402); not collected for NVDA, AAPL, MSFT; fmp /balance-sheet-statement is outside the plan (HTTP 402); not collected for NVDA, AAPL, MSFT",
+      "fetched": 4083,
+      "kept": 0,
+      "source": "fmp",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-06T10:09:03.796729+00:00",
+      "detail": "facts 0; ",
+      "fetched": 36,
+      "kept": 0,
+      "source": "dosm_cpi",
+      "status": "ok",
+      "stored": 0
+    }
+  ],
   "counts": {
     "articles": 51467,
     "documents": 0,
@@ -7,12 +62,12 @@
     "events": 4453,
     "failed_sweeps": 119,
     "linked": 24970,
-    "observations": 9547,
+    "observations": 9578,
     "series": 31,
-    "sweeps": 2094
+    "sweeps": 2100
   },
   "day": "2026-12-06",
-  "generated_at": "2026-12-06 02:24 UTC",
+  "generated_at": "2026-12-06 10:09 UTC",
   "macro": [
     {
       "change": "0",
@@ -349,7 +404,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-04",
+          "known_at": "2026-12-06",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",
@@ -608,7 +663,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-04",
+          "known_at": "2026-12-06",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",
@@ -815,7 +870,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-04",
+          "known_at": "2026-12-06",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",
