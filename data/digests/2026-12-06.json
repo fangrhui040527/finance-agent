@@ -1,6 +1,96 @@
 {
   "collection": [
     {
+      "at": "2026-12-06T17:54:51.380119+00:00",
+      "detail": "facts 8; scored 6 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 10,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-06T17:54:50.913458+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-06T17:54:50.911767+00:00",
+      "detail": "facts 0; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-06T17:54:46.465670+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-05 22:40Z; the oldest item read is 2026-12-06 15:59Z, so 17.3h of the window was never served",
+      "fetched": 17,
+      "kept": 17,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 17
+    },
+    {
+      "at": "2026-12-06T17:54:45.455767+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-06T17:54:43.730904+00:00",
+      "detail": "page 2 starts 4.6h before page 1 ends (2026-12-06 04:16Z under 2026-12-06 08:52Z): the items between were served by neither",
+      "fetched": 121,
+      "kept": 121,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 115
+    },
+    {
+      "at": "2026-12-06T17:54:39.423910+00:00",
+      "detail": "",
+      "fetched": 37,
+      "kept": 37,
+      "source": "fmt_business",
+      "status": "ok",
+      "stored": 37
+    },
+    {
+      "at": "2026-12-06T17:54:38.648341+00:00",
+      "detail": "read but empty: Genting, Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-06T17:54:37.629270+00:00",
+      "detail": "read but empty: Petronas Chemicals; named the company: 3 of 15 (lowest: Genting 0/5, Press Metal 0/1, Maybank 1/5)",
+      "fetched": 15,
+      "kept": 15,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 13
+    },
+    {
+      "at": "2026-12-06T17:54:35.609340+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: Petronas Chemicals, IHH, Press Metal",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    },
+    {
       "at": "2026-12-06T10:09:16.386173+00:00",
       "detail": "facts 0; ",
       "fetched": 4454,
@@ -56,18 +146,18 @@
     }
   ],
   "counts": {
-    "articles": 51467,
+    "articles": 51649,
     "documents": 0,
     "escalated": 6869,
     "events": 4453,
     "failed_sweeps": 119,
-    "linked": 24970,
-    "observations": 9578,
+    "linked": 24973,
+    "observations": 9586,
     "series": 31,
-    "sweeps": 2100
+    "sweeps": 2110
   },
   "day": "2026-12-06",
-  "generated_at": "2026-12-06 10:09 UTC",
+  "generated_at": "2026-12-06 17:55 UTC",
   "macro": [
     {
       "change": "0",
@@ -208,11 +298,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-05",
+          "known_at": "2026-12-06",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-05",
+          "period_end": "2026-12-06",
           "source": "finbert_tone",
-          "value": "0.40"
+          "value": "0.09"
         }
       ],
       "stories": [
@@ -248,15 +338,35 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-05",
+          "known_at": "2026-12-06",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-05",
+          "period_end": "2026-12-06",
           "source": "finbert_tone",
-          "value": "0.23"
+          "value": "0.09"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbDdCcU5Gb1YzeF9SWlVyelFlUnRRLUNvblhha2k5TjliV2V2OXlEMndQU0F1SFF0R1NxejVieEk2MDJUS21pbi1aNm8wLWtWSWZkMTc1MDYzdUdFWlBDc1JLWEJodnZQek5RTlluV1hCVjZfQWpDeDdMaG92U3Aza3RuNjdUZFlScUtaWjFsR28xTVpqQUwxZXRna2ljNmF5T19tTm1rZUdYRlNWNlE3dnhWS2RySnNJOWRSVjRR0gHDAUFVX3lxTFBFMnpMdDRWUGJfaUQ2amtTOXpHaDNBbkh1Y0JtYlNfdjNWOTBKMkdPXzlCTHcwa05KdGhoczVtdDM0eklBNjZrbGEzdmhnSHQxV2ZIRXhHWXA0b05va0ExMkkycVZLVW5XUkJyMGRjTk4tLUdMbE42WUt0d0ZRbGZ0dlFjUjE0WFJJMmUzUmJiZDdUZFBZUnV1ZVRRd2NyZGlDZUNvbnA1TXJiZFpfWC1fbS1KX0MwU3VGa3FjRmppSlo5Zw?oc=5",
+          "domain": "www.nst.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-06T07:27:25+00:00",
+          "quality": 0.8,
+          "title": "Data entre slowdown poses limited risk to TNB, YTL Power: Maybank IB",
+          "uncertainty": 1.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 1,
+        "polarity_mean": 0.0,
+        "sources": 1,
+        "uncertainty_mean": 1.0
+      },
       "upcoming": []
     },
     {
@@ -288,15 +398,35 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-04",
+          "known_at": "2026-12-06",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-03",
+          "period_end": "2026-12-06",
           "source": "finbert_tone",
-          "value": "0.85"
+          "value": "0.07"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcVZCdGR3eERoWDBVa3FNUTJ0aTJIbk85WDk0VU5nMEtCbm9SOXZldnRZUWFsNGFYZzJadXk5ZHdpb0lQaFU2ZnV2YjNVVzRXbW94eTVBRURSR0Zlbk5kOUxQSWZZa2VNU2xVN2xJM011NlB5dlFBSmhvdklRcDAwblZVWllWUzR1THZfYVBLNmtLdnNIbjRLRkhDa2tiZ3RVTFNSQVlNR2p1cUZ0dDRTLWNnU0tVYkpkRTA5RWpNa3N5MnJyZW9hX3JNZGkwNDVzaGF4bmswSDhnZTV2VGpCTDk1UHN6YWc?oc=5",
+          "domain": "www.smartkarma.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-06T02:40:03+00:00",
+          "quality": 0.65,
+          "title": "Bursa Short Interest Weekly (Dec 4th): Inari Amertron, IOI, IHH Healthcare, Matrix Concepts",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 1,
+        "polarity_mean": 0.0,
+        "sources": 1,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -591,10 +721,10 @@
       ],
       "tone": {
         "intensity_max": 0.333,
-        "n": 53,
-        "polarity_mean": -0.151,
+        "n": 54,
+        "polarity_mean": -0.148,
         "sources": 31,
-        "uncertainty_mean": 0.107
+        "uncertainty_mean": 0.105
       },
       "upcoming": []
     },

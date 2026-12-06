@@ -1,22 +1,26 @@
 # Digest 2026-12-06
 
-Generated 2026-12-06 10:09 UTC · slot `all` · 51467 articles in the corpus, 9578 observations, 4453 events in the fact book.
+Generated 2026-12-06 17:55 UTC · slot `all` · 51649 articles in the corpus, 9586 observations, 4453 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
 - tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
 - 2026-12-05 www.minichart.com.sg — Marco Polo Marine Ltd: Shipyard spin-off and fleet renewal set up a transition year — Maybank Research BUY, S$0.15 target [q 0.65, tone +0.0]
-- snapshot: FinBERT headline tone 0.40 (finbert_tone, 2026-12-05)
+- snapshot: FinBERT headline tone 0.09 (finbert_tone, 2026-12-06)
 
 ### Tenaga (MYX:5347)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 1.00 · 0 escalated
+- 2026-12-06 www.nst.com.my — Data entre slowdown poses limited risk to TNB, YTL Power: Maybank IB [q 0.80, tone +0.0]
+- snapshot: FinBERT headline tone 0.09 (finbert_tone, 2026-12-06)
 
 ### Petronas Chemicals (MYX:5183)
 - quiet: nothing collected for this name in the window
 
 ### IHH (MYX:5225)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-06 www.smartkarma.com — Bursa Short Interest Weekly (Dec 4th): Inari Amertron, IOI, IHH Healthcare, Matrix Concepts [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.07 (finbert_tone, 2026-12-06)
 
 ### Press Metal (MYX:8869)
 - quiet: nothing collected for this name in the window
@@ -25,7 +29,7 @@ Generated 2026-12-06 10:09 UTC · slot `all` · 51467 articles in the corpus, 95
 - quiet: nothing collected for this name in the window
 
 ### NVIDIA (XNAS:NVDA)
-- tone: 53 stories from 31 sources, polarity -0.15, peak intensity 0.33, uncertainty 0.11 · 17 escalated
+- tone: 54 stories from 31 sources, polarity -0.15, peak intensity 0.33, uncertainty 0.10 · 17 escalated
 - 2026-12-05 (date only) 247wallst.com — Nvidia's 10-Q Delay, Material Weaknesses, and What It Means for the AI Trade [q 0.85, tone -1.0] ★
 - 2026-12-05 (date only) finance.biggo.com — Nvidia 10-Q Delay Sinks Chip Stocks as S&P 500, Nasdaq Retreat; Bitcoin Slumps on Quantum Fears — BigGo Finance [q 0.85, tone -1.0] ★
 - 2026-12-05 (date only) news.futunn.com — U.S. stocks close [q 0.85, tone -1.0] ★
@@ -81,6 +85,16 @@ Generated 2026-12-06 10:09 UTC · slot `all` · 51467 articles in the corpus, 95
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 17:54 | finbert_tone | ok | 10 | 0 | 0 | facts 8; scored 6 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.o |
+| 17:54 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 17:54 | twse_openapi | ok | 8 | 0 | 0 | facts 0;  |
+| 17:54 | jin10_flash | degraded | 17 | 17 | 17 | facts 0; window not covered back to 2026-12-05 22:40Z; the oldest item read is 2 |
+| 17:54 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 17:54 | nst_business | degraded | 121 | 121 | 115 | page 2 starts 4.6h before page 1 ends (2026-12-06 04:16Z under 2026-12-06 08:52Z |
+| 17:54 | fmt_business | ok | 37 | 37 | 37 |  |
+| 17:54 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Genting, Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal |
+| 17:54 | google_news | ok | 15 | 15 | 13 | read but empty: Petronas Chemicals; named the company: 3 of 15 (lowest: Genting  |
+| 17:54 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 | 10:09 | sec_xbrl | ok | 4454 | 0 | 0 | facts 0;  |
 | 10:09 | finmind | ok | 76 | 0 | 0 | facts 5;  |
 | 10:09 | twse_openapi | ok | 8 | 0 | 0 | facts 0;  |
