@@ -1,18 +1,109 @@
 {
-  "collection": [],
+  "collection": [
+    {
+      "at": "2026-12-07T10:07:00.340879+00:00",
+      "detail": "facts 12; scored 14 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 14,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-07T10:06:59.841704+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-07T10:06:59.840268+00:00",
+      "detail": "facts 0; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-07T10:06:58.554487+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-06 22:41Z; the oldest item read is 2026-12-07 09:57Z, so 11.3h of the window was never served",
+      "fetched": 16,
+      "kept": 13,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 12
+    },
+    {
+      "at": "2026-12-07T10:06:57.272558+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-07T10:06:55.399512+00:00",
+      "detail": "nst_business fetch failed: HTTP Error 403: Forbidden",
+      "fetched": 0,
+      "kept": 0,
+      "source": "nst_business",
+      "status": "failed",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-07T10:06:55.324422+00:00",
+      "detail": "",
+      "fetched": 43,
+      "kept": 43,
+      "source": "fmt_business",
+      "status": "ok",
+      "stored": 43
+    },
+    {
+      "at": "2026-12-07T10:06:54.720040+00:00",
+      "detail": "read but empty: Tenaga, Petronas Chemicals, IHH, Press Metal, Genting, Maybank",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-07T10:06:54.236750+00:00",
+      "detail": "read but empty: Petronas Chemicals, Press Metal; named the company: 11 of 36 (lowest: Genting 1/7, Maybank 2/9, IHH 1/4)",
+      "fetched": 39,
+      "kept": 36,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 34
+    },
+    {
+      "at": "2026-12-07T10:06:52.464003+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: Press Metal, Genting, Maybank",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    }
+  ],
   "counts": {
-    "articles": 51968,
+    "articles": 52057,
     "documents": 0,
     "escalated": 6898,
     "events": 4454,
-    "failed_sweeps": 119,
-    "linked": 25103,
-    "observations": 9643,
+    "failed_sweeps": 120,
+    "linked": 25115,
+    "observations": 9655,
     "series": 31,
-    "sweeps": 2119
+    "sweeps": 2129
   },
   "day": "2026-12-07",
-  "generated_at": "2026-12-07 02:33 UTC",
+  "generated_at": "2026-12-07 10:11 UTC",
   "macro": [
     {
       "change": "0",
@@ -153,15 +244,48 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-06",
+          "known_at": "2026-12-07",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-06",
+          "period_end": "2026-12-07",
           "source": "finbert_tone",
-          "value": "0.09"
+          "value": "0.13"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM3BoX1N1dGZqWjNhZl9YeE9waEpOYkFZQXMzZHY1UVR4dGNUU29waWhHTmZJdXNFVzVtNmNaZlRGU2JyZUhQekJXN3h4VDNEc0xGOXhQWEo4Ykx4WS01eW9wU2FqSEEwaGdMa2tiS3FJdVlsWEY2UGFkb2VSTDRfa1FieFVSNDBxVllXMTE1dDM3TkVSVWVZOXZlU2xnQzJJY0NxSU42dldhdTFZRkthU3BsMDg5UjgwaTNiMXhsaGRmNzZNNFdR?oc=5",
+          "domain": "www.dagangnews.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-07T07:49:46+00:00",
+          "quality": 0.65,
+          "title": "Experian Credit Report Now Easily Accessible to Maybank Customers in Malaysia via MAE App",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQkE5d3BkdlBoOGMwUUxfQVZxMG5Lalh0NUJsMmNKc0kyVkpjMi0wQzJKeGJVVEFwTnBFWUlpWXlVWEduUlJvVWhrTlRIc3o2dE9xU0w3THdxRkZrMmtIMjZXTTNZeFh5Rk94Tm5fLWtlX2FrUF9ZdGhkcXdkZURxMjJjUkJ3aFpiNjNiRk5QMkpEcUpfOFRDVjVEVmxCeF8yNlFhQWFEWGhKVnpBcE5RVWM2ZWZCZEFvM1lN?oc=5",
+          "domain": "asianbankingandfinance.net",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-07T00:52:49+00:00",
+          "quality": 0.65,
+          "title": "Executive Hot Seat: Ravindra Kumar, CIO, Maybank Singapore",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 2,
+        "polarity_mean": 0.0,
+        "sources": 2,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -173,15 +297,113 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-06",
+          "known_at": "2026-12-07",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-06",
+          "period_end": "2026-12-07",
           "source": "finbert_tone",
-          "value": "0.09"
+          "value": "0.46"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbjZ5b0lVVFRQcWRPa1ktVnplVGQxMnFGYnFiemUzQkdHRWVzTXZFRnF6VXllbU81bUxRcGlBVkdTQXRnMzk3M29EV05aTzBTTFRSTk8tTWdxUjIxX0ZERlZ5eERLUXFEVFcyMjMxdTdpQWdNY1JsSDYycDVuWklIV0xOSXZSWUUzT3lpNVJtS3NERzU2OS1fSWJNb1N6bEJKQVJpZVRxMA?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-07T02:46:00+00:00",
+          "quality": 0.8,
+          "title": "Hockey: Thunderstars complete MHL treble with TNB Cup triumph",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaWptRUlraVdrNjVKTEpqRE51SHJSZ0V4bmhmOU1kMHdiMXVORUN6bHN5R0NOZFdqV010QkR0Y3hoTUpQTl8tTDZTbms5a0JGQ1J0cVRfSlI3ZnZ1cVZvQWp6QnFYWHhIV2diM2NrakxZSkRXS19jZDlscDkzVktXZkxZMG9TUUw5OGxtc2ZyT2NvRk9rMUlIel9yYzNhUXPSAZIBQVVfeXFMUHdDR2tzcnhPVE9qQ01sam5KczdDSExIRnVlLVRoRjlOMl9CRXI4WTJmY2lKTkxsMVpGUEtwUDl4R2dPN1c4dmI3Vk1BekF3bHNjMEJ4TkMwOVB5V2lDRE81dW5iVmtFZm42dUl2MnVOMUFWU3huTkZuWHBQdmFzN0Zqb1o4WGFkakdjMGJtSk0xZlE?oc=5",
+          "domain": "www.nst.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-06T22:40:13+00:00",
+          "quality": 0.8,
+          "title": "TNB builds single mum's dream home",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KTzhqREw2X2xmUzlwLWlUR1NjTWctQTR0elNSUmxHUmZ2XzM1YmhHT25uclNhaFhHTDRVTmhrQjZZOEsxYkRzNmM2Nm9mZXNYRWFBbEtCRnE0SHAwS0RnVHdDd0FCVWM?oc=5",
+          "domain": "www.reccessary.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-07T08:48:07+00:00",
+          "quality": 0.65,
+          "title": "ASEAN Weekly: Super El Ni\u00f1o threatens Philippine power supply; TNB and Google explore clean energy solutions",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSkowUGF6dmVPS0Z6b1FuNmlzNDdZZ2Ezb3RiNkktQ1JQOUFOdUR3TUVDT3VqTXdlMzYzbEZ3TnZlZWJFaktrQWRnazJDQ3VsZnBHaXlnTjB0bVJGR1h0Z29TcmtOZ3NEckRPOGJadmtfWnJKU0tTVDBvUE54blNmVUdjQVJnMXU5STZxNEZQSWh2Z0JGWDVaT19IaG9WbWMwYVhjR1Zra2l3UWhrMXJnNnVwMGRBenh0cHZVVU1qektlelBGU1E?oc=5",
+          "domain": "www.businesstoday.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 1.0,
+          "published_at": "2026-12-07T06:11:54+00:00",
+          "quality": 0.8,
+          "title": "ES Sunlogy Secures RM57 Million TNB Contract For Intel Penang Power Infrastructure",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jT25TazRtTlJpcXZ1UHU4NS1Qd19WRUdCZEN5OWpUZHRzUW9hSXVMcTltVkF4QVNCRFlscjVhUElQZndWNFhGdXhXbnJMRlJs?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 1.0,
+          "published_at": "2026-12-07T06:10:53+00:00",
+          "quality": 0.8,
+          "title": "ES Sunlogy clinches RM57.47 mil TNB contract to supply power to Intel Penang",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNXNQaTdOZDZpdXU3WnV0aHZiSTJxMTVVbi16QkpaVDhJY2ZhNTRRNGc5NW9zMi1FYmpyZWtHdEZRVlZqUVlMby1PY0p4dXpYMzhpMHVNUll0Y2RtanpkeDRXTTBSM2dBVTN6ZkRYVzhwZGxQNFFScTlQcE95VzJQcnVKdGhjMXktdWc2N0xKQmlwSDFpbmJZaVU1blBzbVUxLUVEQzNvcw?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 1.0,
+          "published_at": "2026-12-07T05:14:00+00:00",
+          "quality": 0.8,
+          "title": "ES Sunlogy unit bags RM57.47mil TNB contract",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZWZudlZxeVN3WUZXNl9wT1NyY0JUUkVKSFFpRTN0VlN3eVpYOFdjUm5RSEFkcjA0Y1U5eTlBLUtwZkxIRXRYMzlaU2F5ZlU1VjNwVm12YV9KWU5iY3UyNTR3UHhZVHZYU2l2SlptSWRUZS1aWF9NMnFKZU1iUkZsZkQ3dlQyd1hLd2xlUTZOOEhkRlc3?oc=5",
+          "domain": "tradersunion.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 1.0,
+          "published_at": "2026-12-07T06:25:41+00:00",
+          "quality": 0.65,
+          "title": "ES Sunlogy wins TNB contract to supply power to Intel in Penang",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 7,
+        "polarity_mean": 0.571,
+        "sources": 6,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -213,15 +435,35 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-06",
+          "known_at": "2026-12-07",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-06",
+          "period_end": "2026-12-07",
           "source": "finbert_tone",
-          "value": "0.07"
+          "value": "0.34"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZGczU08tSjlaMEhyTThDbnc1TVRYR2FUSkt4ZTlINUhiV0ZGemh2d1ltZC0xdENjRERmTm9kRWtOcUVCZUtQckRid29mVkZRZkNpUjdhckJYX1R6TkYzUkh2MGlndWd1dFpPSDVIU3pLY0FLVDAyY2hnTGtENjN0Zllnc3BXVFhKQTBoV2JXS2dPWTVmci0yUllvRzFUdlNlZkJyNlZFYkp5eDhPWFVwdG9Cc3FDYnc2Tm1fek90MHRkU2ZleFRLSjlEcw?oc=5",
+          "domain": "www.theedgesingapore.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-07T02:44:00+00:00",
+          "quality": 0.65,
+          "title": "DBS warns 'slight negative' impact on Raffles Medical, but 'neutral' on IHH with more overseas uses for Medisave",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 1,
+        "polarity_mean": 0.0,
+        "sources": 1,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -253,15 +495,35 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-05",
+          "known_at": "2026-12-07",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-04",
+          "period_end": "2026-12-07",
           "source": "finbert_tone",
-          "value": "-0.45"
+          "value": "0.36"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbTAybi1TdHhOSnpQejczQjB2bTRWaGcyMWtMSEdka3VPaUcySXFBbDFzS2hpUm9Gc2hSdUdEenYwRUtFUzA3Z0tHMDdQWkctTHZTRjFOWU03Ukk1bk42NHpsZHNXcHNwckdTdzFZZlNsSmQ5TWRCVkRZUzJlQ29aTVJuem9tTzRwRVlYdzB5aENpeWxkZkNHWE9mUmhZWDZCOEp1VG1sUVdQMWJ1ck83ZjRIRG5FVk1pR1NnaDlUemdrcFBTT3QyYzgtQQ?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-07T00:02:10+00:00",
+          "quality": 0.8,
+          "title": "Building on 30 Years in Kulai: Genting Indahpura and the Rise of Johor Tech Smart City",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 1,
+        "polarity_mean": 0.0,
+        "sources": 1,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {

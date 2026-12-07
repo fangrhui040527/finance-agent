@@ -1,26 +1,41 @@
 # Digest 2026-12-07
 
-Generated 2026-12-07 02:33 UTC · slot `all` · 51968 articles in the corpus, 9643 observations, 4454 events in the fact book.
+Generated 2026-12-07 10:11 UTC · slot `all` · 52057 articles in the corpus, 9655 observations, 4454 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- quiet: nothing collected for this name in the window
+- tone: 2 stories from 2 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-07 www.dagangnews.com — Experian Credit Report Now Easily Accessible to Maybank Customers in Malaysia via MAE App [q 0.65, tone +0.0]
+- 2026-12-07 asianbankingandfinance.net — Executive Hot Seat: Ravindra Kumar, CIO, Maybank Singapore [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.13 (finbert_tone, 2026-12-07)
 
 ### Tenaga (MYX:5347)
-- quiet: nothing collected for this name in the window
+- tone: 7 stories from 6 sources, polarity +0.57, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-07 www.thestar.com.my — Hockey: Thunderstars complete MHL treble with TNB Cup triumph [q 0.80, tone +0.0]
+- 2026-12-06 www.nst.com.my — TNB builds single mum's dream home [q 0.80, tone +0.0]
+- 2026-12-07 www.reccessary.com — ASEAN Weekly: Super El Niño threatens Philippine power supply; TNB and Google explore clean energy solutions [q 0.65, tone +0.0]
+- 2026-12-07 www.businesstoday.com.my — ES Sunlogy Secures RM57 Million TNB Contract For Intel Penang Power Infrastructure [q 0.80, tone +1.0] [mention]
+- 2026-12-07 theedgemalaysia.com — ES Sunlogy clinches RM57.47 mil TNB contract to supply power to Intel Penang [q 0.80, tone +1.0] [mention]
+- 2026-12-07 www.thestar.com.my — ES Sunlogy unit bags RM57.47mil TNB contract [q 0.80, tone +1.0] [mention]
+- 2026-12-07 tradersunion.com — ES Sunlogy wins TNB contract to supply power to Intel in Penang [q 0.65, tone +1.0] [mention]
+- snapshot: FinBERT headline tone 0.46 (finbert_tone, 2026-12-07)
 
 ### Petronas Chemicals (MYX:5183)
 - quiet: nothing collected for this name in the window
 
 ### IHH (MYX:5225)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-07 www.theedgesingapore.com — DBS warns 'slight negative' impact on Raffles Medical, but 'neutral' on IHH with more overseas uses for Medisave [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.34 (finbert_tone, 2026-12-07)
 
 ### Press Metal (MYX:8869)
 - quiet: nothing collected for this name in the window
 
 ### Genting (MYX:3182)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-07 theedgemalaysia.com — Building on 30 Years in Kulai: Genting Indahpura and the Rise of Johor Tech Smart City [q 0.80, tone +0.0]
+- snapshot: FinBERT headline tone 0.36 (finbert_tone, 2026-12-07)
 
 ### NVIDIA (XNAS:NVDA)
 - tone: 50 stories from 23 sources, polarity +0.02, peak intensity 0.33, uncertainty 0.16 · 10 escalated
@@ -78,6 +93,21 @@ Generated 2026-12-07 02:33 UTC · slot `all` · 51968 articles in the corpus, 96
 | 10y minus 2y Treasury spread, % | 0.22 | 2026-12-03 | +0.01 | fred |
 | US unemployment rate, % | 4 | 2026-11-01 | -0.1 | fred |
 | CBOE VIX, index | 18.46 | 2026-12-03 | +0.08 | fred |
+
+## Collection
+
+| at (UTC) | source | status | fetched | kept | stored | detail |
+|---|---|---|---|---|---|---|
+| 10:07 | finbert_tone | ok | 14 | 0 | 0 | facts 12; scored 14 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
+| 10:06 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 10:06 | twse_openapi | ok | 8 | 0 | 0 | facts 0;  |
+| 10:06 | jin10_flash | degraded | 16 | 13 | 12 | facts 0; window not covered back to 2026-12-06 22:41Z; the oldest item read is 2 |
+| 10:06 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 10:06 | nst_business | failed | 0 | 0 | 0 | nst_business fetch failed: HTTP Error 403: Forbidden |
+| 10:06 | fmt_business | ok | 43 | 43 | 43 |  |
+| 10:06 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Tenaga, Petronas Chemicals, IHH, Press Metal, Genting, Maybank |
+| 10:06 | google_news | ok | 39 | 36 | 34 | read but empty: Petronas Chemicals, Press Metal; named the company: 11 of 36 (lo |
+| 10:06 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 
 ---
 
