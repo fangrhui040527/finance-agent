@@ -1,6 +1,6 @@
 # Digest 2026-12-07
 
-Generated 2026-12-07 10:11 UTC · slot `all` · 52057 articles in the corpus, 9655 observations, 4454 events in the fact book.
+Generated 2026-12-07 22:40 UTC · slot `all` · 52073 articles in the corpus, 9667 observations, 4454 events in the fact book.
 
 ## The book
 
@@ -47,7 +47,7 @@ Generated 2026-12-07 10:11 UTC · slot `all` · 52057 articles in the corpus, 96
 - 2026-12-06 finance.yahoo.com — NVIDIA (NVDA): Record Revenue, Leadership Turmoil, and a Falling Entry Price [q 0.80, tone +1.0] ★
 - 2026-12-06 www.fool.com — Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006. [q 0.65, tone -1.0] ★
 - 2026-12-06 www.benzinga.com — SK Hynix, TSMC Reportedly Look to Cut Dependence on Nvidia Amid Jensen Huang's Woes [q 0.65, tone -1.0] ★
-- snapshot: P/E (ttm) 14.79 (finnhub, 2026-12-06) · P/B 28.81 (finnhub, 2026-12-06) · EPS (ttm) 9.31 (finnhub, 2026-12-06) · dividend yield 0.03 (finnhub, 2026-12-06) · beta 2.39 (finnhub, 2026-12-06) · 52w high 243.37 (finnhub, 2026-12-06) · 52w low 124.50 (finnhub, 2026-12-06) · target (consensus) 255.81 (fmp, 2026-12-06) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.03 (marketaux_news, 2026-12-06) · FinBERT headline tone 0.03 (finbert_tone, 2026-12-06) · revenue (last quarter) 96.22bn (sec_xbrl, 2026-08-26) · net income (last quarter) 59.69bn (sec_xbrl, 2026-08-26) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
+- snapshot: P/E (ttm) 14.79 (finnhub, 2026-12-06) · P/B 28.81 (finnhub, 2026-12-06) · EPS (ttm) 9.31 (finnhub, 2026-12-06) · dividend yield 0.03 (finnhub, 2026-12-06) · beta 2.39 (finnhub, 2026-12-06) · 52w high 243.37 (finnhub, 2026-12-06) · 52w low 124.50 (finnhub, 2026-12-06) · target (consensus) 252.63 (fmp, 2026-12-07) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.03 (marketaux_news, 2026-12-06) · FinBERT headline tone 0.03 (finbert_tone, 2026-12-06) · revenue (last quarter) 96.22bn (sec_xbrl, 2026-08-26) · net income (last quarter) 59.69bn (sec_xbrl, 2026-08-26) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
 
 ### Apple (XNAS:AAPL)
 - tone: 18 stories from 13 sources, polarity +0.11, peak intensity 0.00, uncertainty 0.04 · 3 escalated
@@ -59,7 +59,7 @@ Generated 2026-12-07 10:11 UTC · slot `all` · 52057 articles in the corpus, 96
 - 2026-12-06 www.quantisnow.com — Apple's Holiday Stockroom [q 0.65, tone +0.0]
 - 2026-12-06 www.nasdaq.com — Apple vs. ASML: Which Stock Is a Better Buy for 2027? [q 0.65, tone +0.0]
 - 2026-12-06 fourweekmba.com — What Is an AI Agent App Store? OpenAI, Google and Apple [q 0.65, tone +0.0]
-- snapshot: P/E (ttm) 38.03 (finnhub, 2026-12-06) · P/B 44.06 (finnhub, 2026-12-06) · EPS (ttm) 8.97 (finnhub, 2026-12-06) · dividend yield 0.51 (finnhub, 2026-12-06) · beta 1.10 (finnhub, 2026-12-06) · 52w high 360.83 (finnhub, 2026-12-06) · 52w low 243.42 (finnhub, 2026-12-06) · target (consensus) 341.03 (fmp, 2026-12-06) · analysts: buy 21 (finnhub, 2026-12-02) · analysts: hold 13 (finnhub, 2026-12-02) · analysts: sell 3 (finnhub, 2026-12-02) · vendor sentiment -0.23 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.33 (marketaux_news, 2026-12-06) · FinBERT headline tone 0.13 (finbert_tone, 2026-12-06) · revenue (last quarter) 114.48bn (sec_xbrl, 2026-11-03) · net income (last quarter) 30.71bn (sec_xbrl, 2026-11-03) · last EPS surprise % 3.64 (finnhub, 2026-11-08)
+- snapshot: P/E (ttm) 38.03 (finnhub, 2026-12-06) · P/B 44.06 (finnhub, 2026-12-06) · EPS (ttm) 8.97 (finnhub, 2026-12-06) · dividend yield 0.51 (finnhub, 2026-12-06) · beta 1.10 (finnhub, 2026-12-06) · 52w high 360.83 (finnhub, 2026-12-06) · 52w low 243.42 (finnhub, 2026-12-06) · target (consensus) 341.03 (fmp, 2026-12-07) · analysts: buy 21 (finnhub, 2026-12-02) · analysts: hold 13 (finnhub, 2026-12-02) · analysts: sell 3 (finnhub, 2026-12-02) · vendor sentiment -0.23 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.33 (marketaux_news, 2026-12-06) · FinBERT headline tone 0.13 (finbert_tone, 2026-12-06) · revenue (last quarter) 114.48bn (sec_xbrl, 2026-11-03) · net income (last quarter) 30.71bn (sec_xbrl, 2026-11-03) · last EPS surprise % 3.64 (finnhub, 2026-11-08)
 
 ### Microsoft (XNAS:MSFT)
 - tone: 11 stories from 7 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 2 escalated
@@ -71,33 +71,37 @@ Generated 2026-12-07 10:11 UTC · slot `all` · 52057 articles in the corpus, 96
 - 2026-12-06 www.barchart.com — The Microsoft Outage Just Gave Costco Stock a Major Boost. Here’s Why COST Bulls Are Excited. [q 0.65, tone +0.0]
 - 2026-12-06 financefeeds.com — MSFT Stock Falls 3.7% as OpenAI Revenue Report Raises Questions Over Microsoft's 24% Stake [q 0.65, tone +0.0]
 - 2026-12-06 247wallst.com — Billionaire Louis Bacon's Moore Capital Opened a $206 Million Meta Stake and Raised Its Microsoft Shares 710.9% [q 0.65, tone +0.0]
-- snapshot: P/E (ttm) 23.43 (finnhub, 2026-12-06) · P/B 6.26 (finnhub, 2026-12-06) · EPS (ttm) 19.15 (finnhub, 2026-12-06) · dividend yield 0.79 (finnhub, 2026-12-06) · beta 1.07 (finnhub, 2026-12-06) · 52w high 559.15 (finnhub, 2026-12-06) · 52w low 349.20 (finnhub, 2026-12-06) · target (consensus) 617.36 (fmp, 2026-12-06) · analysts: buy 40 (finnhub, 2026-12-02) · analysts: hold 2 (finnhub, 2026-12-02) · analysts: sell 0 (finnhub, 2026-12-02) · vendor sentiment 0.29 (alphavantage_news, 2026-10-06) · Marketaux sentiment -0.20 (marketaux_news, 2026-12-06) · FinBERT headline tone -0.01 (finbert_tone, 2026-12-06) · revenue (last quarter) 92.28bn (sec_xbrl, 2026-10-28) · net income (last quarter) 36.63bn (sec_xbrl, 2026-10-28) · last EPS surprise % 1.53 (finnhub, 2026-10-28)
+- snapshot: P/E (ttm) 23.43 (finnhub, 2026-12-06) · P/B 6.26 (finnhub, 2026-12-06) · EPS (ttm) 19.15 (finnhub, 2026-12-06) · dividend yield 0.79 (finnhub, 2026-12-06) · beta 1.07 (finnhub, 2026-12-06) · 52w high 559.15 (finnhub, 2026-12-06) · 52w low 349.20 (finnhub, 2026-12-06) · target (consensus) 617.36 (fmp, 2026-12-07) · analysts: buy 40 (finnhub, 2026-12-02) · analysts: hold 2 (finnhub, 2026-12-02) · analysts: sell 0 (finnhub, 2026-12-02) · vendor sentiment 0.29 (alphavantage_news, 2026-10-06) · Marketaux sentiment -0.20 (marketaux_news, 2026-12-06) · FinBERT headline tone -0.01 (finbert_tone, 2026-12-06) · revenue (last quarter) 92.28bn (sec_xbrl, 2026-10-28) · net income (last quarter) 36.63bn (sec_xbrl, 2026-10-28) · last EPS surprise % 1.53 (finnhub, 2026-10-28)
 
 ## Macro
 
 | series | latest | as of | change | source |
 |---|---|---|---|---|
-| ICE BofA US high-yield option-adjusted spread, % | 3.48 | 2026-12-03 | +0 | fred |
+| ICE BofA US high-yield option-adjusted spread, % | 3.55 | 2026-12-04 | +0.07 | fred |
 | BNM Overnight Policy Rate, % | 2.75 | 2026-11-05 | +0 | bnm_opr |
 | US CPI, all items, index 1982-84=100 | 337.48 | 2026-10-01 | +1.178 | fred |
 | Brent crude, USD per barrel (EIA, daily) | 98.28 | 2026-12-01 | -0.85 | fred |
 | Malaysian ringgit per US dollar | 4.12 | 2026-11-23 | +0.01 | fred |
-| Federal funds effective rate, % | 3.89 | 2026-12-02 | +0 | fred |
-| 10-year Treasury yield, % | 5.07 | 2026-12-02 | +0.01 | fred |
-| 2-year Treasury yield, % | 4.86 | 2026-12-02 | +0.02 | fred |
+| Federal funds effective rate, % | 3.89 | 2026-12-04 | +0 | fred |
+| 10-year Treasury yield, % | 5.01 | 2026-12-04 | -0.07 | fred |
+| 2-year Treasury yield, % | 4.79 | 2026-12-04 | -0.07 | fred |
 | Malaysia CPI headline, index 2010=100 | 137.70 | 2026-10-01 | +0.1 | dosm_cpi |
-| Broad US dollar index | 123.99 | 2026-11-27 | -0.1153 | fred |
-| NASDAQ Composite, index level | 24,773.02 | 2026-12-03 | +84.01 | fred |
+| Broad US dollar index | 124.59 | 2026-12-04 | -0.0262 | fred |
+| NASDAQ Composite, index level | 24,186.78 | 2026-12-04 | -586.24 | fred |
 | Aluminium, USD per tonne (IMF PCPS via FRED) | 3,060.88 | 2026-10-01 | -222.1734 | fred |
 | S&P 500, index level | 7,405.98 | 2026-12-03 | +4.72 | fred |
-| 10y minus 2y Treasury spread, % | 0.22 | 2026-12-03 | +0.01 | fred |
+| 10y minus 2y Treasury spread, % | 0.22 | 2026-12-07 | +0 | fred |
 | US unemployment rate, % | 4 | 2026-11-01 | -0.1 | fred |
-| CBOE VIX, index | 18.46 | 2026-12-03 | +0.08 | fred |
+| CBOE VIX, index | 21.67 | 2026-12-04 | +3.21 | fred |
 
 ## Collection
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 22:40 | dbnomics | ok | 450 | 0 | 0 | facts 0;  |
+| 22:40 | jin10_flash | degraded | 17 | 17 | 16 | facts 0; window not covered back to 2026-12-07 10:06Z; the oldest item read is 2 |
+| 22:40 | fred | ok | 469 | 0 | 0 | facts 16; release calendar: 'FOMC Press Release' listed on 15 days of the fortni |
+| 22:40 | fmp | ok | 4059 | 0 | 0 | facts 12; fmp /earnings is outside the plan (HTTP 402); not collected for NVDA,  |
 | 10:07 | finbert_tone | ok | 14 | 0 | 0 | facts 12; scored 14 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
 | 10:06 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
 | 10:06 | twse_openapi | ok | 8 | 0 | 0 | facts 0;  |
