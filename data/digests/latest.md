@@ -1,6 +1,6 @@
 # Digest 2026-12-08
 
-Generated 2026-12-08 02:28 UTC · slot `all` · 52522 articles in the corpus, 9721 observations, 4454 events in the fact book.
+Generated 2026-12-08 07:08 UTC · slot `all` · 52537 articles in the corpus, 9721 observations, 4454 events in the fact book.
 
 ## The book
 
@@ -23,15 +23,15 @@ Generated 2026-12-08 02:28 UTC · slot `all` · 52522 articles in the corpus, 97
 - quiet: nothing collected for this name in the window
 
 ### NVIDIA (XNAS:NVDA)
-- tone: 112 stories from 32 sources, polarity -0.23, peak intensity 0.67, uncertainty 0.08 · 44 escalated
+- tone: 123 stories from 40 sources, polarity -0.27, peak intensity 0.67, uncertainty 0.08 · 52 escalated
+- 2026-12-08 (date only) finance.yahoo.com — Nvidia stock leads chip sector lower as Micron gets a downgrade [q 1.00, tone -1.0] ★
+- 2026-12-08 (date only) finance.yahoo.com — Why Nvidia Stock Dropped on Monday [q 1.00, tone -1.0] ★
 - 2026-12-07 finance.yahoo.com — Wall Street is sorting the AI trade by who can pay for it [q 1.00, tone -1.0] ★
 - 2026-12-07 finance.yahoo.com — AI worries pull down stocks again ahead of Fed meeting [q 1.00, tone -1.0] ★
-- 2026-12-07 Yahoo — How major US stock indexes fared Monday 12/7/2026 [q 0.85, tone -1.0] ★
-- 2026-12-07 Yahoo — How one Kalshi user won $927,000 betting on Jensen Huang's return [q 0.85, tone +1.0] ★
-- 2026-12-07 Yahoo — Nvidia retains 'buy' rating as UBS cuts price target to $170 after filing delay [q 0.85, tone -1.0] ★
-- 2026-12-07 financefeeds.com — Nvidia Stock Faces Heat Before Late 10-Q Filing [q 0.85, tone -1.0] ★
-- 2026-12-07 nypost.com — Nvidia admits ethics hotline failed as Huang scandal widens [q 0.85, tone -1.0] ★
-- 2026-12-07 Yahoo — SpaceX Just Finalized a $51 Billion AI Deal. It’s a Big, Expensive Bet That Today’s Technology Will Still Be Valuable in 5 Years [q 0.85, tone +0.0] ★
+- 2026-12-08 (date only) orissapost.com — NYT investigation examines Nvidia's China-linked AI chip access through Southeast Asia - OrissaPOST [q 0.85, tone -1.0] ★
+- 2026-12-08 (date only) stocksdownunder.com — Nvidia Stock Falls as Citi Slashes Price Target by 21% [q 0.85, tone -1.0] ★
+- 2026-12-08 (date only) tldrdailynews.com — Chip Stocks Slide as Micron Downgrade and Nvidia Filing Delay Deepen Sector Sell-off [q 0.85, tone -1.0] ★
+- 2026-12-08 (date only) tldrdailynews.com — Nvidia Shares Drop 6.5% as China Deal Details Emerge and Shareholder Sues Board Over Huang Reinstatement [q 0.85, tone -1.0] ★
 - snapshot: P/E (ttm) 14.79 (finnhub, 2026-12-07) · P/B 28.81 (finnhub, 2026-12-07) · EPS (ttm) 9.31 (finnhub, 2026-12-07) · dividend yield 0.03 (finnhub, 2026-12-07) · beta 2.39 (finnhub, 2026-12-07) · 52w high 243.37 (finnhub, 2026-12-07) · 52w low 124.50 (finnhub, 2026-12-07) · target (consensus) 252.63 (fmp, 2026-12-07) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.03 (marketaux_news, 2026-12-06) · FinBERT headline tone -0.15 (finbert_tone, 2026-12-07) · revenue (last quarter) 96.22bn (sec_xbrl, 2026-08-26) · net income (last quarter) 59.69bn (sec_xbrl, 2026-08-26) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
 
 ### Apple (XNAS:AAPL)
