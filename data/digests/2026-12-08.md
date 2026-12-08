@@ -1,26 +1,62 @@
 # Digest 2026-12-08
 
-Generated 2026-12-08 07:08 UTC · slot `all` · 52537 articles in the corpus, 9721 observations, 4454 events in the fact book.
+Generated 2026-12-08 21:26 UTC · slot `all` · 52696 articles in the corpus, 9743 observations, 4454 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- quiet: nothing collected for this name in the window
+- tone: 16 stories from 13 sources, polarity +0.25, peak intensity 0.00, uncertainty 0.06 · 5 escalated
+- 2026-12-07 www.thestar.com.my — Maybank to adopt living wage benchmark of RM3,400 per month from next year [q 0.80, tone +0.0] ★
+- 2026-12-08 journalarta.com — Maybank Sees ASEAN-6 Growth Easing to 5% in 2027 as AI Spending Cools [q 0.65, tone +1.0] ★
+- 2026-12-08 worldofbuzz.com — Maybank Announces Living Wage Benchmark of RM3,400 Monthly for Permanent & Contract Employees From January 2027 [q 0.65, tone +1.0] ★
+- 2026-12-08 finance.biggo.com — Maybank Lifts Pay Floor to RM3,400, Extending Living Wage to Contract Staff [q 0.65, tone +1.0] ★
+- 2026-12-07 wisevoter.com — Maybank Sees ASEAN-6 Growth Easing to 5% by 2027 [q 0.65, tone +1.0] ★
+- 2026-12-08 www.businesstoday.com.my — Maybank Records Largest Foreign Net Selling Among KLCI Stocks YTD At RM3 Billion [q 0.80, tone +0.0]
+- 2026-12-08 theedgemalaysia.com — Brokers Digest: Local Equities - Axiata Group Bhd, Malayan Banking Bhd, Malaysian Pacific Industries Bhd, OCK Group Bhd [q 0.80, tone +0.0]
+- 2026-12-08 www.businesstoday.com.my — Stock Today: Maybank Unchanged As Trading Remains Flat [q 0.80, tone +0.0]
+- snapshot: FinBERT headline tone 0.18 (finbert_tone, 2026-12-08)
 
 ### Tenaga (MYX:5347)
-- quiet: nothing collected for this name in the window
+- tone: 12 stories from 6 sources, polarity +0.08, peak intensity 0.33, uncertainty 0.00 · 2 escalated
+- 2026-12-08 www.freemalaysiatoday.com — Fire at Pantai TNB substation disrupts power supply in Bangsar [q 1.00, tone +0.0] ★
+- 2026-12-08 www.thestar.com.my — ES Sunlogy gets RM57.5mil TNB contract [q 0.80, tone +1.0] ★
+- 2026-12-08 www.freemalaysiatoday.com — Power fully restored after Pantai TNB substation fire, no casualties reported [q 1.00, tone +0.0]
+- 2026-12-08 theedgemalaysia.com — Zetrix AI, TNB, Vantris Energy, Magni-Tech, AWC, Ni Hsin, HCK Capital, Datasonic, TWL Holdings, Aemulus, Econpile & Haily [q 0.80, tone +0.0]
+- 2026-12-08 www.thestar.com.my — Pantai substation remotely operated, no personnel in facility during fire, says TNB [q 0.80, tone +0.0]
+- 2026-12-08 www.thestar.com.my — Power supply fully restored to areas affected by TNB substation fire [q 0.80, tone +0.0]
+- 2026-12-08 www.thestar.com.my — Power supply restored to 99% of affected areas following Pantai substation fire, says TNB [q 0.80, tone +0.0]
+- 2026-12-08 theedgemalaysia.com — Smoke billows from TNB Bangsar substation [q 0.80, tone +0.0]
+- snapshot: FinBERT headline tone -0.01 (finbert_tone, 2026-12-08)
 
 ### Petronas Chemicals (MYX:5183)
 - quiet: nothing collected for this name in the window
 
 ### IHH (MYX:5225)
-- quiet: nothing collected for this name in the window
+- tone: 16 stories from 14 sources, polarity -0.06, peak intensity 0.00, uncertainty 0.00 · 1 escalated
+- 2026-12-08 www.businesstoday.com.my — RHB Cuts IHH Target Price Following Fortis-Gleneagles India Deal [q 0.80, tone -1.0] ★
+- 2026-12-08 theedgemalaysia.com — IHH's Fortis consolidation seen as strategic, earnings boost not the point — analysts [q 0.80, tone +0.0]
+- 2026-12-08 www.nst.com.my — IHH's India hospital consolidation seen as strategic streamlining move [q 0.80, tone +0.0]
+- 2026-12-08 www.businesstimes.com.sg — Stocks to watch: IHH Healthcare, Elite UK Reit, ESR-Reit, Mapletree Industrial Trust [q 0.80, tone +0.0]
+- 2026-12-08 www.businesstimes.com.sg — IHH to consolidate India hospitals under Fortis in US$453 million deal [q 0.80, tone +0.0]
+- 2026-12-07 theedgemalaysia.com — IHH's RM1.88 bil exercise to consolidate Indian hospital operations under Fortis and up stake to 35.4% [q 0.80, tone +0.0]
+- 2026-12-07 www.freemalaysiatoday.com — IHH Healthcare to transfer Gleneagles India stake to Fortis [q 0.80, tone +0.0]
+- 2026-12-08 thesun.my — IHH expands India presence with Fortis investment [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.19 (finbert_tone, 2026-12-08)
 
 ### Press Metal (MYX:8869)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-08 theedgemalaysia.com — Insider Moves: Press Metal Aluminium Holdings Bhd, CTOS Digital Bhd, Timberwell Bhd, T7 Global Bhd, Bursa Malaysia Bhd, IOI Corp Bhd [q 0.80, tone +0.0]
+- snapshot: FinBERT headline tone 0.04 (finbert_tone, 2026-12-08)
 
 ### Genting (MYX:3182)
-- quiet: nothing collected for this name in the window
+- tone: 6 stories from 6 sources, polarity +0.50, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-08 www.thestar.com.my — Genting’s US casino set to pay off in FY27 [q 0.80, tone +0.0]
+- 2026-12-08 themalaysianreserve.com — Haily wins RM29m Genting Property contract to build 120 homes in Kulai [q 0.80, tone +1.0] [mention]
+- 2026-12-08 www.businesstoday.com.my — Haily Secures RM28.8 Million Residential Contract From Genting Property [q 0.80, tone +1.0] [mention]
+- 2026-12-08 www.nst.com.my — Haily bags Kulai housing job from Genting Property [q 0.80, tone +0.0] [mention]
+- 2026-12-08 www.tipranks.com — Haily Subsidiary Accepted RM28.8 Million Genting Residential Works Award [q 0.65, tone +0.0] [mention]
+- 2026-12-08 www.klsescreener.com — Haily bags RM28.8m contract from Genting Property to build 120 houses in Johor [q 0.65, tone +1.0] [mention]
+- snapshot: FinBERT headline tone 0.45 (finbert_tone, 2026-12-08)
 
 ### NVIDIA (XNAS:NVDA)
 - tone: 123 stories from 40 sources, polarity -0.27, peak intensity 0.67, uncertainty 0.08 · 52 escalated
@@ -47,7 +83,7 @@ Generated 2026-12-08 07:08 UTC · slot `all` · 52537 articles in the corpus, 97
 - snapshot: P/E (ttm) 38.03 (finnhub, 2026-12-07) · P/B 44.06 (finnhub, 2026-12-07) · EPS (ttm) 8.97 (finnhub, 2026-12-07) · dividend yield 0.51 (finnhub, 2026-12-07) · beta 1.10 (finnhub, 2026-12-07) · 52w high 360.83 (finnhub, 2026-12-07) · 52w low 243.42 (finnhub, 2026-12-07) · target (consensus) 341.03 (fmp, 2026-12-07) · analysts: buy 21 (finnhub, 2026-12-02) · analysts: hold 13 (finnhub, 2026-12-02) · analysts: sell 3 (finnhub, 2026-12-02) · vendor sentiment -0.23 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.41 (marketaux_news, 2026-12-07) · FinBERT headline tone 0.09 (finbert_tone, 2026-12-07) · revenue (last quarter) 114.48bn (sec_xbrl, 2026-11-03) · net income (last quarter) 30.71bn (sec_xbrl, 2026-11-03) · last EPS surprise % 3.64 (finnhub, 2026-11-08)
 
 ### Microsoft (XNAS:MSFT)
-- tone: 40 stories from 18 sources, polarity +0.02, peak intensity 0.33, uncertainty 0.05 · 21 escalated
+- tone: 41 stories from 19 sources, polarity +0.02, peak intensity 0.33, uncertainty 0.06 · 21 escalated
 - 2026-12-07 finance.yahoo.com — Wall Street is sorting the AI trade by who can pay for it [q 1.00, tone -1.0] ★
 - 2026-12-07 Yahoo — IBM Is Up 8% Over the Past Week, and Bank of America Just Raised Its Target to $300 on a Post-Quantum Encryption Push. Can the Stock Get There by 2027? [q 0.85, tone +0.0] ★
 - 2026-12-07 Yahoo — Nadella says AI's next frontier is making intelligence economically viable [q 0.85, tone +0.0] ★
@@ -78,6 +114,21 @@ Generated 2026-12-08 07:08 UTC · slot `all` · 52537 articles in the corpus, 97
 | 10y minus 2y Treasury spread, % | 0.22 | 2026-12-07 | +0 | fred |
 | US unemployment rate, % | 4 | 2026-11-01 | -0.1 | fred |
 | CBOE VIX, index | 21.67 | 2026-12-04 | +3.21 | fred |
+
+## Collection
+
+| at (UTC) | source | status | fetched | kept | stored | detail |
+|---|---|---|---|---|---|---|
+| 21:25 | finbert_tone | ok | 18 | 0 | 0 | facts 17; scored 66 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
+| 21:25 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 21:25 | twse_openapi | ok | 8 | 0 | 0 | facts 5;  |
+| 21:25 | jin10_flash | degraded | 19 | 19 | 17 | facts 0; window not covered back to 2026-12-07 22:41Z; the oldest item read is 2 |
+| 21:25 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 21:25 | nst_business | failed | 0 | 0 | 0 | nst_business fetch failed: The read operation timed out |
+| 21:23 | fmt_business | degraded | 50 | 50 | 50 | window overflow: all 50 dated items are newer than the window's start (2026-12-0 |
+| 21:23 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Tenaga, Petronas Chemicals, IHH, Press Metal, Genting, Maybank |
+| 21:23 | google_news | ok | 106 | 102 | 92 | named the company: 54 of 102 (lowest: Petronas Chemicals 0/1, Press Metal 1/4, T |
+| 21:23 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 
 ---
 

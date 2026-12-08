@@ -1,18 +1,109 @@
 {
-  "collection": [],
+  "collection": [
+    {
+      "at": "2026-12-08T21:25:24.912545+00:00",
+      "detail": "facts 17; scored 66 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 18,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-08T21:25:22.864559+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-08T21:25:22.862443+00:00",
+      "detail": "facts 5; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-08T21:25:17.877809+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-07 22:41Z; the oldest item read is 2026-12-08 20:50Z, so 22.1h of the window was never served",
+      "fetched": 19,
+      "kept": 19,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 17
+    },
+    {
+      "at": "2026-12-08T21:25:16.525273+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-08T21:25:15.496197+00:00",
+      "detail": "nst_business fetch failed: The read operation timed out",
+      "fetched": 0,
+      "kept": 0,
+      "source": "nst_business",
+      "status": "failed",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-08T21:23:56.530557+00:00",
+      "detail": "window overflow: all 50 dated items are newer than the window's start (2026-12-07 10:06Z); the oldest is 2026-12-08 00:00Z, so 13.9h scrolled off unseen",
+      "fetched": 50,
+      "kept": 50,
+      "source": "fmt_business",
+      "status": "degraded",
+      "stored": 50
+    },
+    {
+      "at": "2026-12-08T21:23:55.783082+00:00",
+      "detail": "read but empty: Tenaga, Petronas Chemicals, IHH, Press Metal, Genting, Maybank",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-08T21:23:54.978816+00:00",
+      "detail": "named the company: 54 of 102 (lowest: Petronas Chemicals 0/1, Press Metal 1/4, Tenaga 10/29)",
+      "fetched": 106,
+      "kept": 102,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 92
+    },
+    {
+      "at": "2026-12-08T21:23:51.713032+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: Press Metal, Genting, Maybank",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    }
+  ],
   "counts": {
-    "articles": 52537,
+    "articles": 52696,
     "documents": 0,
-    "escalated": 7023,
+    "escalated": 7031,
     "events": 4454,
-    "failed_sweeps": 120,
-    "linked": 25412,
-    "observations": 9721,
+    "failed_sweeps": 121,
+    "linked": 25470,
+    "observations": 9743,
     "series": 31,
-    "sweeps": 2142
+    "sweeps": 2152
   },
   "day": "2026-12-08",
-  "generated_at": "2026-12-08 07:08 UTC",
+  "generated_at": "2026-12-08 21:26 UTC",
   "macro": [
     {
       "change": "0.07",
@@ -146,42 +237,264 @@
   "names": [
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 5,
       "events": [],
       "instrument_id": "MYX:1155",
       "label": "Maybank",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-07",
+          "known_at": "2026-12-08",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-07",
+          "period_end": "2026-12-08",
           "source": "finbert_tone",
-          "value": "0.13"
+          "value": "0.18"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPV2FnRXdlWHFiM1JFQ0pwMC1QdGV4RF9FYlJuZlhpeFhOaGxmU0xmMjlxWW1TaUZnNEJSYTNKMW1fa1JtaWZhTVU3THdEN016MTJ1THJPVEVUVXB2ZVJha1NxOVdXM0FjZTd3TUVOeVMwaS1Rb2tYUi1sNzU0UEJrdFRqWk1yZkhNZnQxV0NOajM1cEstRmZxdlEzdVJnaGI2U0J0NzAyY25seXdvb0V3QmM3Z3RUVUN3RGJVbGtkUTdfOE53OWttWC1xT1FHTlU?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-07T12:18:00+00:00",
+          "quality": 0.8,
+          "title": "Maybank to adopt living wage benchmark of RM3,400 per month from next year",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeDh4SkVJbS1Ga0lBS0l4MUJWRE5VbERfeDZXVjRNWG9hQUd1dngzbDJ5aERNcWRXT2pfUEpFVmRDdWJEUVJyTEwxcG44MVZFdXNYcU5NeFZicGZXa2d3NmwwVEJWQmF2QnRTdEpLcWpBejZJTV9DVTItUWF2cGdVeGt2TkMzbTJjNjFfMU1yWU5ZUQ?oc=5",
+          "domain": "journalarta.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-08T11:43:56+00:00",
+          "quality": 0.65,
+          "title": "Maybank Sees ASEAN-6 Growth Easing to 5% in 2027 as AI Spending Cools",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVF9vWm1oUDFWZXdfWDFhMlJOWUtFeDZJR1pCbGh4NnI2WFVLUm54MzNQdExiWlpsb2ZnTS1DVnFYUHRDMDJuaER6OTEwWFFYc0Q1UGM4X3AyQ1V3b1lSa0kxRGktX0tLSjFKaGR4U0pYd3QzZkUySWs3OFUwTEswTzhzYUZhSDZzUmt5QjRrVzE0aFNyRFV5N3MtbUV5TF9EMjBkME9RZ1lVNzZyTkF4aTJoOWRSdmYzQVN6blluTVIyeElaMS1PREpiTUlYZw?oc=5",
+          "domain": "worldofbuzz.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-08T06:43:25+00:00",
+          "quality": 0.65,
+          "title": "Maybank Announces Living Wage Benchmark of RM3,400 Monthly for Permanent & Contract Employees From January 2027",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4aksyM3ZCdWUwbGpIbUE1a0NBSk9ySWM2SFBSUGhzNjJoZDdNakZNRktqOGFKR25Rc0MwV1FwVDFZS19HbzdYdnZpTUhyVU1ueVN2c0RjM2s0VXFEdlZuamFkTjZQY0h2REE3WmNSMlpWaWtFaWc?oc=5",
+          "domain": "finance.biggo.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-08T05:05:00+00:00",
+          "quality": 0.65,
+          "title": "Maybank Lifts Pay Floor to RM3,400, Extending Living Wage to Contract Staff",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa0VKTHFkRC00ZHFNTHJ0VnJwMk50ejVIeXozMjlrXzNqLVdTWjVYNnZNSzdUT2JybjBCV2hyQ2tZVzNjQ3owVWZ5czk3cjBETXUzM01iV2JRdzJwSG80UXAtTDZLSmk2LXJSclFBQU1BSWtRYlJFc0dHQjZibFZ0Yw?oc=5",
+          "domain": "wisevoter.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-07T12:34:00+00:00",
+          "quality": 0.65,
+          "title": "Maybank Sees ASEAN-6 Growth Easing to 5% by 2027",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdHBFVHVoQzNBbHNFTDEyTWJwSXYwMGFPX0g1cTFYUmw2YmdhR3Rza3lYUjFPQ2lvUjRoY0VKX29uVDhmOUJaYVY2Q3hlaHM4VXVOYzlVRUczMGg3SUVray1ONExLNy1YZTRTVXl5V2tYaWxUSzg3NTlra19KaTZvRkREYTl2NXZwWU9qR2ZHY1Jjd01lWFpzSXBnN2syQmFDYy1jT3F4QTJEY2g3SDV2UkIyS0JySE9lUDlwazNUeWttVEU?oc=5",
+          "domain": "www.businesstoday.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-08T14:21:02+00:00",
+          "quality": 0.8,
+          "title": "Maybank Records Largest Foreign Net Selling Among KLCI Stocks YTD At RM3 Billion",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0amZHZ0dtNVlzdzN5QzFfU2MxNEVwd2kxZ29KckpQMVBsZlhfNGlzUUJNZklCMUZpeFZ1TG5LVzZYSjNaWTIyS0JLQ1BHRzY2?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-08T06:30:00+00:00",
+          "quality": 0.8,
+          "title": "Brokers Digest: Local Equities - Axiata Group Bhd, Malayan Banking Bhd, Malaysian Pacific Industries Bhd, OCK Group Bhd",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOajNKQUdQUTNvNmJRWVJDU05VWkhEc2lJcGZybkRjbEkxQjltaGJWc0NPbDhMSnpMdkRwckttZF9uMTVFOEozNmdrYlkxTlhpOHVXU0loMTNBTXZ3V2pQZVlqSHFhd21CUFdyX1NuQ19LVElOUWdXcFVYd25XNzdPdnBVbkkzdDMyemd1aFBQXzBYTHRfZV9LZGZYUkxJaTQ?oc=5",
+          "domain": "www.businesstoday.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-08T04:19:02+00:00",
+          "quality": 0.8,
+          "title": "Stock Today: Maybank Unchanged As Trading Remains Flat",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 16,
+        "polarity_mean": 0.25,
+        "sources": 13,
+        "uncertainty_mean": 0.062
+      },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 2,
       "events": [],
       "instrument_id": "MYX:5347",
       "label": "Tenaga",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-07",
+          "known_at": "2026-12-08",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-07",
+          "period_end": "2026-12-08",
           "source": "finbert_tone",
-          "value": "0.46"
+          "value": "-0.01"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://www.freemalaysiatoday.com/category/nation/2026/12/08/fire-at-pantai-tnb-substation-disrupts-power-supply-at-um",
+          "domain": "www.freemalaysiatoday.com",
+          "escalated": true,
+          "intensity": 0.3333333333333333,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-08T02:50:00+00:00",
+          "quality": 1.0,
+          "title": "Fire at Pantai TNB substation disrupts power supply in Bangsar",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ1phZU5uQjV2Y3hzekdzR25ibUVKX2xoZGExeU9JYTBydnlZeWFqeHF0TjYwOFRKZDljalBDOTRicUR1NVhEOTNuNUg2enZHOWxCbkRrZVJoRVdYYkJyb0tydUZMVkNRTTUyallvdUxZYl9xc3VzLW9zSE0yaVNOYTFORDB6S1hncTd0NW40bnJjOUhpUlliSVNxbEZ2bDg?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-08T00:26:51+00:00",
+          "quality": 0.8,
+          "title": "ES Sunlogy gets RM57.5mil TNB contract",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://www.freemalaysiatoday.com/category/nation/2026/12/08/power-fully-restored-after-pantai-tnb-substation-fire-no-casualties-reported",
+          "domain": "www.freemalaysiatoday.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-08T08:12:00+00:00",
+          "quality": 1.0,
+          "title": "Power fully restored after Pantai TNB substation fire, no casualties reported",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vemNUbFQ4bmFHRV9Gem5NSHVVVUVLNm90WEtheVBsR2NqV2pGdDNwc0NVNWI2dVJtUFBPWDlLZXlmYjdvS05QeW5Qa3g5RlVz?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-08T15:18:04+00:00",
+          "quality": 0.8,
+          "title": "Zetrix AI, TNB, Vantris Energy, Magni-Tech, AWC, Ni Hsin, HCK Capital, Datasonic, TWL Holdings, Aemulus, Econpile & Haily",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVDVkeGtETnNQeENBcS1Na2stUEVCTlNkQ25aMjZCRmRWRF9RVW9kZDZRUXBPb1pZT1lsSW9DOUplVE1iZGJBdnRBY1U3Z2dtYVBNUVI2MGgxREdxTUJ6dFowV1JEcVhqaFVBRURVZXNNdHZTSzBRU2xiRk9TR2hHZ0ZNWmR1ZnhEcWo5enc0Q0laTU95RDB6SGhNOWNjU0RtLUlFMmllcFNOZmV4VGVhdGFPeTVwaG1ta3NnNUpHN3RFakdNVU80Zlln?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-08T08:16:00+00:00",
+          "quality": 0.8,
+          "title": "Pantai substation remotely operated, no personnel in facility during fire, says TNB",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOUdxMUI4Ty1NQXQyUVFRZ3FCTkxESUw3WVZmNHY2RkJIV0lLVlA2YS1yTGVYcC1BaHB2NnhaLXY3akc2Tlc0RmRZVXIzbXB0YlVaMkhYRTBqNzFIRUhJc01vbnNMUVc1U05fSWstWjJZMlp3YjByekRneDF6OWw3X09WU2tBbE82Q0Y2NElCbXdDMWg3RDZuejg4aTRRc2dydmN5OXBISFJWb2ZtN1pZUDZ3WlFxWUxNRXc?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-08T07:53:00+00:00",
+          "quality": 0.8,
+          "title": "Power supply fully restored to areas affected by TNB substation fire",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSVZ2aXNRSUhQeVFSOWJoLW54Zm54RWwyd2Yxa1BwMTYxcTE5UlFtYno4WExSTUFuWmQ1Y05BWDIxb2Q2RUZ1M04tMTNfcWtRRmVKdWxqQzNtR0ZJLXR5dWxDUHVhVUlRTnl6X1BKMkpPR2ZVRHh2WXJuY0N6YXRLb3NQXzRPcF9FQVVLdEtqUWJCbTZqcjRubVNpM2tjbnVYLXp6SC1IVlJmUTd1Rjludl9YQUxjSy14NWc2UjEySk5QSHBaNkxPbnBtYXQ4RWN0N29z?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-08T05:43:00+00:00",
+          "quality": 0.8,
+          "title": "Power supply restored to 99% of affected areas following Pantai substation fire, says TNB",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pSmNVeXBNaEJrRlEyX1lnUzdaRXJHRDRTQV9pRVdpYmh4VGpmM0VVenhjZUdPYjRBTURMd1hRNE8xR3VCWk03V01IZnRfX3Z2bW5iR1h6WWpKM1BaVU9tb09GWndILXBl?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-08T04:41:38+00:00",
+          "quality": 0.8,
+          "title": "Smoke billows from TNB Bangsar substation",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.333,
+        "n": 12,
+        "polarity_mean": 0.083,
+        "sources": 6,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -206,22 +519,133 @@
     },
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 1,
       "events": [],
       "instrument_id": "MYX:5225",
       "label": "IHH",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-07",
+          "known_at": "2026-12-08",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-07",
+          "period_end": "2026-12-08",
           "source": "finbert_tone",
-          "value": "0.34"
+          "value": "0.19"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVEVCWVNfRDNVQm5WZ3MzS3RjaGFjMm9PNnRfWjVMQTdxUHJMOF9JTHRleXZMSVNlMHNibW1QVXo4X0RabEU4YWdXUXZsTmNIRFoxQzRSR2VjVHd4Wl9iNWktdEpydnpzQWVMVzBGb29xekhucUVtbWdaaU5PUkNCcjBGMlZOaGNkR3JKU1p4S0U0VWZGdFNBbEhkanE0NkJxeHdiS1lJcE9YYkQzWXc?oc=5",
+          "domain": "www.businesstoday.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-08T02:14:24+00:00",
+          "quality": 0.8,
+          "title": "RHB Cuts IHH Target Price Following Fortis-Gleneagles India Deal",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15LWVoRlFrM0kxRTlVV2hIdXpGQkN4MTU2emlNd2xDbGVjVVVUdGpnSG9zdDVELWJ6ZU9OSGdtZWlKT041bnJFMmxFUlh3cWZW?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-08T02:48:02+00:00",
+          "quality": 0.8,
+          "title": "IHH's Fortis consolidation seen as strategic, earnings boost not the point \u2014 analysts",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY2FaTTJuNE5ZUkNSMmZ4X193QmRJaUZ6VnVPY2hSVGFGSlBVUjBLTTh1RjZDd2tKOFNJdVV3XzJZeDQ5N1A4eHVDSzFSSFU0eHRRaEVIOVJEejRCVDZJbWRpNmM3V3d3b1dnVHEwc2diS01TQno0NUxjeTdLU3B4N183ZmI4bjFWSmxLc3JwMGY0U0MxNDBWTnlNOVRocHpQcDVXMEM3OG9BY3BTTV82dEoyb1Y4UkJSOU930gHAAUFVX3lxTFBPTFhnUDIxdHlfTXo1a09qam5HWW1ZZzR2VWxER1k1SzduenlQbUJsTFh0S2Q5cXBXY2swZl9jRUJHb1N3ZDBMZGV3enJ3bktfdnRMOVdCUUdTOWkxWE0teXJfQnhxN3FMelpzZUVsRmhVV29CeVViaC1zRUxjbVY2eTBKc2JvZlRhTGlJTGJndS1TNWxNa0FCMDdqWFo0X0JuMGpMVm5lelVzcjc3NmN5YmREWHRxLVBKRmtydDRScw?oc=5",
+          "domain": "www.nst.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-08T02:12:39+00:00",
+          "quality": 0.8,
+          "title": "IHH's India hospital consolidation seen as strategic streamlining move",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX0dudDl3YWNERFJiUTJKMHNhblZqbENNRHFVVEJnS3hnbVRSSnM0STU0Y1pnZXppd0luNW1ZZ1RZS3NINUpodVdPekEtbm1fVm9fMGNxbHJxbmlxT25tRVAxYldNUlFmQXVLTXpXRUFrR2NzaFpWMnV4bHp3c1RyY1UzR3pwZmtuUmQzMTZwLWl3WF9QdzA0Z3lGRTRvRHp3WjRhajRyZ2RpMWtJVFZsQlJhOVdvVkZzSTJDNTZjVDdlbHJtdVo0?oc=5",
+          "domain": "www.businesstimes.com.sg",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-08T00:25:00+00:00",
+          "quality": 0.8,
+          "title": "Stocks to watch: IHH Healthcare, Elite UK Reit, ESR-Reit, Mapletree Industrial Trust",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZk1UV09KOEwyWGtWVXFOWWxQUUpZc0V5b1dJSkltenZHN3R6cmxYQ1JqNWRnWDVEWmt4STZvOVVycE1oQWNvQ016T3VnQkFFTjFhdzBPQzhJcDVvT3MxOU10MjVhLXVxdXpLcnlPdUpBcjVhdU83alNhaVdEWTllN0xmVHlxRlpLcVR1UEZLbkcwNjY3b3d1cmNZZzljeUE1b2luZ2kzUWQ1QnhRMFJ6OTVDbHU?oc=5",
+          "domain": "www.businesstimes.com.sg",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-08T00:17:00+00:00",
+          "quality": 0.8,
+          "title": "IHH to consolidate India hospitals under Fortis in US$453 million deal",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YdWlQYlJNZFAtdzMxWVI1OVJ6N3hGT2FwVDdENE9Cb1pmVjdxNzhZNXZ5MUdXUnk0OVp2NzRrT0EzbEVXNU51dmhOaEp1OHh3?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-07T13:54:05+00:00",
+          "quality": 0.8,
+          "title": "IHH's RM1.88 bil exercise to consolidate Indian hospital operations under Fortis and up stake to 35.4%",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVFh1enVKdTBjWGRudGVmY0lSY3RHM0xDNWI5M09wZXZmRC1FNXJCcGVXOExkRE55RUNwYmFfRUpBR3pVX3ptMnR5YkZVNVhIU2stMzNxSmdCMjhNelFUUEtuaUZzNFJHaUpuMUJQZ1ZMQjM0YVN4NW5aNkZMMm5meExpdlZVcGxXLVRnYUxXdDVJS3NjYTNncGdFME9uNl80ems5SUxKbTVrSWxMNGVCOUlRUzd2bHFCVGVDdllxRQ?oc=5",
+          "domain": "www.freemalaysiatoday.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-07T12:36:00+00:00",
+          "quality": 0.8,
+          "title": "IHH Healthcare to transfer Gleneagles India stake to Fortis",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaHVCYUkxeEFCbGRiekxETGVPLVhMbXljV3Y3OVZCSThjcDBSLVRYREszNzdRSGh4S0V2dzZFTVV4UzlMd2d2d3hvR282SkpGVExhbnZWYkl1Umx4cWRLN2hHcGV4bVZzYmx1N2N1aTZMTl8tZ2ZpN1ZJd19hcWZzM2J1RQ?oc=5",
+          "domain": "thesun.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-08T09:02:52+00:00",
+          "quality": 0.65,
+          "title": "IHH expands India presence with Fortis investment",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 16,
+        "polarity_mean": -0.062,
+        "sources": 14,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -233,15 +657,35 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-02",
+          "known_at": "2026-12-08",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-01",
+          "period_end": "2026-12-08",
           "source": "finbert_tone",
-          "value": "-0.05"
+          "value": "0.04"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0b0VJSFhTbkFsMnRwRkRCdEY0Um1iV1JrelFZNnd5S0VISzk5eEhad2VuR1NZcnBENDZhTFF1c0puODZxcU5YbF9TblpqbEox?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-08T06:00:00+00:00",
+          "quality": 0.8,
+          "title": "Insider Moves: Press Metal Aluminium Holdings Bhd, CTOS Digital Bhd, Timberwell Bhd, T7 Global Bhd, Bursa Malaysia Bhd, IOI Corp Bhd",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 1,
+        "polarity_mean": 0.0,
+        "sources": 1,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -253,15 +697,100 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-07",
+          "known_at": "2026-12-08",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-07",
+          "period_end": "2026-12-08",
           "source": "finbert_tone",
-          "value": "0.36"
+          "value": "0.45"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRmwxMHFUWTEzcDBKYk85RHZFcnphS0hYWFBTdEI5bHUxUFlTQkR3UkUxTGdkTVJZTy10aS12d0EzQjdIelJLVks0U3JlREVnMnV5d2F0eGZJV3BrUkVUOWRfWFV4cGtJREdRNUJBV3hwbVY1OHl4eWZpVjVHMlZZN3Foc05Ld3NBYnV5SFNaOTVOSGhpcGVKblZnR3pad3oxQ2tZZA?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-08T21:05:33+00:00",
+          "quality": 0.8,
+          "title": "Genting\u2019s US casino set to pay off in FY27",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSnBWcUw3aVRRZEFrbVYyNTR1TjZyWDlBUHY1VEFFTWUxTzQ0cFdrSlg5czB0c1pSblF5OVJocS1RN2tvSF9tSU9Fc3FFNmlsT21WdnFYeVBTV2lpa2FMQ0ZQU1R3OS1Na25aWnEzTmh4VTZGNzBjUVBhVm91Wlh4UWVZUDhKSWlkTGdGdzBSY2QyRS1ZQ2E5YzdTa3g5TnYyNUxhXzZmNVZTR3R0b1hGOUVPaGg?oc=5",
+          "domain": "themalaysianreserve.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 1.0,
+          "published_at": "2026-12-08T10:54:46+00:00",
+          "quality": 0.8,
+          "title": "Haily wins RM29m Genting Property contract to build 120 homes in Kulai",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM0VyQ1JaSDd0enFZWTZsVUpzWno0RkxFY0JyejRZSVEtR2ZLa2RrVUN5U0FlY3ZzUzFQN0ljUzhMUVFLajFHQWpDMWc3bWd5N3Bxb3VLb1ctOS1GcUJDWjJMZDR1YzZpOHdpVzJXZHcwTDVkNTNvc3hWaHZwVVFMeHMzaEpPQUFVaUN1RjJIMFQwekhtREZvdnQ4MENmcmoxMFpOUER0QWVFRF9od21PNURBQ2VTWjg?oc=5",
+          "domain": "www.businesstoday.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 1.0,
+          "published_at": "2026-12-08T10:06:06+00:00",
+          "quality": 0.8,
+          "title": "Haily Secures RM28.8 Million Residential Contract From Genting Property",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY2FpSUJtczBVQ2hqanhMREZaN1RsSUt4azc2cVEyTUdMU2Y1Zjdpbzl6elIwUjZ1bWRTZ0t5cWpRRHN1UHc0OWJJUmZiaWg5aWlIcGpnZmllVUtyUmYzZkM2Q0s1ck9Fd0lzNWRuZWJEelRObXFKTWJzWHQ4TWI2eTVibFRqMFVQWjNMUGVFVWZUTFA4YndpMVJlaTJuY3dvLUJMdWRzX2ZoVmfSAasBQVVfeXFMTWNhaUlCbXMwVUNoamp4TERGWjdUbElLeGs3NnFRMk1HTFNmNWY3aW85enpSMFI2dW1kU2dLeXFqUURzdVB3NDliSVJmYmloOWlpSHBqZ2ZpZVVLclJmM2ZDNkNLNXJPRXdJczVkbmViRHpUTm1xSk1ic1h0OE1iNnk1YmxUajBVUFozTFBlRVVmVExQOGJ3aTFSZWkybmN3by1CTHVkc19maFZn?oc=5",
+          "domain": "www.nst.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 0.0,
+          "published_at": "2026-12-08T09:42:52+00:00",
+          "quality": 0.8,
+          "title": "Haily bags Kulai housing job from Genting Property",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMkZwN2E2S2R5cG5TeXA2OTgxZHlXbk1kSGxXQ2laVTFlMThIcllteTBWOUtZX01kNFd6X08yNkxjcG1tZDVVOWpvYWU5UkhqQTBUcXY2XzVCU19YS3FmWTVLLVJfcDBVOUFFbG14NkRfNEVYRnhSYjctNDgyWVA5WHU5Q1Y4YV9QbHY1a1dBNmJPa0VvdHBvRDFNVkU5MWhxMVpmX0ptXzMySFZGLXpXeVhKZ08tVHFuQ3pUaWRXYTMxZw?oc=5",
+          "domain": "www.tipranks.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 0.0,
+          "published_at": "2026-12-08T10:14:53+00:00",
+          "quality": 0.65,
+          "title": "Haily Subsidiary Accepted RM28.8 Million Genting Residential Works Award",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdUs3RE4yNHl6Q0Y3MEczQWg3ek9USzRrQzZXbWhBak5ZdzNpNm9XTXpRbXhCOEJ6bEItejdOdWFHU29WTDVkdXhCeEYwZ1lIMEFZZHZQWFFkb2hERkNEODNMVmZIMm9EVkVZel9mMGN1LWtsd1BRdjkzVkI1MGN3VFFHRHg5ZFNwUzVRY1Y2R2tWWkdHU2ttUE94amJnbGxGSmI3eDdCeDFLNExCZ0FNTHVycUJZZUhqMFg2UWl3eE1TcllXdHhz?oc=5",
+          "domain": "www.klsescreener.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 1.0,
+          "published_at": "2026-12-08T09:38:29+00:00",
+          "quality": 0.65,
+          "title": "Haily bags RM28.8m contract from Genting Property to build 120 houses in Johor",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 6,
+        "polarity_mean": 0.5,
+        "sources": 6,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -1034,10 +1563,10 @@
       ],
       "tone": {
         "intensity_max": 0.333,
-        "n": 40,
-        "polarity_mean": 0.021,
-        "sources": 18,
-        "uncertainty_mean": 0.046
+        "n": 41,
+        "polarity_mean": 0.02,
+        "sources": 19,
+        "uncertainty_mean": 0.061
       },
       "upcoming": []
     }
