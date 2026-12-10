@@ -1,6 +1,87 @@
 {
   "collection": [
     {
+      "at": "2026-12-10T09:36:12.223761+00:00",
+      "detail": "facts 12; scored 326 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 12,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-10T09:36:04.140105+00:00",
+      "detail": "skipped: every asked name was refused: outside the plan or over today's credits (XNAS:MSFT, XNAS:NVDA)",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-10T09:36:03.863509+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-10 03:30Z; the oldest item read is 2026-12-10 09:25Z, so 5.9h of the window was never served",
+      "fetched": 19,
+      "kept": 18,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 18
+    },
+    {
+      "at": "2026-12-10T09:36:02.693061+00:00",
+      "detail": "facts 8; XNAS:NVDA: 2026-12-09 not aggregated - 8 full pages ended part-way through that day",
+      "fetched": 45,
+      "kept": 44,
+      "source": "marketaux_news",
+      "status": "ok",
+      "stored": 40
+    },
+    {
+      "at": "2026-12-10T09:35:56.567962+00:00",
+      "detail": "facts 51; ",
+      "fetched": 350,
+      "kept": 315,
+      "source": "finnhub",
+      "status": "ok",
+      "stored": 214
+    },
+    {
+      "at": "2026-12-10T09:35:50.476457+00:00",
+      "detail": "facts 4; ",
+      "fetched": 4,
+      "kept": 0,
+      "source": "edgar",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-10T09:35:50.128285+00:00",
+      "detail": "named the company: 20 of 48 (lowest: Apple 5/14, NVIDIA 7/16, Microsoft 8/18)",
+      "fetched": 50,
+      "kept": 48,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 37
+    },
+    {
+      "at": "2026-12-10T09:35:49.196214+00:00",
+      "detail": "named the company: 162 of 178 (lowest: Microsoft 44/50, Apple 46/52, NVIDIA 72/76)",
+      "fetched": 189,
+      "kept": 178,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 161
+    },
+    {
+      "at": "2026-12-10T09:35:45.403287+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked)",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    },
+    {
       "at": "2026-12-10T03:30:27.121245+00:00",
       "detail": "facts 0; ",
       "fetched": 450,
@@ -128,18 +209,18 @@
     }
   ],
   "counts": {
-    "articles": 53521,
+    "articles": 54010,
     "documents": 0,
-    "escalated": 7152,
-    "events": 4478,
+    "escalated": 7261,
+    "events": 4494,
     "failed_sweeps": 121,
-    "linked": 25852,
-    "observations": 9855,
+    "linked": 26167,
+    "observations": 9914,
     "series": 31,
-    "sweeps": 2179
+    "sweeps": 2188
   },
   "day": "2026-12-10",
-  "generated_at": "2026-12-10 03:30 UTC",
+  "generated_at": "2026-12-10 09:38 UTC",
   "macro": [
     {
       "change": "-0.03",
@@ -487,6 +568,19 @@
       ],
       "stories": [
         {
+          "day": "2026-12-10",
+          "doc_id": "web_search:https://thelibraryestate.com/malaysia-markets-mid-morning-update-klci-slips-again-after-a-higher-open-as-losing-streak-weighs-dec-10-2026/",
+          "domain": "thelibraryestate.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-10T09:37:34.105964+00:00",
+          "quality": 0.85,
+          "title": "Malaysia Markets \u2014 Mid-Morning Update: KLCI Slips Again After a Higher Open as Losing Streak Weighs (Dec 10, 2026) - The Library",
+          "uncertainty": 0.0
+        },
+        {
           "day": null,
           "doc_id": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQQ2tEYW01T0xxRDZMcEllcWlFcWtON3ZtT09zRlloLTlBeTVIclVlNlNEcWdZR0xJUWR3VzFIZ1VRUm0ycTRfTi1zeWxLa2pUbUlPcXo5X2lSVUJYMFJFbnZCbWdNTXFNZVlqby1ZR1h5LVRoM1N2bXlTWGZpWjlzbTFaUUdDblJ4c0ZueTNDaU1BbmxUR251amNsVjhhb2p1VUx0em8tUDU2bWhqRnhxYkZLX3FxSUg1UEh0NHVzd0E4Ykh0Tnd5Y2U5UnVpMTBKTFF1dFR5XzllaUcwWFpTd3hYVncwcS1nWHRSVjZMa0kyZEdiZnZsdndnVldLeE1vSHJWMW1hTzdFbWNsaEIxSFlR?oc=5",
           "domain": "www.thestar.com.my",
@@ -541,9 +635,9 @@
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 4,
+        "n": 5,
         "polarity_mean": 0.0,
-        "sources": 3,
+        "sources": 4,
         "uncertainty_mean": 0.0
       },
       "upcoming": []
@@ -616,22 +710,44 @@
     },
     {
       "earnings": [],
-      "escalated": 2,
-      "events": [],
+      "escalated": 64,
+      "events": [
+        {
+          "kind": "filing",
+          "source": "edgar",
+          "title": "10-Q: 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+          "when": "2026-12-09T00:00:00+00:00"
+        },
+        {
+          "kind": "filing",
+          "source": "edgar",
+          "title": "8-K: 8-K (items 5.02)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+          "when": "2026-12-09T00:00:00+00:00"
+        },
+        {
+          "kind": "insider_filing",
+          "source": "edgar",
+          "title": "4: FORM 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000181822426000008/xslF345X06/wk-form4_1796852890.xml",
+          "when": "2026-12-09T00:00:00+00:00"
+        }
+      ],
       "instrument_id": "XNAS:NVDA",
       "label": "NVIDIA",
       "snapshot": [
         {
           "concept": "pe_ttm",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "P/E (ttm)",
           "period_end": null,
           "source": "finnhub",
-          "value": "13.94"
+          "value": "13.83"
         },
         {
           "concept": "pb",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "P/B",
           "period_end": null,
           "source": "finnhub",
@@ -639,7 +755,7 @@
         },
         {
           "concept": "eps_ttm",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "EPS (ttm)",
           "period_end": null,
           "source": "finnhub",
@@ -647,7 +763,7 @@
         },
         {
           "concept": "dividend_yield",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "dividend yield",
           "period_end": null,
           "source": "finnhub",
@@ -655,7 +771,7 @@
         },
         {
           "concept": "beta",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "beta",
           "period_end": null,
           "source": "finnhub",
@@ -663,7 +779,7 @@
         },
         {
           "concept": "high_52w",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "52w high",
           "period_end": null,
           "source": "finnhub",
@@ -671,7 +787,7 @@
         },
         {
           "concept": "low_52w",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "52w low",
           "period_end": null,
           "source": "finnhub",
@@ -719,19 +835,19 @@
         },
         {
           "concept": "mx_news_sentiment",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "Marketaux sentiment",
-          "period_end": "2026-12-09",
+          "period_end": "2026-12-10",
           "source": "marketaux_news",
-          "value": "-0.16"
+          "value": "0.20"
         },
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-09",
+          "period_end": "2026-12-10",
           "source": "finbert_tone",
-          "value": "-0.13"
+          "value": "-0.20"
         },
         {
           "concept": "revenue",
@@ -761,6 +877,19 @@
       "stories": [
         {
           "day": null,
+          "doc_id": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-hawkish-fed-084944151.html?.tsrc=rss",
+          "domain": "finance.yahoo.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-10T08:49:44+00:00",
+          "quality": 1.0,
+          "title": "European shares slip as hawkish Fed and Nvidia risk sour mood",
+          "uncertainty": 0.42372881355932207
+        },
+        {
+          "day": null,
           "doc_id": "https://www.nst.com.my/business/corporate/2026/12/1596018/updated-nvidia-boss-jensen-huang-agrees-us1-salary-forfeits",
           "domain": "www.nst.com.my",
           "escalated": true,
@@ -787,58 +916,97 @@
         },
         {
           "day": null,
-          "doc_id": "https://www.nst.com.my/business/corporate/2026/12/1596062/nvidia-us-licensing-rules-unlikely-hurt-chip-sector-mida-watch",
-          "domain": "www.nst.com.my",
-          "escalated": false,
+          "doc_id": "finnhub:144491444",
+          "domain": "ChartMill",
+          "escalated": true,
           "intensity": 0.0,
           "kind": "",
           "polarity": 0.0,
-          "published_at": "2026-12-10T00:00:20+00:00",
-          "quality": 1.0,
-          "title": "Nvidia US licensing rules unlikely to hurt chip sector: Mida [WATCH]",
+          "published_at": "2026-12-10T08:20:28+00:00",
+          "quality": 0.85,
+          "title": "Stock Market Today: Hawkish Fed Hike Meets a Blowout Broadcom Quarter (AVGO)",
           "uncertainty": 0.0
         },
         {
           "day": null,
-          "doc_id": "https://www.nst.com.my/business/insight/2026/12/1596061/double-standards-nvidia",
-          "domain": "www.nst.com.my",
-          "escalated": false,
+          "doc_id": "https://stocktwits.com/news-articles/markets/equity/michael-burry-suspect-nvidia-pay-later-mystery-gene-munster-10q-material-positive/cN5ZuD9R9Dt?.tsrc=rss",
+          "domain": "stocktwits.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-10T07:07:51+00:00",
+          "quality": 0.85,
+          "title": "Michael Burry Names His Suspect In Nvidia\u2019s Pay-Later Mystery \u2014 Gene Munster Calls The 10-Q A \u2018Material Positive\u2019",
+          "uncertainty": 0.2840909090909091
+        },
+        {
+          "day": null,
+          "doc_id": "marketaux:https://financefeeds.com/nvidia-nvda-stock-133-thursday-10-q-discloses-grand-jury-subpoena-bull-139-bear-125/",
+          "domain": "financefeeds.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-10T07:02:52+00:00",
+          "quality": 0.85,
+          "title": "Nvidia Stock $132.82: 10-Q Discloses Grand Jury Subpoena",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://www.benzinga.com/markets/equities/26/12/64022042/stock-market-will-sp-500-open-up-or-down-today-92?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+          "domain": "www.benzinga.com",
+          "escalated": true,
           "intensity": 0.0,
           "kind": "",
           "polarity": 0.0,
-          "published_at": "2026-12-10T00:00:19+00:00",
-          "quality": 1.0,
-          "title": "The double standards in Nvidia",
+          "published_at": "2026-12-10T06:17:45+00:00",
+          "quality": 0.85,
+          "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
           "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "marketaux:https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-fed-seen-less-hawkish-nvidia-gains/articleshow/136608046.cms",
+          "domain": "economictimes.indiatimes.com",
+          "escalated": true,
+          "intensity": 0.3333333333333333,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-10T00:55:53+00:00",
+          "quality": 0.85,
+          "title": "Global Market Today: Asian stocks rise as Fed seen less hawkish, Nvidia gains",
+          "uncertainty": 0.1506024096385542
         }
       ],
       "tone": {
-        "intensity_max": 0.333,
-        "n": 4,
-        "polarity_mean": -0.25,
-        "sources": 1,
-        "uncertainty_mean": 0.054
+        "intensity_max": 0.667,
+        "n": 144,
+        "polarity_mean": -0.206,
+        "sources": 48,
+        "uncertainty_mean": 0.114
       },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 11,
       "events": [],
       "instrument_id": "XNAS:AAPL",
       "label": "Apple",
       "snapshot": [
         {
           "concept": "pe_ttm",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "P/E (ttm)",
           "period_end": null,
           "source": "finnhub",
-          "value": "38.72"
+          "value": "38.66"
         },
         {
           "concept": "pb",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "P/B",
           "period_end": null,
           "source": "finnhub",
@@ -846,7 +1014,7 @@
         },
         {
           "concept": "eps_ttm",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "EPS (ttm)",
           "period_end": null,
           "source": "finnhub",
@@ -854,7 +1022,7 @@
         },
         {
           "concept": "dividend_yield",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "dividend yield",
           "period_end": null,
           "source": "finnhub",
@@ -862,7 +1030,7 @@
         },
         {
           "concept": "beta",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "beta",
           "period_end": null,
           "source": "finnhub",
@@ -870,7 +1038,7 @@
         },
         {
           "concept": "high_52w",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "52w high",
           "period_end": null,
           "source": "finnhub",
@@ -878,7 +1046,7 @@
         },
         {
           "concept": "low_52w",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "52w low",
           "period_end": null,
           "source": "finnhub",
@@ -926,19 +1094,19 @@
         },
         {
           "concept": "mx_news_sentiment",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "Marketaux sentiment",
           "period_end": "2026-12-09",
           "source": "marketaux_news",
-          "value": "0.07"
+          "value": "0.19"
         },
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-09",
+          "period_end": "2026-12-10",
           "source": "finbert_tone",
-          "value": "-0.22"
+          "value": "0.24"
         },
         {
           "concept": "revenue",
@@ -965,28 +1133,147 @@
           "value": "3.64"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "finnhub:144465957",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.3333333333333333,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-09T14:49:57+00:00",
+          "quality": 0.85,
+          "title": "Apple pushes back against a massive $2 billion regulatory blow",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144465962",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-09T14:16:00+00:00",
+          "quality": 0.85,
+          "title": "AI Sleep Tech and Predictive Health Wearables Market Forecast to Grow from $3.92 Billion (2026) to $7.73 Billion by 2030, Profiling Apple, Samsung, Oura, ResMed & 22 Other Key Players",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144463536",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-09T12:23:59+00:00",
+          "quality": 0.85,
+          "title": "Apple opens first European developer centre in Berlin",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObnFwMDVabjVNUHFVSFR2OGhXV3BTdjZMZ3ZLM0RERTI5TGgzU2k4Qy1QRDhJZFFkQUlROVRlajZ6VVZlREdNZHRDcDdidHV5aUhCVkpIY2tobnNJMDlVY1FsMlVuYkdhdEU0SEpMYzh6SjZWc1RBU2RwT3l3SHQxS3M1SWJMOFRHVGRSRElJamxaUFJ1?oc=5",
+          "domain": "finance.yahoo.com",
+          "escalated": true,
+          "intensity": 0.3333333333333333,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-09T12:33:26+00:00",
+          "quality": 0.8,
+          "title": "Apple Fights the EU\u2019s $2 Billion Fine, but Its Track Record in Courts There Isn\u2019t Great",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVc2QkFaTUpKNU5odlVtZU52Ukc0ZThVUU5xSDdFeHFkdVNDX2otbHE0dXNvdVhFeW94YXJ4ZjlDU0RLd0hYXzlLYkpaRGd1Y2p5ODhaVXZXdTZCUGxMSGx3dERnS2wwZDU3V2l2SW9HaUNJbDhTOWZ4MjJ4dkstTDR3VmEtVFR4?oc=5",
+          "domain": "www.tmgm.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-10T04:09:26+00:00",
+          "quality": 0.65,
+          "title": "Late 2027 Launch Target: Apple Ramps Up HomeView Robot Development Following Fears of a 2028 Delay",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTTk2LW9iYTZlNFdERTdrZzhHRzJMV0RuVldQNFlNRXJxN0MyQTVnNUNIa2VjdHV0MU1rMXRrYXRqSFc4NVNrTEc3VTJjZ0Y0SFhOdlRHeThVUDhfXzZLT2lmVGZSd0RVbTBsSHJpS1YyWmVOektBMzUyelZEQURpdlZPV0NJVVBjRDJz?oc=5",
+          "domain": "www.tmgm.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-10T04:09:26+00:00",
+          "quality": 0.65,
+          "title": "Apple Accelerates HomeView Robot Development: Can It Meet Its Late 2027 Launch Target After Fears of a Delay to 2028?",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQWJkRFEzUzBpTWM2ZmYxQmZzRmp4ZkJZbkNFbWkzZU8yQTR3SnE1bHIwX2xmXzdpQ3Y5TFFjQVo3eVMzWndNRVBpM1BiNXdIZFBacHdkMVdsdVNDVGZnNTVTM1kySWYyakFlRF9VX0NOQ0lQdlhJekM4V0NGRS1pSFpMaThVOV9XcEw0?oc=5",
+          "domain": "www.tmgm.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-10T04:07:23+00:00",
+          "quality": 0.65,
+          "title": "Apple Targets Late 2027 HomeView Robot Launch as Development Gains Pace Following Concerns Over a Delay to 2028",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUG5JbWpYRUNKSk53eXBOZlZoRDJhdlBKOXp1OU8wN2x2SFgtMjI3NHdQRzNoc2ltWlptYXJSbS1YeDhEa051YWg2b2FjOHJtblpWazloNVZlR0M2YU9nQW1CZ29HbDg2ZmZ0YWpGdEtwZGI3WjBnWE9iNWNESDh5U0NjSE0xM3ZROFUyLXYxcnFicDRoVXNPOUJ6NnljUFo2ODJCenAxYk4yU0tjZDdQbGRZVGdXV21TQlNBdG1hTHdweWNqOW16enRFLXI5NTJEYmY5TQ?oc=5",
+          "domain": "www.tikr.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-09T23:26:15+00:00",
+          "quality": 0.65,
+          "title": "Apple\u2019s First Foldable Is \u201cOutselling Samsung\u2019s Two New Models Combined.\u201d That\u2019s Upside to Its 4.8% EPS Growth Forecast",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.333,
+        "n": 41,
+        "polarity_mean": 0.0,
+        "sources": 23,
+        "uncertainty_mean": 0.04
+      },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 0,
-      "events": [],
+      "escalated": 20,
+      "events": [
+        {
+          "kind": "filing",
+          "source": "edgar",
+          "title": "8-K: 8-K (items 5.07)",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+          "when": "2026-12-09T00:00:00+00:00"
+        }
+      ],
       "instrument_id": "XNAS:MSFT",
       "label": "Microsoft",
       "snapshot": [
         {
           "concept": "pe_ttm",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "P/E (ttm)",
           "period_end": null,
           "source": "finnhub",
-          "value": "23.88"
+          "value": "24.83"
         },
         {
           "concept": "pb",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "P/B",
           "period_end": null,
           "source": "finnhub",
@@ -994,7 +1281,7 @@
         },
         {
           "concept": "eps_ttm",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "EPS (ttm)",
           "period_end": null,
           "source": "finnhub",
@@ -1002,7 +1289,7 @@
         },
         {
           "concept": "dividend_yield",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "dividend yield",
           "period_end": null,
           "source": "finnhub",
@@ -1010,7 +1297,7 @@
         },
         {
           "concept": "beta",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "beta",
           "period_end": null,
           "source": "finnhub",
@@ -1018,7 +1305,7 @@
         },
         {
           "concept": "high_52w",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "52w high",
           "period_end": null,
           "source": "finnhub",
@@ -1026,7 +1313,7 @@
         },
         {
           "concept": "low_52w",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "52w low",
           "period_end": null,
           "source": "finnhub",
@@ -1074,19 +1361,19 @@
         },
         {
           "concept": "mx_news_sentiment",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "Marketaux sentiment",
-          "period_end": "2026-12-09",
+          "period_end": "2026-12-10",
           "source": "marketaux_news",
-          "value": "0.13"
+          "value": "0.11"
         },
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-09",
+          "known_at": "2026-12-10",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-09",
+          "period_end": "2026-12-10",
           "source": "finbert_tone",
-          "value": "0.13"
+          "value": "0.25"
         },
         {
           "concept": "revenue",
@@ -1113,8 +1400,119 @@
           "value": "1.53"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": "2026-12-10",
+          "doc_id": "web_search:https://seekingalpha.com/news/4680863-microsoft-shares-fall-as-cleveland-research-highlights",
+          "domain": "seekingalpha.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-10T09:38:11.117409+00:00",
+          "quality": 1.0,
+          "title": "Microsoft shares fall as Cleveland Research highlights Microsoft 365, Copilot concerns (MSFT:NASDAQ)",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html?.tsrc=rss",
+          "domain": "finance.yahoo.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-10T01:17:45+00:00",
+          "quality": 1.0,
+          "title": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-bringing-011706996.html?.tsrc=rss",
+          "domain": "finance.yahoo.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-10T01:17:06+00:00",
+          "quality": 1.0,
+          "title": "Take Two Interactive Software (TTWO) Is Bringing Grand Theft Auto VI To Smart TVs",
+          "uncertainty": 0.0
+        },
+        {
+          "day": "2026-12-09",
+          "doc_id": "web_search:https://www.fxbrokertrust.com/insights/us-stocks-rise-as-software-leads-ahead-of-fed-decision",
+          "domain": "www.fxbrokertrust.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-10T04:59:59+00:00",
+          "quality": 0.85,
+          "title": "US Stocks Rise as Software Leads Ahead of Fed Decision",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "marketaux:https://www.gurufocus.com/news/9249184/msft-microsoft-exec-says-ai-labs-wont-lead-cybersecurity",
+          "domain": "gurufocus.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-10T01:51:32+00:00",
+          "quality": 0.85,
+          "title": "MSFT: Microsoft Exec Says AI Labs Won't Lead Cybersecurity",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://www.trefis.com/stock/ibm/articles/632548/why-is-ibm-stock-going-up/2026-12-09?.tsrc=rss",
+          "domain": "www.trefis.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-09T19:31:01+00:00",
+          "quality": 0.85,
+          "title": "Why Is IBM Stock Going Up?",
+          "uncertainty": 0.1506024096385542
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144470728",
+          "domain": "SeekingAlpha",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-09T18:42:18+00:00",
+          "quality": 0.85,
+          "title": "The Hyperscalers Are Not Nearly As Safe As You Think",
+          "uncertainty": 0.3787878787878788
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144468633",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-09T18:35:34+00:00",
+          "quality": 0.85,
+          "title": "Musk Sees GPU Rents \u201cIncrease Significantly.\u201d IREN Rented Microsoft Its Biggest Block at $9.7 Million per MW",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.333,
+        "n": 60,
+        "polarity_mean": 0.033,
+        "sources": 37,
+        "uncertainty_mean": 0.032
+      },
       "upcoming": []
     }
   ],
