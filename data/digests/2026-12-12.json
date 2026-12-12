@@ -1,6 +1,87 @@
 {
   "collection": [
     {
+      "at": "2026-12-12T11:04:29.822334+00:00",
+      "detail": "facts 12; scored 287 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 12,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-12T11:04:27.524062+00:00",
+      "detail": "skipped: every asked name was refused: outside the plan or over today's credits (XNAS:NVDA, XNAS:AAPL)",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-12T11:04:27.063320+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-12 06:02Z; the oldest item read is 2026-12-12 09:31Z, so 3.5h of the window was never served",
+      "fetched": 19,
+      "kept": 19,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 19
+    },
+    {
+      "at": "2026-12-12T11:04:25.831412+00:00",
+      "detail": "facts 10; XNAS:NVDA: 2026-12-11 not aggregated - 8 full pages ended part-way through that day",
+      "fetched": 39,
+      "kept": 39,
+      "source": "marketaux_news",
+      "status": "ok",
+      "stored": 33
+    },
+    {
+      "at": "2026-12-12T11:04:22.573687+00:00",
+      "detail": "facts 46; ",
+      "fetched": 276,
+      "kept": 237,
+      "source": "finnhub",
+      "status": "ok",
+      "stored": 145
+    },
+    {
+      "at": "2026-12-12T11:04:18.522766+00:00",
+      "detail": "facts 16; ",
+      "fetched": 16,
+      "kept": 0,
+      "source": "edgar",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-12T11:04:18.022991+00:00",
+      "detail": "named the company: 20 of 54 (lowest: Microsoft 2/18, Apple 8/18, NVIDIA 10/18)",
+      "fetched": 54,
+      "kept": 54,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 35
+    },
+    {
+      "at": "2026-12-12T11:04:16.973137+00:00",
+      "detail": "named the company: 141 of 156 (lowest: Microsoft 39/47, Apple 35/41, NVIDIA 67/68)",
+      "fetched": 178,
+      "kept": 156,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 141
+    },
+    {
+      "at": "2026-12-12T11:04:13.749399+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked)",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    },
+    {
       "at": "2026-12-12T06:03:02.583912+00:00",
       "detail": "facts 0; ",
       "fetched": 450,
@@ -128,18 +209,18 @@
     }
   ],
   "counts": {
-    "articles": 55071,
+    "articles": 55444,
     "documents": 0,
-    "escalated": 7356,
-    "events": 4505,
+    "escalated": 7427,
+    "events": 4528,
     "failed_sweeps": 121,
-    "linked": 26500,
-    "observations": 10027,
+    "linked": 26728,
+    "observations": 10088,
     "series": 31,
-    "sweeps": 2225
+    "sweeps": 2234
   },
   "day": "2026-12-12",
-  "generated_at": "2026-12-12 06:03 UTC",
+  "generated_at": "2026-12-12 11:04 UTC",
   "macro": [
     {
       "change": "0.11",
@@ -393,8 +474,43 @@
     },
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 44,
       "events": [
+        {
+          "kind": "insider_filing",
+          "source": "edgar",
+          "title": "4: FORM 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000011/xslF345X06/wk-form4_1797026742.xml",
+          "when": "2026-12-11T00:00:00+00:00"
+        },
+        {
+          "kind": "insider_filing",
+          "source": "edgar",
+          "title": "4: FORM 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000018/xslF345X06/wk-form4_1797026684.xml",
+          "when": "2026-12-11T00:00:00+00:00"
+        },
+        {
+          "kind": "insider_filing",
+          "source": "edgar",
+          "title": "4: FORM 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000215218826000012/xslF345X06/wk-form4_1797026626.xml",
+          "when": "2026-12-11T00:00:00+00:00"
+        },
+        {
+          "kind": "insider_filing",
+          "source": "edgar",
+          "title": "4: FORM 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000128385426000014/xslF345X06/wk-form4_1797026567.xml",
+          "when": "2026-12-11T00:00:00+00:00"
+        },
+        {
+          "kind": "insider_filing",
+          "source": "edgar",
+          "title": "4: FORM 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000020/xslF345X06/wk-form4_1797026527.xml",
+          "when": "2026-12-11T00:00:00+00:00"
+        },
         {
           "kind": "rating_reiteration",
           "source": "fmp",
@@ -408,15 +524,15 @@
       "snapshot": [
         {
           "concept": "pe_ttm",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "P/E (ttm)",
           "period_end": null,
           "source": "finnhub",
-          "value": "14.15"
+          "value": "13.32"
         },
         {
           "concept": "pb",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "P/B",
           "period_end": null,
           "source": "finnhub",
@@ -424,7 +540,7 @@
         },
         {
           "concept": "eps_ttm",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "EPS (ttm)",
           "period_end": null,
           "source": "finnhub",
@@ -432,7 +548,7 @@
         },
         {
           "concept": "dividend_yield",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "dividend yield",
           "period_end": null,
           "source": "finnhub",
@@ -440,15 +556,15 @@
         },
         {
           "concept": "beta",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "beta",
           "period_end": null,
           "source": "finnhub",
-          "value": "2.40"
+          "value": "2.42"
         },
         {
           "concept": "high_52w",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "52w high",
           "period_end": null,
           "source": "finnhub",
@@ -456,7 +572,7 @@
         },
         {
           "concept": "low_52w",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "52w low",
           "period_end": null,
           "source": "finnhub",
@@ -504,19 +620,19 @@
         },
         {
           "concept": "mx_news_sentiment",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "Marketaux sentiment",
-          "period_end": "2026-12-11",
+          "period_end": "2026-12-12",
           "source": "marketaux_news",
-          "value": "0.08"
+          "value": "0.09"
         },
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-11",
+          "period_end": "2026-12-12",
           "source": "finbert_tone",
-          "value": "-0.19"
+          "value": "0.04"
         },
         {
           "concept": "revenue",
@@ -543,28 +659,139 @@
           "value": "6.13"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://www.tikr.com/blog/proprietary-equals-lock-in-which-equals-super-expensive-says-broadcom-warning-for-nvidias-nvlink?ref=yahoofinance&tlnk=yf-261212-g4wqrjw5&.tsrc=rss",
+          "domain": "www.tikr.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-12T03:04:50+00:00",
+          "quality": 0.85,
+          "title": "\u201cProprietary Equals Lock-In, Which Equals Super Expensive,\u201d Says Broadcom. Warning for Nvidia\u2019s NVLink",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144545074",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-11T20:46:18+00:00",
+          "quality": 0.85,
+          "title": "56% Upside for NVIDIA? StoneX Thinks So, and Here\u2019s How",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144545076",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-11T20:30:06+00:00",
+          "quality": 0.85,
+          "title": "Jensen Huang Takes Just $1 Salary, But Nvidia CFO Colette Kress Gets $20 Million Stock Award for 11-Day Interim CEO Stint",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144545079",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-11T20:09:04+00:00",
+          "quality": 0.85,
+          "title": "AMD Is Down 19% in a Month as NVIDIA\u2019s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144543981",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-11T19:03:00+00:00",
+          "quality": 0.85,
+          "title": "Nvidia faces $45 billion warning from AI boom",
+          "uncertainty": 0.6578947368421053
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144543986",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.6666666666666666,
+          "kind": "",
+          "polarity": -0.5,
+          "published_at": "2026-12-11T18:32:47+00:00",
+          "quality": 0.85,
+          "title": "Nvidia Is Down 48% From Its Peak. 3% More Could Trigger Polymarket\u2019s \u2018AI Bubble Burst\u2019 Bet",
+          "uncertainty": 0.4629629629629629
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144543987",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-11T18:22:13+00:00",
+          "quality": 0.85,
+          "title": "Should Nvidia (NVDA) Investors Worry About Control Weaknesses And Rising Competitive Pressure?",
+          "uncertainty": 0.14705882352941177
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144542692",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-11T17:44:17+00:00",
+          "quality": 0.85,
+          "title": "Intel Lost 16% in a Week. Citi Just Cut Its Target, but Still Sees 69% Upside",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.667,
+        "n": 119,
+        "polarity_mean": -0.08,
+        "sources": 33,
+        "uncertainty_mean": 0.149
+      },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 6,
       "events": [],
       "instrument_id": "XNAS:AAPL",
       "label": "Apple",
       "snapshot": [
         {
           "concept": "pe_ttm",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "P/E (ttm)",
           "period_end": null,
           "source": "finnhub",
-          "value": "37.86"
+          "value": "37.52"
         },
         {
           "concept": "pb",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "P/B",
           "period_end": null,
           "source": "finnhub",
@@ -572,7 +799,7 @@
         },
         {
           "concept": "eps_ttm",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "EPS (ttm)",
           "period_end": null,
           "source": "finnhub",
@@ -580,7 +807,7 @@
         },
         {
           "concept": "dividend_yield",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "dividend yield",
           "period_end": null,
           "source": "finnhub",
@@ -588,7 +815,7 @@
         },
         {
           "concept": "beta",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "beta",
           "period_end": null,
           "source": "finnhub",
@@ -596,7 +823,7 @@
         },
         {
           "concept": "high_52w",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "52w high",
           "period_end": null,
           "source": "finnhub",
@@ -604,7 +831,7 @@
         },
         {
           "concept": "low_52w",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "52w low",
           "period_end": null,
           "source": "finnhub",
@@ -652,19 +879,19 @@
         },
         {
           "concept": "mx_news_sentiment",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "Marketaux sentiment",
-          "period_end": "2026-12-11",
+          "period_end": "2026-12-12",
           "source": "marketaux_news",
-          "value": "0.27"
+          "value": "0"
         },
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-11",
+          "period_end": "2026-12-12",
           "source": "finbert_tone",
-          "value": "0.01"
+          "value": "0.28"
         },
         {
           "concept": "revenue",
@@ -691,28 +918,217 @@
           "value": "3.64"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html?.tsrc=rss",
+          "domain": "finance.yahoo.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-11T21:12:00+00:00",
+          "quality": 1.0,
+          "title": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWENNb0FtNFc0WngtYmVTcW5QUVNNb3NKX0FPQWhOOWJOc25vTWJHRmpaZDE5VlZtSXRXWEE4REJLTGlmYlpIZU5MZUJPUnBCRXNTVmgwMHMyakIwV2c2SW5nLWliWnRmZndPY3ZrUEs2UDU4dUlLaW1ONTZac3E4SVR3?oc=5",
+          "domain": "pluang.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-12T09:34:19+00:00",
+          "quality": 0.65,
+          "title": "Apple shares rose 29% in 2026 despite lower spe...",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWEVHVU5QZE8xakkyblkzaXJnVmFpUTRsMS1JZkJLeFpzU2xncG16RmJrWVFtNlVJVy1xWUxGT1hLZHVsOFJUeTVCbGdIOGh3a25HRm5sbGV6SVlaRUtFYWJpUHk2RDRKbV9MN0FtaUFUaDc5WmlKQ3ppMnVpaDA4SU1zT0FHckx6bGZXWWxvWHExUTYtaGMtOGhzQVpEUzJnYVEtVzZtbUlPUQ?oc=5",
+          "domain": "www.benzinga.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-12T08:26:23+00:00",
+          "quality": 0.65,
+          "title": "Scaramucci Says Bitcoin and Ethereum Could Beat Traditional Finance on Security - Apple (NASDAQ:AAPL)",
+          "uncertainty": 0.8928571428571428
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQalVCaVFaNzg5a1dueVBsOExFQWNTZHVCcVF5RU5MelVoYVBoakpvVFplSzZSems0TnNYT1psZ1VnYm9GdWlmdnVjNXhCamhKaTJfeXBmN2YyQnZBY3cxcEFQVEFyal95TDFzbF9peHE5bl9pOXNwT2ZRc0VwUUE2bDRUa1NJYjNmbzkxVF9CYnBDbnYydlRF?oc=5",
+          "domain": "kashmirobserver.net",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-12T00:46:26+00:00",
+          "quality": 0.65,
+          "title": "Kashmir Apples Feel The Chill Of Imports, Weak Demand",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aQmY3d2NJMFM2cmFTeXcwaFBDQlZYNERXTHFweVFSYkJ4WGQ4QXZpdFlrUmU4UERUZE9xR3c5ZEhTRTRWXzdWYWxjVXVCQ0dvUzlTNzBDSUVwMV9wVlJ2WnFXRXlHRUFPbUdtU3ZxUmV1MXhWY0E?oc=5",
+          "domain": "finance.biggo.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-11T22:35:00+00:00",
+          "quality": 0.65,
+          "title": "Motorola's Leaked Camera Earbuds Could Beat Apple's Rumored AirPods to Market",
+          "uncertainty": 1.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeDZjMmNZeUxFZXFja2ZCN0g0VTZUNC1LOFlGeEVINXc1Q1VRWExEcWNlNFp4b2NFSVd1V0hOc2RTZUxmRVA5M0FoYXJrSDhqOFdqS0FoYlZLLWg4aTBiLUg5a0VSXzhwMk5sVEt0TEV4Q3V4b0N0QXJSQkJVeGdPTXlPUDl1X1R2TUFDLS1VNA?oc=5",
+          "domain": "tradersunion.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-11T14:45:49+00:00",
+          "quality": 0.65,
+          "title": "Apple stock outlook: Range-bound with downside risk prevailing above $335.01 support",
+          "uncertainty": 1.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://finance.yahoo.com/video/why-hair-dryers-were-key-230000830.html?.tsrc=rss",
+          "domain": "finance.yahoo.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-11T23:00:00+00:00",
+          "quality": 1.0,
+          "title": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144542661",
+          "domain": "Yahoo",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-11T16:10:40+00:00",
+          "quality": 0.85,
+          "title": "Just days left for iPhone users to claim payouts in $250M Apple Siri settlement",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 33,
+        "polarity_mean": 0.061,
+        "sources": 21,
+        "uncertainty_mean": 0.146
+      },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 0,
-      "events": [],
+      "escalated": 14,
+      "events": [
+        {
+          "kind": "insider_filing",
+          "source": "edgar",
+          "title": "4: STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000286/xslF345X06/form4.xml",
+          "when": "2026-12-11T00:00:00+00:00"
+        },
+        {
+          "kind": "insider_filing",
+          "source": "edgar",
+          "title": "4: STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000285/xslF345X06/form4.xml",
+          "when": "2026-12-11T00:00:00+00:00"
+        },
+        {
+          "kind": "insider_filing",
+          "source": "edgar",
+          "title": "4: STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000284/xslF345X06/form4.xml",
+          "when": "2026-12-11T00:00:00+00:00"
+        },
+        {
+          "kind": "insider_filing",
+          "source": "edgar",
+          "title": "4: STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000283/xslF345X06/form4.xml",
+          "when": "2026-12-11T00:00:00+00:00"
+        },
+        {
+          "kind": "insider_filing",
+          "source": "edgar",
+          "title": "4: STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000282/xslF345X06/form4.xml",
+          "when": "2026-12-11T00:00:00+00:00"
+        },
+        {
+          "kind": "insider_filing",
+          "source": "edgar",
+          "title": "4: STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000281/xslF345X06/form4.xml",
+          "when": "2026-12-11T00:00:00+00:00"
+        },
+        {
+          "kind": "insider_filing",
+          "source": "edgar",
+          "title": "4: STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000280/xslF345X06/form4.xml",
+          "when": "2026-12-11T00:00:00+00:00"
+        },
+        {
+          "kind": "insider_filing",
+          "source": "edgar",
+          "title": "4: STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000279/xslF345X06/form4.xml",
+          "when": "2026-12-11T00:00:00+00:00"
+        },
+        {
+          "kind": "insider_filing",
+          "source": "edgar",
+          "title": "4: STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000278/xslF345X06/form4.xml",
+          "when": "2026-12-11T00:00:00+00:00"
+        },
+        {
+          "kind": "insider_filing",
+          "source": "edgar",
+          "title": "4: STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000277/xslF345X06/form4.xml",
+          "when": "2026-12-11T00:00:00+00:00"
+        },
+        {
+          "kind": "insider_filing",
+          "source": "edgar",
+          "title": "4: STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000276/xslF345X06/form4.xml",
+          "when": "2026-12-11T00:00:00+00:00"
+        }
+      ],
       "instrument_id": "XNAS:MSFT",
       "label": "Microsoft",
       "snapshot": [
         {
           "concept": "pe_ttm",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "P/E (ttm)",
           "period_end": null,
           "source": "finnhub",
-          "value": "23.84"
+          "value": "22.99"
         },
         {
           "concept": "pb",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "P/B",
           "period_end": null,
           "source": "finnhub",
@@ -720,7 +1136,7 @@
         },
         {
           "concept": "eps_ttm",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "EPS (ttm)",
           "period_end": null,
           "source": "finnhub",
@@ -728,7 +1144,7 @@
         },
         {
           "concept": "dividend_yield",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "dividend yield",
           "period_end": null,
           "source": "finnhub",
@@ -736,15 +1152,15 @@
         },
         {
           "concept": "beta",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "beta",
           "period_end": null,
           "source": "finnhub",
-          "value": "1.07"
+          "value": "1.09"
         },
         {
           "concept": "high_52w",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "52w high",
           "period_end": null,
           "source": "finnhub",
@@ -752,7 +1168,7 @@
         },
         {
           "concept": "low_52w",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "52w low",
           "period_end": null,
           "source": "finnhub",
@@ -800,19 +1216,19 @@
         },
         {
           "concept": "mx_news_sentiment",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "Marketaux sentiment",
-          "period_end": "2026-12-11",
+          "period_end": "2026-12-12",
           "source": "marketaux_news",
-          "value": "0.33"
+          "value": "0.21"
         },
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-11",
+          "known_at": "2026-12-12",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-11",
+          "period_end": "2026-12-12",
           "source": "finbert_tone",
-          "value": "-0.09"
+          "value": "-0.20"
         },
         {
           "concept": "revenue",
@@ -839,8 +1255,119 @@
           "value": "1.53"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "finnhub:144543973",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-11T18:05:12+00:00",
+          "quality": 0.85,
+          "title": "Nebius Sinks 6% as Wells Fargo Warns Neocloud \u201cCredit Risk Is Beginning to Translate Into Project Delays\u201d",
+          "uncertainty": 0.6696428571428571
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144543969",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-11T17:21:02+00:00",
+          "quality": 0.85,
+          "title": "Opinion: The AI Bubble Is \u201cNot Really Going to Burst,\u201d per Craig Moffett. A Slow Leak Is Worse for Nvidia",
+          "uncertainty": 0.1984126984126984
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144542676",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.3333333333333333,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-11T16:16:07+00:00",
+          "quality": 0.85,
+          "title": "Microsoft (MSFT) Could Be 42% Undervalued As OpenAI Miss Fuels AI Doubts",
+          "uncertainty": 0.13440860215053763
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144541245",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-11T14:44:00+00:00",
+          "quality": 0.85,
+          "title": "AI-Based Medical Imaging Algorithm Validation Test Platforms Market Forecast to Grow from $130 Million (2026) to $220 Million by 2030, Profiling Microsoft, Aidoc, CARPL.ai, Enlitic & 9 Other Key Players",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "marketaux:https://www.gurufocus.com/news/9252574/msft-bill-gates-warns-aidriven-cyberattacks-will-become-weekly-events",
+          "domain": "gurufocus.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-11T14:33:34+00:00",
+          "quality": 0.85,
+          "title": "(MSFT) Bill Gates Warns AI-Driven Cyberattacks Will Become Weekly Events",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144541250",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-11T14:05:00+00:00",
+          "quality": 0.85,
+          "title": "4 Cloud Computing Stocks Likely to Gain From Inherent Growth Potential",
+          "uncertainty": 0.4166666666666667
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFdCeHc4bjVJR2haUmlwazdTU2Z3dW9Ea2gycnNvMjlVZFZ6VXA4V29ka1Q0RDJQSm5fYkhockl0Z1JzQVg0OHBObHJ0ZGlLZHg0NFRVczVCTWt4UExzd1VldDNUb24zZF9lNE5CUlRHTDN3NGRZZGlNN0hNY0RLeUZUb2dQNUZERGtKamU4Mzhhb29paDBZNmRn?oc=5",
+          "domain": "seekingalpha.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-12T07:29:31+00:00",
+          "quality": 0.8,
+          "title": "Microsoft Is Under Attack From Alphabet And Anthropic (Rating Downgrade)",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaHhsOEZpaXZ3VlZtQzR6MDBCMkZUMDk2OFBraWJkWWo2TjRDdjdNcDZKM0tyQWVOSzBjU0pIQXBTb1hKSWsxQ201TnBiVmlWUVpJamRqcVRUU0VSUUt5SFIzQzFWamRfMkU3ZURicUc4OC01b3otZ3RHdGcxSllFbkYtdjRUYlNadklqSXctSUpSSnZUblJxSW1wVEpERUpsemxXelZVVVNydw?oc=5",
+          "domain": "www.benzinga.com",
+          "escalated": true,
+          "intensity": 0.3333333333333333,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-12T04:37:18+00:00",
+          "quality": 0.65,
+          "title": "Maryland Declares Emergency as Cyberattacks Disrupt Government Systems - Microsoft (NASDAQ:MSFT), JPMorga",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.333,
+        "n": 46,
+        "polarity_mean": -0.065,
+        "sources": 16,
+        "uncertainty_mean": 0.088
+      },
       "upcoming": []
     }
   ],
