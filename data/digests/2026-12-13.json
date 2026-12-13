@@ -1,6 +1,60 @@
 {
   "collection": [
     {
+      "at": "2026-12-13T15:48:20.244436+00:00",
+      "detail": "facts 28; ",
+      "fetched": 4481,
+      "kept": 0,
+      "source": "sec_xbrl",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-13T15:48:19.061867+00:00",
+      "detail": "facts 6; ",
+      "fetched": 77,
+      "kept": 0,
+      "source": "finmind",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-13T15:48:17.433541+00:00",
+      "detail": "facts 0; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-13T15:48:12.972329+00:00",
+      "detail": "facts 0; ",
+      "fetched": 450,
+      "kept": 0,
+      "source": "dbnomics",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-13T15:48:11.193565+00:00",
+      "detail": "facts 24; fmp /earnings is outside the plan (HTTP 402); not collected for NVDA, AAPL, MSFT; fmp /income-statement is outside the plan (HTTP 402); not collected for NVDA, AAPL, MSFT; fmp /cash-flow-statement is outside the plan (HTTP 402); not collected for NVDA, AAPL, MSFT; fmp /balance-sheet-statement is outside the plan (HTTP 402); not collected for NVDA, AAPL, MSFT",
+      "fetched": 4091,
+      "kept": 0,
+      "source": "fmp",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-13T15:48:08.687380+00:00",
+      "detail": "facts 0; ",
+      "fetched": 36,
+      "kept": 0,
+      "source": "dosm_cpi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
       "at": "2026-12-13T09:06:29.233646+00:00",
       "detail": "facts 12; scored 118 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 12,
@@ -179,12 +233,12 @@
     "events": 4547,
     "failed_sweeps": 121,
     "linked": 26817,
-    "observations": 10147,
+    "observations": 10205,
     "series": 31,
-    "sweeps": 2253
+    "sweeps": 2259
   },
   "day": "2026-12-13",
-  "generated_at": "2026-12-13 09:06 UTC",
+  "generated_at": "2026-12-13 15:48 UTC",
   "macro": [
     {
       "change": "0.11",
@@ -521,7 +575,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-12",
+          "known_at": "2026-12-13",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",
@@ -577,19 +631,19 @@
         },
         {
           "concept": "revenue",
-          "known_at": "2026-08-26",
+          "known_at": "2026-12-09",
           "label": "revenue (last quarter)",
-          "period_end": "2026-07-26",
+          "period_end": "2026-10-25",
           "source": "sec_xbrl",
-          "value": "96.22bn"
+          "value": "115.84bn"
         },
         {
           "concept": "net_income",
-          "known_at": "2026-08-26",
+          "known_at": "2026-12-09",
           "label": "net income (last quarter)",
-          "period_end": "2026-07-26",
+          "period_end": "2026-10-25",
           "source": "sec_xbrl",
-          "value": "59.69bn"
+          "value": "65.29bn"
         },
         {
           "concept": "eps_surprise_pct",
@@ -780,7 +834,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-12",
+          "known_at": "2026-12-13",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",
@@ -1039,7 +1093,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-12",
+          "known_at": "2026-12-13",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",

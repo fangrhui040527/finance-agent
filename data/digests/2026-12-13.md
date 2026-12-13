@@ -1,6 +1,6 @@
 # Digest 2026-12-13
 
-Generated 2026-12-13 09:06 UTC · slot `all` · 55799 articles in the corpus, 10147 observations, 4547 events in the fact book.
+Generated 2026-12-13 15:48 UTC · slot `all` · 55799 articles in the corpus, 10205 observations, 4547 events in the fact book.
 
 ## The book
 
@@ -34,7 +34,7 @@ Generated 2026-12-13 09:06 UTC · slot `all` · 55799 articles in the corpus, 10
 - 2026-12-12 Yahoo — Nvidia at $130 Is “Still Wildly Overpriced,” per George Noble. Its Forward P/E Disagrees. Who’s Right? [q 0.85, tone -1.0] ★
 - 2026-12-12 Yahoo — Vera Rubin Will “Do Five Times the Tokens per Dollar” on Open Models, Says Jason Calacanis. Nvidia’s Edge Is Back [q 0.85, tone +0.0] ★
 - 2026-12-12 Yahoo — “Basically Completely Booked Out”: Coherent Is Up 32% in 2026 but Still Far Below Its June High. Time to Buy? [q 0.85, tone -1.0] ★
-- snapshot: P/E (ttm) 13.53 (finnhub, 2026-12-13) · P/B 28.81 (finnhub, 2026-12-13) · EPS (ttm) 9.31 (finnhub, 2026-12-13) · dividend yield 0.03 (finnhub, 2026-12-13) · beta 2.41 (finnhub, 2026-12-13) · 52w high 243.37 (finnhub, 2026-12-13) · 52w low 123.88 (finnhub, 2026-12-13) · target (consensus) 249.21 (fmp, 2026-12-12) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.09 (marketaux_news, 2026-12-13) · FinBERT headline tone 0.05 (finbert_tone, 2026-12-13) · revenue (last quarter) 96.22bn (sec_xbrl, 2026-08-26) · net income (last quarter) 59.69bn (sec_xbrl, 2026-08-26) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
+- snapshot: P/E (ttm) 13.53 (finnhub, 2026-12-13) · P/B 28.81 (finnhub, 2026-12-13) · EPS (ttm) 9.31 (finnhub, 2026-12-13) · dividend yield 0.03 (finnhub, 2026-12-13) · beta 2.41 (finnhub, 2026-12-13) · 52w high 243.37 (finnhub, 2026-12-13) · 52w low 123.88 (finnhub, 2026-12-13) · target (consensus) 249.21 (fmp, 2026-12-13) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.09 (marketaux_news, 2026-12-13) · FinBERT headline tone 0.05 (finbert_tone, 2026-12-13) · revenue (last quarter) 115.84bn (sec_xbrl, 2026-12-09) · net income (last quarter) 65.29bn (sec_xbrl, 2026-12-09) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
 
 ### Apple (XNAS:AAPL)
 - tone: 19 stories from 17 sources, polarity +0.00, peak intensity 0.33, uncertainty 0.06 · 2 escalated
@@ -46,7 +46,7 @@ Generated 2026-12-13 09:06 UTC · slot `all` · 55799 articles in the corpus, 10
 - 2026-12-12 finance.yahoo.com — Apple (AAPL) Deepens Its Ireland Footprint [q 0.80, tone +0.0]
 - 2026-12-13 journalarta.com — Apple May Launch Four Pro iPhones for 20th Anniversary [q 0.65, tone +0.0]
 - 2026-12-13 digg.com — Apple CEO John Ternus Emphasizes Meaningful AI [q 0.65, tone +0.0]
-- snapshot: P/E (ttm) 37.23 (finnhub, 2026-12-13) · P/B 44.06 (finnhub, 2026-12-13) · EPS (ttm) 8.97 (finnhub, 2026-12-13) · dividend yield 0.51 (finnhub, 2026-12-13) · beta 1.10 (finnhub, 2026-12-13) · 52w high 360.83 (finnhub, 2026-12-13) · 52w low 243.42 (finnhub, 2026-12-13) · target (consensus) 340.60 (fmp, 2026-12-12) · analysts: buy 21 (finnhub, 2026-12-02) · analysts: hold 13 (finnhub, 2026-12-02) · analysts: sell 3 (finnhub, 2026-12-02) · vendor sentiment -0.23 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0 (marketaux_news, 2026-12-12) · FinBERT headline tone 0.18 (finbert_tone, 2026-12-13) · revenue (last quarter) 114.48bn (sec_xbrl, 2026-11-03) · net income (last quarter) 30.71bn (sec_xbrl, 2026-11-03) · last EPS surprise % 3.64 (finnhub, 2026-11-08)
+- snapshot: P/E (ttm) 37.23 (finnhub, 2026-12-13) · P/B 44.06 (finnhub, 2026-12-13) · EPS (ttm) 8.97 (finnhub, 2026-12-13) · dividend yield 0.51 (finnhub, 2026-12-13) · beta 1.10 (finnhub, 2026-12-13) · 52w high 360.83 (finnhub, 2026-12-13) · 52w low 243.42 (finnhub, 2026-12-13) · target (consensus) 340.60 (fmp, 2026-12-13) · analysts: buy 21 (finnhub, 2026-12-02) · analysts: hold 13 (finnhub, 2026-12-02) · analysts: sell 3 (finnhub, 2026-12-02) · vendor sentiment -0.23 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0 (marketaux_news, 2026-12-12) · FinBERT headline tone 0.18 (finbert_tone, 2026-12-13) · revenue (last quarter) 114.48bn (sec_xbrl, 2026-11-03) · net income (last quarter) 30.71bn (sec_xbrl, 2026-11-03) · last EPS surprise % 3.64 (finnhub, 2026-11-08)
 
 ### Microsoft (XNAS:MSFT)
 - tone: 17 stories from 10 sources, polarity -0.18, peak intensity 0.33, uncertainty 0.15 · 4 escalated
@@ -58,7 +58,7 @@ Generated 2026-12-13 09:06 UTC · slot `all` · 55799 articles in the corpus, 10
 - 2026-12-12 seekingalpha.com — Microsoft 365 outage hits desktop clients, company says [q 0.80, tone +0.0]
 - 2026-12-12 finance.yahoo.com — Not Alphabet. Not Microsoft. Here’s My Top Cloud Stock for 2027. [q 0.80, tone +0.0]
 - 2026-12-13 www.tikr.com — OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI? [q 0.65, tone +0.0]
-- snapshot: P/E (ttm) 22.90 (finnhub, 2026-12-13) · P/B 6.26 (finnhub, 2026-12-13) · EPS (ttm) 19.15 (finnhub, 2026-12-13) · dividend yield 0.79 (finnhub, 2026-12-13) · beta 1.09 (finnhub, 2026-12-13) · 52w high 559.15 (finnhub, 2026-12-13) · 52w low 349.20 (finnhub, 2026-12-13) · target (consensus) 617.97 (fmp, 2026-12-12) · analysts: buy 40 (finnhub, 2026-12-02) · analysts: hold 2 (finnhub, 2026-12-02) · analysts: sell 0 (finnhub, 2026-12-02) · vendor sentiment 0.29 (alphavantage_news, 2026-10-06) · Marketaux sentiment -0.31 (marketaux_news, 2026-12-13) · FinBERT headline tone -0.00 (finbert_tone, 2026-12-13) · revenue (last quarter) 92.28bn (sec_xbrl, 2026-10-28) · net income (last quarter) 36.63bn (sec_xbrl, 2026-10-28) · last EPS surprise % 1.53 (finnhub, 2026-10-28)
+- snapshot: P/E (ttm) 22.90 (finnhub, 2026-12-13) · P/B 6.26 (finnhub, 2026-12-13) · EPS (ttm) 19.15 (finnhub, 2026-12-13) · dividend yield 0.79 (finnhub, 2026-12-13) · beta 1.09 (finnhub, 2026-12-13) · 52w high 559.15 (finnhub, 2026-12-13) · 52w low 349.20 (finnhub, 2026-12-13) · target (consensus) 617.97 (fmp, 2026-12-13) · analysts: buy 40 (finnhub, 2026-12-02) · analysts: hold 2 (finnhub, 2026-12-02) · analysts: sell 0 (finnhub, 2026-12-02) · vendor sentiment 0.29 (alphavantage_news, 2026-10-06) · Marketaux sentiment -0.31 (marketaux_news, 2026-12-13) · FinBERT headline tone -0.00 (finbert_tone, 2026-12-13) · revenue (last quarter) 92.28bn (sec_xbrl, 2026-10-28) · net income (last quarter) 36.63bn (sec_xbrl, 2026-10-28) · last EPS surprise % 1.53 (finnhub, 2026-10-28)
 
 ## Macro
 
@@ -85,6 +85,12 @@ Generated 2026-12-13 09:06 UTC · slot `all` · 55799 articles in the corpus, 10
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 15:48 | sec_xbrl | ok | 4481 | 0 | 0 | facts 28;  |
+| 15:48 | finmind | ok | 77 | 0 | 0 | facts 6;  |
+| 15:48 | twse_openapi | ok | 8 | 0 | 0 | facts 0;  |
+| 15:48 | dbnomics | ok | 450 | 0 | 0 | facts 0;  |
+| 15:48 | fmp | ok | 4091 | 0 | 0 | facts 24; fmp /earnings is outside the plan (HTTP 402); not collected for NVDA,  |
+| 15:48 | dosm_cpi | ok | 36 | 0 | 0 | facts 0;  |
 | 09:06 | finbert_tone | ok | 12 | 0 | 0 | facts 12; scored 118 titles with Xenova/finbert@8f269abebfdd onnx/model_quantize |
 | 09:06 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
 | 09:06 | jin10_flash | degraded | 16 | 16 | 15 | facts 0; window not covered back to 2026-12-13 01:12Z; the oldest item read is 2 |
