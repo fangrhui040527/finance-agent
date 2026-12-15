@@ -1,6 +1,6 @@
 # Digest 2026-12-15
 
-Generated 2026-12-15 06:42 UTC · slot `all` · 56494 articles in the corpus, 10295 observations, 4547 events in the fact book.
+Generated 2026-12-15 10:16 UTC · slot `all` · 56507 articles in the corpus, 10307 observations, 4550 events in the fact book.
 
 ## The book
 
@@ -42,12 +42,15 @@ Generated 2026-12-15 06:42 UTC · slot `all` · 56494 articles in the corpus, 10
 - snapshot: FinBERT headline tone -0.85 (finbert_tone, 2026-12-15)
 
 ### NVIDIA (XNAS:NVDA)
-- quiet: nothing collected for this name in the window
+- event 2026-12-14 rating_reiteration — B of A Securities maintain Buy (fmp)
+- event 2026-12-14 rating_reiteration — Evercore ISI Group maintain In Line (fmp)
+- snapshot: P/E (ttm) 13.53 (finnhub, 2026-12-14) · P/B 28.81 (finnhub, 2026-12-14) · EPS (ttm) 9.31 (finnhub, 2026-12-14) · dividend yield 0.03 (finnhub, 2026-12-14) · beta 2.41 (finnhub, 2026-12-14) · 52w high 243.37 (finnhub, 2026-12-14) · 52w low 123.88 (finnhub, 2026-12-14) · target (consensus) 246.18 (fmp, 2026-12-15) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment -0.01 (marketaux_news, 2026-12-14) · FinBERT headline tone -0.01 (finbert_tone, 2026-12-14) · revenue (last quarter) 115.84bn (sec_xbrl, 2026-12-09) · net income (last quarter) 65.29bn (sec_xbrl, 2026-12-09) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
 
 ### Apple (XNAS:AAPL)
 - tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
 - 2026-12-15 jin10.com — 【苹果回应国行AI 256G慎开】金十数据12月15日讯,12月15日凌晨,苹果随iOS 27.3正式推送国行Apple智能功能,首批核心能力包括实时翻译、照片 [q 0.85, tone +0.0]
-- snapshot: P/E (ttm) 37.23 (finnhub, 2026-12-14) · P/B 44.06 (finnhub, 2026-12-14) · EPS (ttm) 8.97 (finnhub, 2026-12-14) · dividend yield 0.51 (finnhub, 2026-12-14) · beta 1.10 (finnhub, 2026-12-14) · 52w high 360.83 (finnhub, 2026-12-14) · 52w low 243.42 (finnhub, 2026-12-14) · target (consensus) 340.60 (fmp, 2026-12-13) · analysts: buy 21 (finnhub, 2026-12-02) · analysts: hold 13 (finnhub, 2026-12-02) · analysts: sell 3 (finnhub, 2026-12-02) · vendor sentiment -0.23 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.38 (marketaux_news, 2026-12-14) · FinBERT headline tone 0.13 (finbert_tone, 2026-12-14) · revenue (last quarter) 114.48bn (sec_xbrl, 2026-11-03) · net income (last quarter) 30.71bn (sec_xbrl, 2026-11-03) · last EPS surprise % 3.64 (finnhub, 2026-11-08)
+- event 2026-12-14 rating_reiteration — Citigroup maintain Buy (fmp)
+- snapshot: P/E (ttm) 37.23 (finnhub, 2026-12-14) · P/B 44.06 (finnhub, 2026-12-14) · EPS (ttm) 8.97 (finnhub, 2026-12-14) · dividend yield 0.51 (finnhub, 2026-12-14) · beta 1.10 (finnhub, 2026-12-14) · 52w high 360.83 (finnhub, 2026-12-14) · 52w low 243.42 (finnhub, 2026-12-14) · target (consensus) 340.60 (fmp, 2026-12-15) · analysts: buy 21 (finnhub, 2026-12-02) · analysts: hold 13 (finnhub, 2026-12-02) · analysts: sell 3 (finnhub, 2026-12-02) · vendor sentiment -0.23 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.38 (marketaux_news, 2026-12-14) · FinBERT headline tone 0.13 (finbert_tone, 2026-12-14) · revenue (last quarter) 114.48bn (sec_xbrl, 2026-11-03) · net income (last quarter) 30.71bn (sec_xbrl, 2026-11-03) · last EPS surprise % 3.64 (finnhub, 2026-11-08)
 
 ### Microsoft (XNAS:MSFT)
 - quiet: nothing collected for this name in the window
@@ -56,27 +59,31 @@ Generated 2026-12-15 06:42 UTC · slot `all` · 56494 articles in the corpus, 10
 
 | series | latest | as of | change | source |
 |---|---|---|---|---|
-| ICE BofA US high-yield option-adjusted spread, % | 3.76 | 2026-12-10 | +0.11 | fred |
+| ICE BofA US high-yield option-adjusted spread, % | 3.80 | 2026-12-11 | +0.04 | fred |
 | BNM Overnight Policy Rate, % | 2.75 | 2026-11-05 | +0 | bnm_opr |
 | US CPI, all items, index 1982-84=100 | 337.20 | 2026-11-01 | -0.28 | fred |
 | Brent crude, USD per barrel (EIA, daily) | 101.36 | 2026-12-08 | +6.17 | fred |
-| Malaysian ringgit per US dollar | 4.19 | 2026-12-04 | +0.019 | fred |
-| Federal funds effective rate, % | 4.14 | 2026-12-10 | +0.25 | fred |
-| 10-year Treasury yield, % | 4.93 | 2026-12-10 | +0.01 | fred |
-| 2-year Treasury yield, % | 4.78 | 2026-12-10 | +0 | fred |
+| Malaysian ringgit per US dollar | 4.17 | 2026-12-11 | +0.0275 | fred |
+| Federal funds effective rate, % | 4.14 | 2026-12-11 | +0 | fred |
+| 10-year Treasury yield, % | 4.88 | 2026-12-11 | -0.05 | fred |
+| 2-year Treasury yield, % | 4.74 | 2026-12-11 | -0.04 | fred |
 | Malaysia CPI headline, index 2010=100 | 137.70 | 2026-10-01 | +0.1 | dosm_cpi |
-| Broad US dollar index | 124.59 | 2026-12-04 | -0.0262 | fred |
-| NASDAQ Composite, index level | 23,587.96 | 2026-12-11 | +253.62 | fred |
+| Broad US dollar index | 125.16 | 2026-12-11 | -0.043 | fred |
+| NASDAQ Composite, index level | 23,308.75 | 2026-12-14 | -279.21 | fred |
 | Aluminium, USD per tonne (IMF PCPS via FRED) | 3,060.88 | 2026-10-01 | -222.1734 | fred |
 | S&P 500, index level | 7,066.17 | 2026-12-11 | +19.6 | fred |
-| 10y minus 2y Treasury spread, % | 0.14 | 2026-12-11 | -0.01 | fred |
+| 10y minus 2y Treasury spread, % | 0.14 | 2026-12-14 | +0 | fred |
 | US unemployment rate, % | 4 | 2026-11-01 | -0.1 | fred |
-| CBOE VIX, index | 26.23 | 2026-12-10 | +5.5 | fred |
+| CBOE VIX, index | 23.25 | 2026-12-11 | -2.98 | fred |
 
 ## Collection
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 10:16 | dbnomics | ok | 450 | 0 | 0 | facts 0;  |
+| 10:16 | jin10_flash | degraded | 15 | 15 | 13 | facts 0; window not covered back to 2026-12-15 06:41Z; the oldest item read is 2 |
+| 10:16 | fred | ok | 474 | 0 | 0 | facts 17; release calendar: 'FOMC Press Release' listed on 15 days of the fortni |
+| 10:16 | fmp | ok | 4070 | 0 | 0 | facts 15; fmp /earnings is outside the plan (HTTP 402); not collected for NVDA,  |
 | 06:41 | finbert_tone | ok | 20 | 0 | 0 | facts 20; scored 21 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
 | 06:41 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
 | 06:41 | twse_openapi | ok | 8 | 0 | 0 | facts 5;  |
