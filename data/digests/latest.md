@@ -1,19 +1,25 @@
 # Digest 2026-12-16
 
-Generated 2026-12-16 09:31 UTC · slot `all` · 57756 articles in the corpus, 10455 observations, 4552 events in the fact book.
+Generated 2026-12-16 19:29 UTC · slot `all` · 57926 articles in the corpus, 10463 observations, 4552 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 1 escalated
+- tone: 2 stories from 2 sources, polarity +0.50, peak intensity 0.00, uncertainty 0.00 · 2 escalated
 - 2026-12-15 www.thestar.com.my — Maybank has big plans to empower Asean by 2030 [q 0.80, tone +0.0] ★
-- snapshot: FinBERT headline tone 0.56 (finbert_tone, 2026-12-16)
+- 2026-12-16 bworldonline.com — Mall expansion to lift property earnings by 4% in 2027 — Maybank [q 0.65, tone +1.0] ★
+- snapshot: FinBERT headline tone 0.67 (finbert_tone, 2026-12-16)
 
 ### Tenaga (MYX:5347)
-- tone: 2 stories from 2 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 1 escalated
+- tone: 7 stories from 7 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 1 escalated
 - 2026-12-15 www.moomoo.com — TENAGA Stock Price, Chart, and Forecast [q 0.65, tone +0.0] ★
+- 2026-12-16 theedgemalaysia.com — EcoWorld, TNB, AirAsia, WTK, Paramount, Top Glove, HI Mobility, Cypark, Harn Len, Signature Alliance, Nestcon, FCW & Atrium REIT [q 0.80, tone +0.0]
+- 2026-12-16 newswav.com — “Sometimes, I Feel Really Down” Landlord Faces RM91K TNB Claim After Bitcoin Mining [q 0.65, tone +0.0]
+- 2026-12-16 www.klsescreener.com — EcoWorld, TNB Genco team up on off-grid gas plant for Malaysia Vision Valley 2.0 in Negeri Sembilan [q 0.65, tone +0.0]
+- 2026-12-16 www.edgeprop.my — EcoWorld, TNB Genco explore off-grid power plant in Negeri Sembilan [q 0.65, tone +0.0]
+- 2026-12-16 www.dealstreetasia.com — TNB Aura leads Vietnam digital health platform TrueDoc's $3.6m Series A round [q 0.65, tone +0.0]
 - 2026-12-16 www.ad-hoc-news.de — Tenaga Nasional stock in focus as RHB Research names top pick [q 0.65, tone +0.0]
-- snapshot: FinBERT headline tone 0.18 (finbert_tone, 2026-12-16)
+- snapshot: FinBERT headline tone 0.11 (finbert_tone, 2026-12-16)
 
 ### Petronas Chemicals (MYX:5183)
 - quiet: nothing collected for this name in the window
@@ -22,15 +28,20 @@ Generated 2026-12-16 09:31 UTC · slot `all` · 57756 articles in the corpus, 10
 - quiet: nothing collected for this name in the window
 
 ### Press Metal (MYX:8869)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 1.00 · 1 escalated
+- 2026-12-16 www.alcircle.com — Press Metal expects alumina supply coverage to reach 75% by 2027 [q 0.65, tone +0.0] ★
+- snapshot: FinBERT headline tone 0.73 (finbert_tone, 2026-12-16)
 
 ### Genting (MYX:3182)
-- tone: 4 stories from 3 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.21 · 0 escalated
+- tone: 7 stories from 5 sources, polarity +0.14, peak intensity 0.00, uncertainty 0.03 · 2 escalated
+- 2026-12-16 (date only) nst.com.my — BT Morning Bell Dec 15, 2026 [WATCH] [q 1.00, tone +0.0] ★
+- 2026-12-16 (date only) www.tipranks.com — Genting Berhad Shareholders Approve Proposed Rights Issue to Raise Approximately RM1,250 Million at Dec. 15, 2026 EGM - TipRanks.com [q 0.85, tone +1.0] ★
+- 2026-12-17 (date only) www.thestar.com.my — Bleeding continues on Bursa as foreign funds exit [q 1.00, tone +0.0]
 - 2026-12-15 www.thestar.com.my — Trading ideas: Genting, CB Industrial, Chin Hin, ES Sunlogy, Landmarks, Bintai Kinden, Gamuda, Scientex, Apollo, Johan, Marine & General, SNS Network [q 0.80, tone +0.0]
 - 2026-12-15 theedgemalaysia.com — Genting, CB Industrial, Gamuda, Scientex, SNS Network, Apollo Food, Chin Hin, HCK & Landmarks [q 0.80, tone +0.0]
 - 2026-12-15 theedgemalaysia.com — E5: Genting shareholders say yes to the RM1.25 bil cash call [q 0.80, tone +0.0]
-- 2026-12-15 www.tipranks.com — Genting Berhad Shareholders Approve Proposed Rights Issue to Raise Approximately RM1,250 Million at Dec. 15, 2026 EGM [q 0.65, tone +0.0]
-- snapshot: FinBERT headline tone 0.12 (finbert_tone, 2026-12-16)
+- 2026-12-16 www.gamingintelligence.com — Genting Casinos to invest £40 million to transform London’s Trocadero [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.35 (finbert_tone, 2026-12-16)
 
 ### NVIDIA (XNAS:NVDA)
 - tone: 146 stories from 50 sources, polarity -0.01, peak intensity 0.67, uncertainty 0.10 · 51 escalated
@@ -95,6 +106,16 @@ Generated 2026-12-16 09:31 UTC · slot `all` · 57756 articles in the corpus, 10
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 19:28 | finbert_tone | ok | 8 | 0 | 0 | facts 8; scored 9 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.o |
+| 19:28 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 19:28 | twse_openapi | ok | 8 | 0 | 0 | facts 0;  |
+| 19:28 | jin10_flash | degraded | 18 | 18 | 16 | facts 0; window not covered back to 2026-12-16 09:30Z; the oldest item read is 2 |
+| 19:28 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 19:28 | nst_business | degraded | 100 | 100 | 95 | page 2 starts 3.3h before page 1 ends (2026-12-16 08:05Z under 2026-12-16 11:22Z |
+| 19:28 | fmt_business | ok | 30 | 30 | 30 |  |
+| 19:28 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Petronas Chemicals, IHH, Press Metal, Genting, Maybank, Tenaga |
+| 19:28 | google_news | ok | 17 | 17 | 17 | read but empty: Petronas Chemicals; named the company: 8 of 17 (lowest: IHH 0/2, |
+| 19:28 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 | 09:30 | finbert_tone | ok | 12 | 0 | 0 | facts 12; scored 379 titles with Xenova/finbert@8f269abebfdd onnx/model_quantize |
 | 09:30 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
 | 09:30 | jin10_flash | degraded | 15 | 15 | 15 | facts 0; window not covered back to 2026-12-16 06:05Z; the oldest item read is 2 |

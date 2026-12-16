@@ -1,6 +1,96 @@
 {
   "collection": [
     {
+      "at": "2026-12-16T19:28:47.089713+00:00",
+      "detail": "facts 8; scored 9 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 8,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-16T19:28:46.537319+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-16T19:28:46.535069+00:00",
+      "detail": "facts 0; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-16T19:28:41.215979+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-16 09:30Z; the oldest item read is 2026-12-16 18:54Z, so 9.4h of the window was never served",
+      "fetched": 18,
+      "kept": 18,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 16
+    },
+    {
+      "at": "2026-12-16T19:28:39.819895+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-16T19:28:37.337711+00:00",
+      "detail": "page 2 starts 3.3h before page 1 ends (2026-12-16 08:05Z under 2026-12-16 11:22Z): the items between were served by neither",
+      "fetched": 100,
+      "kept": 100,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 95
+    },
+    {
+      "at": "2026-12-16T19:28:32.728953+00:00",
+      "detail": "",
+      "fetched": 30,
+      "kept": 30,
+      "source": "fmt_business",
+      "status": "ok",
+      "stored": 30
+    },
+    {
+      "at": "2026-12-16T19:28:31.376728+00:00",
+      "detail": "read but empty: Petronas Chemicals, IHH, Press Metal, Genting, Maybank, Tenaga",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-16T19:28:30.562512+00:00",
+      "detail": "read but empty: Petronas Chemicals; named the company: 8 of 17 (lowest: IHH 0/2, Genting 1/3, Maybank 1/2)",
+      "fetched": 17,
+      "kept": 17,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 17
+    },
+    {
+      "at": "2026-12-16T19:28:28.266924+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: Genting, Maybank, Tenaga",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    },
+    {
       "at": "2026-12-16T09:30:53.792101+00:00",
       "detail": "facts 12; scored 379 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 12,
@@ -209,18 +299,18 @@
     }
   ],
   "counts": {
-    "articles": 57756,
+    "articles": 57926,
     "documents": 0,
-    "escalated": 7671,
+    "escalated": 7679,
     "events": 4552,
     "failed_sweeps": 121,
-    "linked": 27581,
-    "observations": 10455,
+    "linked": 27599,
+    "observations": 10463,
     "series": 31,
-    "sweeps": 2324
+    "sweeps": 2334
   },
   "day": "2026-12-16",
-  "generated_at": "2026-12-16 09:31 UTC",
+  "generated_at": "2026-12-16 19:29 UTC",
   "macro": [
     {
       "change": "0.05",
@@ -354,7 +444,7 @@
   "names": [
     {
       "earnings": [],
-      "escalated": 1,
+      "escalated": 2,
       "events": [],
       "instrument_id": "MYX:1155",
       "label": "Maybank",
@@ -363,9 +453,9 @@
           "concept": "finbert_sentiment",
           "known_at": "2026-12-16",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-15",
+          "period_end": "2026-12-16",
           "source": "finbert_tone",
-          "value": "0.56"
+          "value": "0.67"
         }
       ],
       "stories": [
@@ -381,13 +471,26 @@
           "quality": 0.8,
           "title": "Maybank has big plans to empower Asean by 2030",
           "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOG5zRGYybTlidUFZcG1UclRnbndPZ1Q5QnZZZlA2R0NFejFKc2tEQktndUcxcTBjR0w2dUxhcm5MME5TTVRKM18zbkY5clVIVnk1Ymd1UlpvYkx2N1Y2akd3SVNEZmNodU1rNGRxM2lhRmNMazF6VTZ4WDRCZGF5TDBoMFJlSnI3akNiV1lVQ1owbXJucEhvQ1RiN091a0pxVTJKRXMzVW1ZVVVDVU4zSU5FYno5dw?oc=5",
+          "domain": "bworldonline.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-16T13:20:35+00:00",
+          "quality": 0.65,
+          "title": "Mall expansion to lift property earnings by 4% in 2027 \u2014 Maybank",
+          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 1,
-        "polarity_mean": 0.0,
-        "sources": 1,
+        "n": 2,
+        "polarity_mean": 0.5,
+        "sources": 2,
         "uncertainty_mean": 0.0
       },
       "upcoming": []
@@ -405,7 +508,7 @@
           "label": "FinBERT headline tone",
           "period_end": "2026-12-16",
           "source": "finbert_tone",
-          "value": "0.18"
+          "value": "0.11"
         }
       ],
       "stories": [
@@ -424,6 +527,71 @@
         },
         {
           "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6cHZTSXVYeUpBVlFxZ1pRX19sTWFNUGMtdERmbmpMZmFTTnUwWnJDb2djbDJkdWdUTUUyNDA3RXFUa0UxcDhNWENtYTRPWUdj?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-16T15:27:43+00:00",
+          "quality": 0.8,
+          "title": "EcoWorld, TNB, AirAsia, WTK, Paramount, Top Glove, HI Mobility, Cypark, Harn Len, Signature Alliance, Nestcon, FCW & Atrium REIT",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORkU0a0pPSDcwcFZEMVN2cnUwY1RqaWRHdHR6Nmh4TmN6UHRncGNPNTlWeTFRZVVCZ0RIWlZ3VE1GbUdNUlNFYWE0VV82WHRpTVBOalg0d1lxTUI3Q1BVM0JMR0JBYzRodVZScDF5dENXRFg1cVVaVWJRSVBjdVRFUUp3Nl93UmpTVExOWFY2X0pGOXE5RWlUcmlObGttOElJX255VHp5T2tTTnRLZ0pvLUQ5OEowUTQ?oc=5",
+          "domain": "newswav.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-16T11:00:27+00:00",
+          "quality": 0.65,
+          "title": "\u201cSometimes, I Feel Really Down\u201d Landlord Faces RM91K TNB Claim After Bitcoin Mining",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeFBBV3c3T0xTenFHNDQxdmNjRGo1T241cjE4bDZLLVY0eHVTdlRHNXRWeFhsWkpmQ3RENXR4cF9ydWgzXzUzWmxPdDhsMXd1NEN0RWZBSFFFZnJmQlhKQ09jSXI0WUlCZ29UdmlnSkMyR2tBYXF1Umc5VHB4QXRvbk1WV0xUWnhVVFN6NWVvS0JqVXpyTDRwUDVVSEpfNnItSExPQTEzM29ldkF0VF9pWnRQVFdxX1J3M0ZTdThLOXJ4ZFRWVjZxTWdncXNSUkJsS3lqejdpWFY0bkdTVG0zc1R3?oc=5",
+          "domain": "www.klsescreener.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-16T07:54:03+00:00",
+          "quality": 0.65,
+          "title": "EcoWorld, TNB Genco team up on off-grid gas plant for Malaysia Vision Valley 2.0 in Negeri Sembilan",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObFk2alhKeDJfZ0NHTHctc2lQc3lwQjRwQXN1M1FRUk04MXl5QmM2anBsRk1XdEtxaDFzX1JwQnNEUWg1TFNRbTlsTXpMM3JpR1prS2laeV96VkVuVTRHVmttTzZFM0FLbFd4RllzNFcwMXA2M0dDOXBTaEw1U3NoNllIRDFMZXZyRjZXZnFLMmVwOWVrNGE0YmV5aDhTbndM?oc=5",
+          "domain": "www.edgeprop.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-16T06:56:49+00:00",
+          "quality": 0.65,
+          "title": "EcoWorld, TNB Genco explore off-grid power plant in Negeri Sembilan",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83Z2Q1ZENtTExuWC13UlZpTWRjNWpUSDF1LWtjd3NqRE8zTlU0dDAycjRSd1lEbjVPUGRhVGRWQzRSeWFTSlREeUhNN0ZPNjBrY2RLaVpoNFdhYmVsOGdMTW5rWl9vaTlyWFdaVGNZR3VnVzE5YWY0N253?oc=5",
+          "domain": "www.dealstreetasia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-16T06:42:06+00:00",
+          "quality": 0.65,
+          "title": "TNB Aura leads Vietnam digital health platform TrueDoc's $3.6m Series A round",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
           "doc_id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS0dTX2R6cWdDVDZ3UWNnX3RkZGhKV2d0QUFUbERraXQ2X0Q4ZmlianJrbFhYc0lUejB6WFRBY3d3VzBHTkVWbk9NZlNsQ1lrMXREbDNMLWtqdnhDb2Y1bGt2YVoyYjVXX3hjcWI5Wk1WbHFlWDQ4ZTJJdkQtUXpuU1p3b2xGU1RRMGdURzZIRjJ4TDlKeV9VaHh3Uld5T29fTERiUG1DWURlc0FXdGl2QjRMaWpKT3diSkNCdA?oc=5",
           "domain": "www.ad-hoc-news.de",
           "escalated": false,
@@ -438,9 +606,9 @@
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 2,
+        "n": 7,
         "polarity_mean": 0.0,
-        "sources": 2,
+        "sources": 7,
         "uncertainty_mean": 0.0
       },
       "upcoming": []
@@ -487,7 +655,7 @@
     },
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 1,
       "events": [],
       "instrument_id": "MYX:8869",
       "label": "Press Metal",
@@ -496,18 +664,38 @@
           "concept": "finbert_sentiment",
           "known_at": "2026-12-16",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-15",
+          "period_end": "2026-12-16",
           "source": "finbert_tone",
-          "value": "0.38"
+          "value": "0.73"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUHB6ZzRjdFRUZGtDaUFucGNheUhmMnJtamlDY3BfYXhPVHA0N0lfMXZlQTdZNGxQamdfUDdQSEc5UG9DR2VCbHFFNl9HU1NzWDg4RWJEUkN4MWRLVmxJeDFVOC1KR1h6UHRINl94Q3ExbzJrWHdoMl9hM0pua3BYR25aVU8zN3BRUGJXczU3SVlGZzByQ0Vxd0VVREZJcnNEcGc?oc=5",
+          "domain": "www.alcircle.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-16T12:33:32+00:00",
+          "quality": 0.65,
+          "title": "Press Metal expects alumina supply coverage to reach 75% by 2027",
+          "uncertainty": 1.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 1,
+        "polarity_mean": 0.0,
+        "sources": 1,
+        "uncertainty_mean": 1.0
+      },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 2,
       "events": [],
       "instrument_id": "MYX:3182",
       "label": "Genting",
@@ -516,12 +704,51 @@
           "concept": "finbert_sentiment",
           "known_at": "2026-12-16",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-15",
+          "period_end": "2026-12-16",
           "source": "finbert_tone",
-          "value": "0.12"
+          "value": "0.35"
         }
       ],
       "stories": [
+        {
+          "day": "2026-12-16",
+          "doc_id": "web_search:https://nst.com.my/business/corporate/2026/12/1599478/bt-morning-bell-dec-15-2026-watch",
+          "domain": "nst.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-16T15:59:59+00:00",
+          "quality": 1.0,
+          "title": "BT Morning Bell Dec 15, 2026 [WATCH]",
+          "uncertainty": 0.0
+        },
+        {
+          "day": "2026-12-16",
+          "doc_id": "web_search:https://www.tipranks.com/news/company-announcements/genting-berhad-shareholders-approve-proposed-rights-issue-to-raise-approximately-rm1250-million-at-dec-15-2026-egm",
+          "domain": "www.tipranks.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-16T15:59:59+00:00",
+          "quality": 0.85,
+          "title": "Genting Berhad Shareholders Approve Proposed Rights Issue to Raise Approximately RM1,250 Million at Dec. 15, 2026 EGM - TipRanks.com",
+          "uncertainty": 0.21186440677966104
+        },
+        {
+          "day": "2026-12-17",
+          "doc_id": "web_search:https://www.thestar.com.my/business/business-news/2026/12/16/bleeding-continues-on-bursa-as-foreign-funds-exit",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-16T19:29:31.620753+00:00",
+          "quality": 1.0,
+          "title": "Bleeding continues on Bursa as foreign funds exit",
+          "uncertainty": 0.0
+        },
         {
           "day": null,
           "doc_id": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOMGlOUElrT1hFTWt1eFV2R0ZBR2JmN1FjOTNBSlNZRzR4SzFfQWZGS2J0OFoxMXFid1NfSGpKZ09LZlAwMXl4VHJBWkg1TTBYVUVnYzRwRWs4V0hRZVY2TlhTVHVhZzRyLXZFSTl3emladXhDQjE2cDRFb3FKdFM0Tzg3cldVcmVuUjlEV2pPSExHcUJ1UElfejczOE1ibEdjZkh1Mm1RU0lMNDdFWGdseXBBYzFsRjlqZTVGM3NoUGNuckVHa1E2TnRXa3NYamNRSVB1dHVNd3loUHJiRkdmTVo3SDdaZEdKeEJDSGdkZEN4N3VZbk5CNW82X1NBTHNYeEpsUzEtYlI3TnYyQ1ZKbXRqVEptS09lYlY1WHpuOTJHOG8?oc=5",
@@ -563,24 +790,24 @@
         },
         {
           "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNc3VkZGF2aVhlSGFCa3l0SFFUcndLbnJQU1I5SkhLMTdNOXB5UXZzemRmZ3dmdzdhclAtSHA3M0Z0SVhQV05BLXI0M09uclFBYTduU0QxYXNzaWFHa0hMRXMzOURsbndCYXFTZVEwZGVYcmwyMUIyTnZCWTBGNW1ub1pzNWYxNmVTRWhhNXVCeG1nYldOcWg0eDE2bTJWR19xRVpJR0dDX1g3TEpFTWVVLVZaeWo1MURkaHZZRzFqVFJOUWRENktaWVNVZ3ktd01LdlhrVkxOallDVVBuWWRjTVd2Tm1VWDFoa3dOc2RhaUo1SkVpM0IxWmhR?oc=5",
-          "domain": "www.tipranks.com",
+          "doc_id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS0pQRXpMRG5tdE85azNBcnI5YzJ1THo2cXhsYzVud0FsdVcyenRhdTk4d1U5N1hyX1J6aDIxU2U4Y2c4ZjczQWxldU92NE4tUzY5Vm53R3NSRFhQaHNmUGJ4OTBld0pXTTh5aDNjOGlpUVhRZGlwbjJfeUx5MGxBbXRBUjBWZkJXbUxMT1VXVkZfR05nLWZEcDNFcDUtZmFpazlPaURITjh1bF9BaXBqOExjblZTZC1MRHc?oc=5",
+          "domain": "www.gamingintelligence.com",
           "escalated": false,
           "intensity": 0.0,
           "kind": "",
           "polarity": 0.0,
-          "published_at": "2026-12-15T15:05:11+00:00",
+          "published_at": "2026-12-16T10:20:14+00:00",
           "quality": 0.65,
-          "title": "Genting Berhad Shareholders Approve Proposed Rights Issue to Raise Approximately RM1,250 Million at Dec. 15, 2026 EGM",
-          "uncertainty": 0.8333333333333334
+          "title": "Genting Casinos to invest \u00a340 million to transform London\u2019s Trocadero",
+          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 4,
-        "polarity_mean": 0.0,
-        "sources": 3,
-        "uncertainty_mean": 0.208
+        "n": 7,
+        "polarity_mean": 0.143,
+        "sources": 5,
+        "uncertainty_mean": 0.03
       },
       "upcoming": []
     },
