@@ -1,6 +1,42 @@
 {
   "collection": [
     {
+      "at": "2026-12-16T21:20:29.127304+00:00",
+      "detail": "facts 0; ",
+      "fetched": 450,
+      "kept": 0,
+      "source": "dbnomics",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-16T21:20:23.473144+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-16 19:28Z; the oldest item read is 2026-12-16 20:31Z, so 1.1h of the window was never served",
+      "fetched": 20,
+      "kept": 20,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 19
+    },
+    {
+      "at": "2026-12-16T21:20:21.909900+00:00",
+      "detail": "facts 10; release calendar: 'FOMC Press Release' listed on 15 days of the fortnight - a daily table, not a scheduled print; not stored as a release",
+      "fetched": 483,
+      "kept": 0,
+      "source": "fred",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-16T21:20:07.138044+00:00",
+      "detail": "facts 0; fmp /earnings is outside the plan (HTTP 402); not collected for NVDA, AAPL, MSFT",
+      "fetched": 4070,
+      "kept": 0,
+      "source": "fmp",
+      "status": "ok",
+      "stored": 0
+    },
+    {
       "at": "2026-12-16T19:28:47.089713+00:00",
       "detail": "facts 8; scored 9 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 8,
@@ -299,26 +335,26 @@
     }
   ],
   "counts": {
-    "articles": 57926,
+    "articles": 57945,
     "documents": 0,
     "escalated": 7679,
     "events": 4552,
     "failed_sweeps": 121,
-    "linked": 27599,
+    "linked": 27600,
     "observations": 10463,
     "series": 31,
-    "sweeps": 2334
+    "sweeps": 2338
   },
   "day": "2026-12-16",
-  "generated_at": "2026-12-16 19:29 UTC",
+  "generated_at": "2026-12-16 21:20 UTC",
   "macro": [
     {
-      "change": "0.05",
-      "obs_date": "2026-12-14",
+      "change": "0.06",
+      "obs_date": "2026-12-15",
       "series_id": "BAMLH0A0HYM2",
       "source": "fred",
       "title": "ICE BofA US high-yield option-adjusted spread, %",
-      "value": "3.85"
+      "value": "3.91"
     },
     {
       "change": "0",
@@ -337,12 +373,12 @@
       "value": "337.20"
     },
     {
-      "change": "6.17",
-      "obs_date": "2026-12-08",
+      "change": "-0.95",
+      "obs_date": "2026-12-15",
       "series_id": "DCOILBRENTEU",
       "source": "fred",
       "title": "Brent crude, USD per barrel (EIA, daily)",
-      "value": "101.36"
+      "value": "83.33"
     },
     {
       "change": "0.0275",
@@ -354,7 +390,7 @@
     },
     {
       "change": "0",
-      "obs_date": "2026-12-14",
+      "obs_date": "2026-12-15",
       "series_id": "DFF",
       "source": "fred",
       "title": "Federal funds effective rate, %",
@@ -362,19 +398,19 @@
     },
     {
       "change": "-0.02",
-      "obs_date": "2026-12-14",
+      "obs_date": "2026-12-15",
       "series_id": "DGS10",
       "source": "fred",
       "title": "10-year Treasury yield, %",
-      "value": "4.86"
+      "value": "4.84"
     },
     {
-      "change": "-0.02",
-      "obs_date": "2026-12-14",
+      "change": "-0.05",
+      "obs_date": "2026-12-15",
       "series_id": "DGS2",
       "source": "fred",
       "title": "2-year Treasury yield, %",
-      "value": "4.72"
+      "value": "4.67"
     },
     {
       "change": "0.1",
@@ -433,12 +469,12 @@
       "value": "4"
     },
     {
-      "change": "1.36",
-      "obs_date": "2026-12-14",
+      "change": "0.79",
+      "obs_date": "2026-12-15",
       "series_id": "VIXCLS",
       "source": "fred",
       "title": "CBOE VIX, index",
-      "value": "24.61"
+      "value": "25.40"
     }
   ],
   "names": [

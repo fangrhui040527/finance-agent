@@ -1,6 +1,6 @@
 # Digest 2026-12-16
 
-Generated 2026-12-16 19:29 UTC · slot `all` · 57926 articles in the corpus, 10463 observations, 4552 events in the fact book.
+Generated 2026-12-16 21:20 UTC · slot `all` · 57945 articles in the corpus, 10463 observations, 4552 events in the fact book.
 
 ## The book
 
@@ -85,14 +85,14 @@ Generated 2026-12-16 19:29 UTC · slot `all` · 57926 articles in the corpus, 10
 
 | series | latest | as of | change | source |
 |---|---|---|---|---|
-| ICE BofA US high-yield option-adjusted spread, % | 3.85 | 2026-12-14 | +0.05 | fred |
+| ICE BofA US high-yield option-adjusted spread, % | 3.91 | 2026-12-15 | +0.06 | fred |
 | BNM Overnight Policy Rate, % | 2.75 | 2026-11-05 | +0 | bnm_opr |
 | US CPI, all items, index 1982-84=100 | 337.20 | 2026-11-01 | -0.28 | fred |
-| Brent crude, USD per barrel (EIA, daily) | 101.36 | 2026-12-08 | +6.17 | fred |
+| Brent crude, USD per barrel (EIA, daily) | 83.33 | 2026-12-15 | -0.95 | fred |
 | Malaysian ringgit per US dollar | 4.17 | 2026-12-11 | +0.0275 | fred |
-| Federal funds effective rate, % | 4.14 | 2026-12-14 | +0 | fred |
-| 10-year Treasury yield, % | 4.86 | 2026-12-14 | -0.02 | fred |
-| 2-year Treasury yield, % | 4.72 | 2026-12-14 | -0.02 | fred |
+| Federal funds effective rate, % | 4.14 | 2026-12-15 | +0 | fred |
+| 10-year Treasury yield, % | 4.84 | 2026-12-15 | -0.02 | fred |
+| 2-year Treasury yield, % | 4.67 | 2026-12-15 | -0.05 | fred |
 | Malaysia CPI headline, index 2010=100 | 137.70 | 2026-10-01 | +0.1 | dosm_cpi |
 | Broad US dollar index | 125.16 | 2026-12-11 | -0.043 | fred |
 | NASDAQ Composite, index level | 23,106.43 | 2026-12-15 | -202.32 | fred |
@@ -100,12 +100,16 @@ Generated 2026-12-16 19:29 UTC · slot `all` · 57926 articles in the corpus, 10
 | S&P 500, index level | 6,893.46 | 2026-12-15 | -91.12 | fred |
 | 10y minus 2y Treasury spread, % | 0.17 | 2026-12-15 | +0.03 | fred |
 | US unemployment rate, % | 4 | 2026-11-01 | -0.1 | fred |
-| CBOE VIX, index | 24.61 | 2026-12-14 | +1.36 | fred |
+| CBOE VIX, index | 25.40 | 2026-12-15 | +0.79 | fred |
 
 ## Collection
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 21:20 | dbnomics | ok | 450 | 0 | 0 | facts 0;  |
+| 21:20 | jin10_flash | degraded | 20 | 20 | 19 | facts 0; window not covered back to 2026-12-16 19:28Z; the oldest item read is 2 |
+| 21:20 | fred | ok | 483 | 0 | 0 | facts 10; release calendar: 'FOMC Press Release' listed on 15 days of the fortni |
+| 21:20 | fmp | ok | 4070 | 0 | 0 | facts 0; fmp /earnings is outside the plan (HTTP 402); not collected for NVDA, A |
 | 19:28 | finbert_tone | ok | 8 | 0 | 0 | facts 8; scored 9 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.o |
 | 19:28 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
 | 19:28 | twse_openapi | ok | 8 | 0 | 0 | facts 0;  |
