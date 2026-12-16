@@ -1,6 +1,6 @@
 # Digest 2026-12-16
 
-Generated 2026-12-16 06:05 UTC · slot `all` · 57316 articles in the corpus, 10394 observations, 4550 events in the fact book.
+Generated 2026-12-16 09:31 UTC · slot `all` · 57756 articles in the corpus, 10455 observations, 4552 events in the fact book.
 
 ## The book
 
@@ -33,40 +33,42 @@ Generated 2026-12-16 06:05 UTC · slot `all` · 57316 articles in the corpus, 10
 - snapshot: FinBERT headline tone 0.12 (finbert_tone, 2026-12-16)
 
 ### NVIDIA (XNAS:NVDA)
-- tone: 33 stories from 19 sources, polarity +0.09, peak intensity 0.33, uncertainty 0.15 · 12 escalated
+- tone: 146 stories from 50 sources, polarity -0.01, peak intensity 0.67, uncertainty 0.10 · 51 escalated
+- 2026-12-16 finance.yahoo.com — The Zacks Analyst Blog Highlights NVIDIA, AMD, Micron Technology and Sandisk [q 1.00, tone +1.0] ★
+- 2026-12-16 finance.yahoo.com — What Does Nokia (HLSE:NOKIA) Winning Long Term AI Network Deals Mean Now? [q 1.00, tone +1.0] ★
 - 2026-12-15 finance.yahoo.com — Generative AI GPU Market Forecast to Grow from $101.97 Billion (2026) to $214.22 Billion by 2031, Profiling NVIDIA, AMD, Intel & 18 Other Key Players [q 1.00, tone +1.0] ★
 - 2026-12-15 finance.yahoo.com — AI Supercomputer Market Outlook Report 2026-2030 | Capitalize on 20.8% CAGR Against NVIDIA, AMD, Google, AWS and Cerebras [q 1.00, tone +1.0] ★
-- 2026-12-15 www.tikr.com — Broadcom Is “Taking Some Incremental Share” at Amazon and Google, per an Analyst. Amazon’s Nvidia Order Says Otherwise [q 0.85, tone +1.0] ★
-- 2026-12-15 www.tikr.com — Tech’s P/E Has Been “Cut in Half From 32 to 16,” per Schwab’s Liz Ann Sonders. Time to Buy Nvidia? [q 0.85, tone -1.0] ★
-- 2026-12-15 www.tikr.com — Hyperscalers “Will Spend a Trillion and a Half Next Year,” per Paul Christopher. Mark It, That’s Great News for Nvidia [q 0.85, tone +0.0] ★
-- 2026-12-15 zerohedge.com — Futures Rise After Oracle Beat Masks $24 Billion Cash Bonfire, Nvidia Halts China Shipments [q 0.85, tone +1.0] ★
-- 2026-12-15 Yahoo — Boost Run Converts $469 Million of Backlog to Revenue-Generating Production and Surpasses $760 Million of Contracts in Operation [q 0.85, tone +1.0] ★
-- 2026-12-15 Yahoo — Setara Financial and Voltry Begin Evaluating GPU Condition Data for an Independent Benchmark [q 0.85, tone +0.0] ★
-- snapshot: P/E (ttm) 13.53 (finnhub, 2026-12-15) · P/B 28.81 (finnhub, 2026-12-15) · EPS (ttm) 9.31 (finnhub, 2026-12-15) · dividend yield 0.03 (finnhub, 2026-12-15) · beta 2.41 (finnhub, 2026-12-15) · 52w high 243.37 (finnhub, 2026-12-15) · 52w low 123.88 (finnhub, 2026-12-15) · target (consensus) 246.18 (fmp, 2026-12-16) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.13 (marketaux_news, 2026-12-15) · FinBERT headline tone -0.07 (finbert_tone, 2026-12-15) · revenue (last quarter) 115.84bn (sec_xbrl, 2026-12-09) · net income (last quarter) 65.29bn (sec_xbrl, 2026-12-09) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
+- 2026-12-16 financefeeds.com — AMD Stock Gains 1.8% as Nvidia Drops: The 2026 Gap [q 0.85, tone -0.3] ★
+- 2026-12-16 www.euronews.com — Nvidia shares down 50% from peak as reports of further Huang affairs emerge [q 0.85, tone -0.3] ★
+- 2026-12-16 financefeeds.com — Nvidia Stock $119: China Chip Halt, Lowest Since May 2025 [q 0.85, tone +0.0] ★
+- 2026-12-16 Yahoo — Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals [q 0.85, tone +0.0] ★
+- snapshot: P/E (ttm) 13.11 (finnhub, 2026-12-16) · P/B 28.81 (finnhub, 2026-12-16) · EPS (ttm) 9.31 (finnhub, 2026-12-16) · dividend yield 0.03 (finnhub, 2026-12-16) · beta 2.42 (finnhub, 2026-12-16) · 52w high 243.37 (finnhub, 2026-12-16) · 52w low 123.54 (finnhub, 2026-12-16) · target (consensus) 246.18 (fmp, 2026-12-16) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment -0.16 (marketaux_news, 2026-12-16) · FinBERT headline tone -0.09 (finbert_tone, 2026-12-16) · revenue (last quarter) 115.84bn (sec_xbrl, 2026-12-09) · net income (last quarter) 65.29bn (sec_xbrl, 2026-12-09) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
 
 ### Apple (XNAS:AAPL)
-- tone: 16 stories from 10 sources, polarity -0.06, peak intensity 0.00, uncertainty 0.08 · 4 escalated
+- tone: 60 stories from 38 sources, polarity +0.03, peak intensity 0.00, uncertainty 0.04 · 12 escalated
 - 2026-12-15 finance.yahoo.com — Apple begins Mac mini final assembly in Houston [q 1.00, tone +0.0] ★
 - 2026-12-15 gurufocus.com — Apple (AAPL) Starts Shipping Houston-Built Mac mini in First Domestic Run [q 0.85, tone +0.0] ★
-- 2026-12-15 tradersunion.com — Apple stock outlook: Weak momentum and seller pressure limit upside risk [q 0.65, tone -1.0] ★
-- 2026-12-15 www.tikr.com — About “20% of Consumers” Will Reach AI Through an Apple Device, per Dan Ives. Anthropic and Meta Want That Spot [q 0.65, tone +0.0] ★
-- 2026-12-15 finance.yahoo.com — Quest Diagnostics Labs Now Available in the Apple Health App Nationwide [q 1.00, tone +0.0]
-- 2026-12-15 gurufocus.com — Apple Starts Mac mini Final Assembly in Houston for First Time (AAPL) [q 0.85, tone +0.0]
-- 2026-12-15 finance.yahoo.com — What Citi Sees in Apple (AAPL) Amid Smartphone Market Pressure [q 0.80, tone +0.0]
-- 2026-12-15 finance.yahoo.com — Apple Begins Shipping Mac Mini Computers Assembled at Houston Manufacturing Facility [q 0.80, tone +0.0]
-- snapshot: P/E (ttm) 36.65 (finnhub, 2026-12-15) · P/B 44.06 (finnhub, 2026-12-15) · EPS (ttm) 8.97 (finnhub, 2026-12-15) · dividend yield 0.51 (finnhub, 2026-12-15) · beta 1.10 (finnhub, 2026-12-15) · 52w high 360.83 (finnhub, 2026-12-15) · 52w low 243.42 (finnhub, 2026-12-15) · target (consensus) 340.60 (fmp, 2026-12-16) · analysts: buy 21 (finnhub, 2026-12-02) · analysts: hold 13 (finnhub, 2026-12-02) · analysts: sell 3 (finnhub, 2026-12-02) · vendor sentiment -0.23 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.23 (marketaux_news, 2026-12-15) · FinBERT headline tone 0.06 (finbert_tone, 2026-12-15) · revenue (last quarter) 114.48bn (sec_xbrl, 2026-11-03) · net income (last quarter) 30.71bn (sec_xbrl, 2026-11-03) · last EPS surprise % 3.64 (finnhub, 2026-11-08)
+- 2026-12-16 seekingalpha.com — Apple: A Closer Look At Its Growth Equation And Margin Pressures [q 0.80, tone +1.0] ★
+- 2026-12-15 finance.yahoo.com — Franklin Templeton Grew Its 13F Portfolio 2.5% to $474 Billion, With Microsoft, Apple and Nvidia on Top [q 0.80, tone +1.0] ★
+- 2026-12-15 finance.yahoo.com — Apple (AAPL): Disciplined CapEx Strategy and Double-Digit Segment Growth Drive Rebound [q 0.80, tone +1.0] ★
+- 2026-12-16 bgr.com — iOS 27.3 Just Added A Cool New Apple Music Feature For Your Next Party [q 0.65, tone +0.0] ★
+- 2026-12-16 simplywall.st — 3 US Stocks to Watch as a Strong Dollar Tests Apple and Cisco [q 0.65, tone +1.0] ★
+- 2026-12-16 coinpaper.com — Apple Stock Is Up 22% in 2026 Despite the AI Selloff: What's Next for AAPL? [q 0.65, tone +0.0] ★
+- snapshot: P/E (ttm) 36.19 (finnhub, 2026-12-16) · P/B 44.06 (finnhub, 2026-12-16) · EPS (ttm) 8.97 (finnhub, 2026-12-16) · dividend yield 0.51 (finnhub, 2026-12-16) · beta 1.10 (finnhub, 2026-12-16) · 52w high 360.83 (finnhub, 2026-12-16) · 52w low 243.42 (finnhub, 2026-12-16) · target (consensus) 340.60 (fmp, 2026-12-16) · analysts: buy 21 (finnhub, 2026-12-02) · analysts: hold 13 (finnhub, 2026-12-02) · analysts: sell 3 (finnhub, 2026-12-02) · vendor sentiment -0.23 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.42 (marketaux_news, 2026-12-16) · FinBERT headline tone 0.11 (finbert_tone, 2026-12-16) · revenue (last quarter) 114.48bn (sec_xbrl, 2026-11-03) · net income (last quarter) 30.71bn (sec_xbrl, 2026-11-03) · last EPS surprise % 3.64 (finnhub, 2026-11-08)
 
 ### Microsoft (XNAS:MSFT)
-- tone: 22 stories from 12 sources, polarity +0.14, peak intensity 0.00, uncertainty 0.04 · 8 escalated
+- tone: 67 stories from 28 sources, polarity +0.06, peak intensity 0.33, uncertainty 0.07 · 20 escalated
+- 2026-12-16 finance.yahoo.com — Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle [q 1.00, tone +1.0] ★
+- 2026-12-16 finance.yahoo.com — Merifund Capital Management Monitors NSA Post-Quantum Guidance [q 1.00, tone +0.0] ★
 - 2026-12-15 finance.yahoo.com — Accelerating Azure Growth and Copilot Adoption Powered Microsoft Corporation (MSFT) in Q3 [q 1.00, tone +1.0] ★
 - 2026-12-15 finance.yahoo.com — Email Load Reduction AI Market Forecast to Grow from $2.66 Billion (2026) to $6.95 Billion by 2030, Profiling Microsoft, Google, Abnormal Security & 17 Other Key Players [q 1.00, tone +0.0] ★
 - 2026-12-15 finance.yahoo.com — Enterprise Reporting and Query Market Forecast to Grow from $11 Billion (2026) to $16.43 Billion by 2030, Profiling Microsoft, SAP, Qlik & 17 Other Key Players [q 1.00, tone +0.0] ★
 - 2026-12-15 finance.yahoo.com — Enterprise Technology and Services Market Forecast to Grow from $1.47 Trillion (2026) to $2.07 Trillion by 2030, Profiling Microsoft, IBM, Accenture & 25 Other Key Players [q 1.00, tone +1.0] ★
-- 2026-12-15 www.tikr.com — Hyperscalers “Will Spend a Trillion and a Half Next Year,” per Paul Christopher. Mark It, That’s Great News for Nvidia [q 0.85, tone +0.0] ★
-- 2026-12-15 www.tikr.com — AI Capex Is “a Little Bit of a Magical Profit Machine,” per a Northwestern Economist. Meta and Microsoft Pay Later [q 0.65, tone +1.0] ★
-- 2026-12-15 www.tradingview.com — JPMorgan Calls Microsoft Selloff A Buying Opportunity, Says Azure Growth Concerns Are Overblown — Here’s Why The Analyst Is Bullish [q 0.65, tone +1.0] ★
-- 2026-12-15 www.nasdaq.com — Microsoft Just Warned That AI Could Break Encryption Before Quantum Computers. Will New AI Safety Rules Really Save Crypto? [q 0.65, tone -1.0] ★
-- snapshot: P/E (ttm) 22.90 (finnhub, 2026-12-15) · P/B 6.26 (finnhub, 2026-12-15) · EPS (ttm) 19.15 (finnhub, 2026-12-15) · dividend yield 0.79 (finnhub, 2026-12-15) · beta 1.09 (finnhub, 2026-12-15) · 52w high 559.15 (finnhub, 2026-12-15) · 52w low 349.20 (finnhub, 2026-12-15) · target (consensus) 617.97 (fmp, 2026-12-16) · analysts: buy 40 (finnhub, 2026-12-02) · analysts: hold 2 (finnhub, 2026-12-02) · analysts: sell 0 (finnhub, 2026-12-02) · vendor sentiment 0.29 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.34 (marketaux_news, 2026-12-15) · FinBERT headline tone 0.06 (finbert_tone, 2026-12-15) · revenue (last quarter) 92.28bn (sec_xbrl, 2026-10-28) · net income (last quarter) 36.63bn (sec_xbrl, 2026-10-28) · last EPS surprise % 1.53 (finnhub, 2026-10-28)
+- 2026-12-16 247wallst.com — Bill Gates Just Made A Bold Prediction About Bitcoin [q 0.85, tone -1.0] ★
+- 2026-12-15 Yahoo — Thailand Digital Transformation Market Forecast to Grow from $10.03 Billion (2025) to $21.64 Billion by 2034, Profiling Accenture, Microsoft, Amazon Web Services & 6 Other Key Players [q 0.85, tone +0.0] ★
+- event 2026-12-15 insider_filing — 4: STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES (edgar)
+- event 2026-12-15 insider_filing — 4: STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES (edgar)
+- snapshot: P/E (ttm) 22.29 (finnhub, 2026-12-16) · P/B 6.26 (finnhub, 2026-12-16) · EPS (ttm) 19.15 (finnhub, 2026-12-16) · dividend yield 0.79 (finnhub, 2026-12-16) · beta 1.10 (finnhub, 2026-12-16) · 52w high 559.15 (finnhub, 2026-12-16) · 52w low 349.20 (finnhub, 2026-12-16) · target (consensus) 617.97 (fmp, 2026-12-16) · analysts: buy 40 (finnhub, 2026-12-02) · analysts: hold 2 (finnhub, 2026-12-02) · analysts: sell 0 (finnhub, 2026-12-02) · vendor sentiment 0.29 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.07 (marketaux_news, 2026-12-16) · FinBERT headline tone -0.08 (finbert_tone, 2026-12-16) · revenue (last quarter) 92.28bn (sec_xbrl, 2026-10-28) · net income (last quarter) 36.63bn (sec_xbrl, 2026-10-28) · last EPS surprise % 1.53 (finnhub, 2026-10-28)
 
 ## Macro
 
@@ -93,6 +95,15 @@ Generated 2026-12-16 06:05 UTC · slot `all` · 57316 articles in the corpus, 10
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 09:30 | finbert_tone | ok | 12 | 0 | 0 | facts 12; scored 379 titles with Xenova/finbert@8f269abebfdd onnx/model_quantize |
+| 09:30 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
+| 09:30 | jin10_flash | degraded | 15 | 15 | 15 | facts 0; window not covered back to 2026-12-16 06:05Z; the oldest item read is 2 |
+| 09:30 | marketaux_news | ok | 23 | 23 | 20 | facts 10; XNAS:NVDA: 2026-12-15 not aggregated - 8 full pages ended part-way thr |
+| 09:30 | finnhub | ok | 196 | 168 | 95 | facts 39;  |
+| 09:30 | edgar | ok | 2 | 0 | 0 | facts 2;  |
+| 09:30 | yahoo_rss | ok | 53 | 53 | 33 | named the company: 30 of 53 (lowest: Microsoft 8/17, Apple 9/18, NVIDIA 13/18) |
+| 09:30 | google_news | ok | 170 | 154 | 137 | named the company: 141 of 154 (lowest: Microsoft 42/48, Apple 33/36, NVIDIA 66/7 |
+| 09:30 | gdelt | ok | 250 | 145 | 140 | grouped 3 names per request; 1 request; named the company: 22 of 145 (lowest: Mi |
 | 06:05 | dbnomics | ok | 450 | 0 | 0 | facts 0;  |
 | 06:05 | jin10_flash | degraded | 15 | 15 | 14 | facts 0; window not covered back to 2026-12-16 04:20Z; the oldest item read is 2 |
 | 06:05 | fred | ok | 473 | 0 | 0 | facts 11; release calendar: 'FOMC Press Release' listed on 15 days of the fortni |
