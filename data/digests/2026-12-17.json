@@ -1,6 +1,42 @@
 {
   "collection": [
     {
+      "at": "2026-12-17T18:01:19.246517+00:00",
+      "detail": "facts 0; ",
+      "fetched": 450,
+      "kept": 0,
+      "source": "dbnomics",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-17T18:01:17.791806+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-17 15:50Z; the oldest item read is 2026-12-17 17:22Z, so 1.5h of the window was never served",
+      "fetched": 19,
+      "kept": 19,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 17
+    },
+    {
+      "at": "2026-12-17T18:01:16.376962+00:00",
+      "detail": "facts 6; release calendar: 'FOMC Press Release' listed on 15 days of the fortnight - a daily table, not a scheduled print; not stored as a release",
+      "fetched": 486,
+      "kept": 0,
+      "source": "fred",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-17T18:00:30.829111+00:00",
+      "detail": "facts 12; fmp /earnings is outside the plan (HTTP 402); not collected for NVDA, AAPL, MSFT",
+      "fetched": 4070,
+      "kept": 0,
+      "source": "fmp",
+      "status": "ok",
+      "stored": 0
+    },
+    {
       "at": "2026-12-17T15:50:34.432591+00:00",
       "detail": "facts 10; scored 16 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 12,
@@ -173,26 +209,26 @@
     }
   ],
   "counts": {
-    "articles": 58535,
+    "articles": 58552,
     "documents": 0,
     "escalated": 7729,
-    "events": 4555,
+    "events": 4556,
     "failed_sweeps": 121,
     "linked": 27833,
-    "observations": 10531,
+    "observations": 10543,
     "series": 31,
-    "sweeps": 2357
+    "sweeps": 2361
   },
   "day": "2026-12-17",
-  "generated_at": "2026-12-17 15:54 UTC",
+  "generated_at": "2026-12-17 18:01 UTC",
   "macro": [
     {
-      "change": "0.06",
-      "obs_date": "2026-12-15",
+      "change": "-0.02",
+      "obs_date": "2026-12-16",
       "series_id": "BAMLH0A0HYM2",
       "source": "fred",
       "title": "ICE BofA US high-yield option-adjusted spread, %",
-      "value": "3.91"
+      "value": "3.89"
     },
     {
       "change": "0",
@@ -267,12 +303,12 @@
       "value": "125.16"
     },
     {
-      "change": "-202.32",
-      "obs_date": "2026-12-15",
+      "change": "342.07",
+      "obs_date": "2026-12-16",
       "series_id": "NASDAQCOM",
       "source": "fred",
       "title": "NASDAQ Composite, index level",
-      "value": "23,106.43"
+      "value": "23,448.50"
     },
     {
       "change": "-222.1734",
@@ -283,20 +319,20 @@
       "value": "3,060.88"
     },
     {
-      "change": "-91.12",
-      "obs_date": "2026-12-15",
+      "change": "80.62",
+      "obs_date": "2026-12-16",
       "series_id": "SP500",
       "source": "fred",
       "title": "S&P 500, index level",
-      "value": "6,893.46"
+      "value": "6,974.08"
     },
     {
-      "change": "0.03",
-      "obs_date": "2026-12-15",
+      "change": "0.02",
+      "obs_date": "2026-12-16",
       "series_id": "T10Y2Y",
       "source": "fred",
       "title": "10y minus 2y Treasury spread, %",
-      "value": "0.17"
+      "value": "0.19"
     },
     {
       "change": "-0.1",
@@ -307,12 +343,12 @@
       "value": "4"
     },
     {
-      "change": "0.79",
-      "obs_date": "2026-12-15",
+      "change": "-1.63",
+      "obs_date": "2026-12-16",
       "series_id": "VIXCLS",
       "source": "fred",
       "title": "CBOE VIX, index",
-      "value": "25.40"
+      "value": "23.77"
     }
   ],
   "names": [
@@ -667,7 +703,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-16",
+          "known_at": "2026-12-17",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",
@@ -926,7 +962,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-16",
+          "known_at": "2026-12-17",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",
@@ -1185,7 +1221,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-16",
+          "known_at": "2026-12-17",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",
