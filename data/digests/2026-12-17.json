@@ -1,6 +1,96 @@
 {
   "collection": [
     {
+      "at": "2026-12-17T15:50:34.432591+00:00",
+      "detail": "facts 10; scored 16 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 12,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-17T15:50:33.893122+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-17T15:50:33.891612+00:00",
+      "detail": "facts 5; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-17T15:50:32.796662+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-17 01:47Z; the oldest item read is 2026-12-17 15:28Z, so 13.7h of the window was never served",
+      "fetched": 20,
+      "kept": 18,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 18
+    },
+    {
+      "at": "2026-12-17T15:50:29.643218+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-17T15:50:27.318869+00:00",
+      "detail": "window overflow: all 150 dated items are newer than the window's start (2026-12-16 19:28Z); the oldest is 2026-12-17 02:12Z, so 6.7h scrolled off unseen; read 3 pages, the most this feed may; page 2 starts 3.2h before page 1 ends (2026-12-17 08:19Z under 2026-12-17 11:30Z): the items between were served by neither",
+      "fetched": 150,
+      "kept": 135,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 123
+    },
+    {
+      "at": "2026-12-17T15:50:23.272247+00:00",
+      "detail": "",
+      "fetched": 49,
+      "kept": 49,
+      "source": "fmt_business",
+      "status": "ok",
+      "stored": 49
+    },
+    {
+      "at": "2026-12-17T15:50:22.545007+00:00",
+      "detail": "read but empty: Petronas Chemicals, IHH, Press Metal, Genting, Maybank, Tenaga",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-17T15:50:22.107538+00:00",
+      "detail": "named the company: 5 of 28 (lowest: Genting 0/1, IHH 0/3, Petronas Chemicals 0/2)",
+      "fetched": 28,
+      "kept": 28,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 21
+    },
+    {
+      "at": "2026-12-17T15:50:20.211520+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: Genting, Maybank, Tenaga",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    },
+    {
       "at": "2026-12-17T01:47:36.751853+00:00",
       "detail": "facts 10; scored 312 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 10,
@@ -83,18 +173,18 @@
     }
   ],
   "counts": {
-    "articles": 58324,
+    "articles": 58535,
     "documents": 0,
     "escalated": 7729,
     "events": 4555,
     "failed_sweeps": 121,
-    "linked": 27829,
-    "observations": 10516,
+    "linked": 27833,
+    "observations": 10531,
     "series": 31,
-    "sweeps": 2347
+    "sweeps": 2357
   },
   "day": "2026-12-17",
-  "generated_at": "2026-12-17 01:48 UTC",
+  "generated_at": "2026-12-17 15:54 UTC",
   "macro": [
     {
       "change": "0.06",
@@ -235,11 +325,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-16",
+          "known_at": "2026-12-17",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-16",
+          "period_end": "2026-12-17",
           "source": "finbert_tone",
-          "value": "0.67"
+          "value": "0.09"
         }
       ],
       "stories": [
@@ -255,13 +345,26 @@
           "quality": 0.65,
           "title": "Mall expansion to lift property earnings by 4% in 2027 \u2014 Maybank",
           "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb2RzWE02aTJaMDJXNmtrcXZVbWF2bzd1QnNCc1A4RndkclpMSWFDUEFvV3Y2bHlMcE1ZNFJEd3lDVGlsZUlkWTZIU3ZyaUtOSVZzTGtXY1ZlNDY4dHM2UWN2SzRwSVpFbTFuNWR2U3hLcXRiVXg3MXZVcTh4M2htQWU5X3NKMVA4cHJiOE40dkYzRGVkMmUtOTZNRFA?oc=5",
+          "domain": "datapost.id",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-17T01:38:00+00:00",
+          "quality": 0.65,
+          "title": "How Can Online Tawarruq Be Verified? \u2014 A Look at Maybank Islamic and JomDana-i",
+          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 1,
-        "polarity_mean": 1.0,
-        "sources": 1,
+        "n": 2,
+        "polarity_mean": 0.5,
+        "sources": 2,
         "uncertainty_mean": 0.0
       },
       "upcoming": []
@@ -275,14 +378,40 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-16",
+          "known_at": "2026-12-17",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-16",
+          "period_end": "2026-12-17",
           "source": "finbert_tone",
-          "value": "0.11"
+          "value": "0.15"
         }
       ],
       "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOFdoYjdJTEJZSGVKNWFLa2J6Q0tvMTlRaDBRN1dDTFZEOW9HVnZ6bExqbW4zdzd2bElMTE8ySXpLMkxpdldacjZlQjk5NmUtWmU4TXpJbFl2UHZObEphVU9YQ3d3QUZ5QkpCZWc3Rnp5NU5rR192aVNmLTg4d2ZTcWliRVU5ajc2N1ZWN09sX0ZGbUFOdDB6eGFCZGxLLWdYY1R1alRoSDZENzF2djFkSm5Sa2ltR3VPdEE?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-17T03:35:00+00:00",
+          "quality": 0.8,
+          "title": "EcoWorld, TNB shares up after announcing joint development",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQODhPZzVFMHFaRmluZjg0d2lZWm5sd294ZGc4NFpycnhMTkdxTDF4WjI3cmJ3czh2RG52UkphTXB0NEl4NEt6Ul9pY0tfZFVfLWdEVHZSM19iWjRVT0lHMlA2NnVLVXA0eE16TVhKVDJIdW14dl9uUk1Qcl9rc2FhNkpyeThZVTB4ellYazV2UGRJWFRmOWpRaXAwSzFTTHZ2dWlFWExSbmo?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-16T22:04:56+00:00",
+          "quality": 0.8,
+          "title": "EcoWorld in TNB CCGT power plant partnership",
+          "uncertainty": 0.0
+        },
         {
           "day": null,
           "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6cHZTSXVYeUpBVlFxZ1pRX19sTWFNUGMtdERmbmpMZmFTTnUwWnJDb2djbDJkdWdUTUUyNDA3RXFUa0UxcDhNWENtYTRPWUdj?oc=5",
@@ -295,13 +424,26 @@
           "quality": 0.8,
           "title": "EcoWorld, TNB, AirAsia, WTK, Paramount, Top Glove, HI Mobility, Cypark, Harn Len, Signature Alliance, Nestcon, FCW & Atrium REIT",
           "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTRWpUX2hJMy1keHgyY182RXBrV3Z4elJ5Vi0wYmN0Q1RJMVlZTWlMclJXek9VS1BjN2tEeUtiWm9YUWRfcEF4YzVqV242UzByd245Q0xRQS1RalRfVGZKUWY3VkgtUWc?oc=5",
+          "domain": "www.tradingview.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-17T13:44:27+00:00",
+          "quality": 0.65,
+          "title": "Dunia Kekurangan 11 Juta Tenaga Kesehatan pada 2030, Binus Buka Sekolah Kesehatan",
+          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 1,
+        "n": 4,
         "polarity_mean": 0.0,
-        "sources": 1,
+        "sources": 3,
         "uncertainty_mean": 0.0
       },
       "upcoming": []
@@ -355,11 +497,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-16",
+          "known_at": "2026-12-17",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-16",
           "source": "finbert_tone",
-          "value": "0.73"
+          "value": "0.70"
         }
       ],
       "stories": [
@@ -395,11 +537,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-16",
+          "known_at": "2026-12-17",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-16",
           "source": "finbert_tone",
-          "value": "0.35"
+          "value": "0.13"
         }
       ],
       "stories": [

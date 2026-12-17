@@ -1,18 +1,22 @@
 # Digest 2026-12-17
 
-Generated 2026-12-17 01:48 UTC · slot `all` · 58324 articles in the corpus, 10516 observations, 4555 events in the fact book.
+Generated 2026-12-17 15:54 UTC · slot `all` · 58535 articles in the corpus, 10531 observations, 4555 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- tone: 1 stories from 1 sources, polarity +1.00, peak intensity 0.00, uncertainty 0.00 · 1 escalated
+- tone: 2 stories from 2 sources, polarity +0.50, peak intensity 0.00, uncertainty 0.00 · 1 escalated
 - 2026-12-16 bworldonline.com — Mall expansion to lift property earnings by 4% in 2027 — Maybank [q 0.65, tone +1.0] ★
-- snapshot: FinBERT headline tone 0.67 (finbert_tone, 2026-12-16)
+- 2026-12-17 datapost.id — How Can Online Tawarruq Be Verified? — A Look at Maybank Islamic and JomDana-i [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.09 (finbert_tone, 2026-12-17)
 
 ### Tenaga (MYX:5347)
-- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- tone: 4 stories from 3 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-17 www.thestar.com.my — EcoWorld, TNB shares up after announcing joint development [q 0.80, tone +0.0]
+- 2026-12-16 www.thestar.com.my — EcoWorld in TNB CCGT power plant partnership [q 0.80, tone +0.0]
 - 2026-12-16 theedgemalaysia.com — EcoWorld, TNB, AirAsia, WTK, Paramount, Top Glove, HI Mobility, Cypark, Harn Len, Signature Alliance, Nestcon, FCW & Atrium REIT [q 0.80, tone +0.0]
-- snapshot: FinBERT headline tone 0.11 (finbert_tone, 2026-12-16)
+- 2026-12-17 www.tradingview.com — Dunia Kekurangan 11 Juta Tenaga Kesehatan pada 2030, Binus Buka Sekolah Kesehatan [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.15 (finbert_tone, 2026-12-17)
 
 ### Petronas Chemicals (MYX:5183)
 - quiet: nothing collected for this name in the window
@@ -23,14 +27,14 @@ Generated 2026-12-17 01:48 UTC · slot `all` · 58324 articles in the corpus, 10
 ### Press Metal (MYX:8869)
 - tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 1.00 · 1 escalated
 - 2026-12-16 www.alcircle.com — Press Metal expects alumina supply coverage to reach 75% by 2027 [q 0.65, tone +0.0] ★
-- snapshot: FinBERT headline tone 0.73 (finbert_tone, 2026-12-16)
+- snapshot: FinBERT headline tone 0.70 (finbert_tone, 2026-12-17)
 
 ### Genting (MYX:3182)
 - tone: 3 stories from 3 sources, polarity +0.33, peak intensity 0.00, uncertainty 0.07 · 2 escalated
 - 2026-12-16 (date only) nst.com.my — BT Morning Bell Dec 15, 2026 [WATCH] [q 1.00, tone +0.0] ★
 - 2026-12-16 (date only) www.tipranks.com — Genting Berhad Shareholders Approve Proposed Rights Issue to Raise Approximately RM1,250 Million at Dec. 15, 2026 EGM - TipRanks.com [q 0.85, tone +1.0] ★
 - 2026-12-17 (date only) www.thestar.com.my — Bleeding continues on Bursa as foreign funds exit [q 1.00, tone +0.0]
-- snapshot: FinBERT headline tone 0.35 (finbert_tone, 2026-12-16)
+- snapshot: FinBERT headline tone 0.13 (finbert_tone, 2026-12-17)
 
 ### NVIDIA (XNAS:NVDA)
 - tone: 113 stories from 40 sources, polarity -0.05, peak intensity 0.33, uncertainty 0.10 · 27 escalated
@@ -94,6 +98,16 @@ Generated 2026-12-17 01:48 UTC · slot `all` · 58324 articles in the corpus, 10
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 15:50 | finbert_tone | ok | 12 | 0 | 0 | facts 10; scored 16 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
+| 15:50 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 15:50 | twse_openapi | ok | 8 | 0 | 0 | facts 5;  |
+| 15:50 | jin10_flash | degraded | 20 | 18 | 18 | facts 0; window not covered back to 2026-12-17 01:47Z; the oldest item read is 2 |
+| 15:50 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 15:50 | nst_business | degraded | 150 | 135 | 123 | window overflow: all 150 dated items are newer than the window's start (2026-12- |
+| 15:50 | fmt_business | ok | 49 | 49 | 49 |  |
+| 15:50 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Petronas Chemicals, IHH, Press Metal, Genting, Maybank, Tenaga |
+| 15:50 | google_news | ok | 28 | 28 | 21 | named the company: 5 of 28 (lowest: Genting 0/1, IHH 0/3, Petronas Chemicals 0/2 |
+| 15:50 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 | 01:47 | finbert_tone | ok | 10 | 0 | 0 | facts 10; scored 312 titles with Xenova/finbert@8f269abebfdd onnx/model_quantize |
 | 01:47 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
 | 01:47 | jin10_flash | degraded | 18 | 18 | 17 | facts 0; window not covered back to 2026-12-16 21:20Z; the oldest item read is 2 |
