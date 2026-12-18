@@ -1,6 +1,96 @@
 {
   "collection": [
     {
+      "at": "2026-12-18T15:47:26.643684+00:00",
+      "detail": "facts 10; scored 11 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 12,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-18T15:47:26.220911+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-18T15:47:26.219499+00:00",
+      "detail": "facts 5; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-18T15:47:21.635710+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-18 00:34Z; the oldest item read is 2026-12-18 15:00Z, so 14.4h of the window was never served",
+      "fetched": 18,
+      "kept": 18,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 16
+    },
+    {
+      "at": "2026-12-18T15:47:20.521939+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-18T15:47:17.712004+00:00",
+      "detail": "page 2 starts 4.7h before page 1 ends (2026-12-18 06:16Z under 2026-12-18 11:00Z): the items between were served by neither",
+      "fetched": 150,
+      "kept": 143,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 138
+    },
+    {
+      "at": "2026-12-18T15:47:12.581687+00:00",
+      "detail": "window overflow: all 50 dated items are newer than the window's start (2026-12-17 15:50Z); the oldest is 2026-12-17 23:00Z, so 7.2h scrolled off unseen",
+      "fetched": 50,
+      "kept": 50,
+      "source": "fmt_business",
+      "status": "degraded",
+      "stored": 50
+    },
+    {
+      "at": "2026-12-18T15:47:11.719367+00:00",
+      "detail": "read but empty: IHH, Press Metal, Genting, Maybank, Tenaga, Petronas Chemicals",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-18T15:47:10.615243+00:00",
+      "detail": "named the company: 9 of 30 (lowest: Maybank 0/2, Press Metal 0/3, Tenaga 1/5)",
+      "fetched": 32,
+      "kept": 30,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 24
+    },
+    {
+      "at": "2026-12-18T15:47:06.815073+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: Petronas Chemicals, IHH, Press Metal",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    },
+    {
       "at": "2026-12-18T00:34:46.672795+00:00",
       "detail": "facts 8; scored 276 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 8,
@@ -83,18 +173,18 @@
     }
   ],
   "counts": {
-    "articles": 59070,
+    "articles": 59321,
     "documents": 0,
-    "escalated": 7806,
+    "escalated": 7816,
     "events": 4561,
     "failed_sweeps": 121,
-    "linked": 28119,
-    "observations": 10594,
+    "linked": 28152,
+    "observations": 10609,
     "series": 31,
-    "sweeps": 2370
+    "sweeps": 2380
   },
   "day": "2026-12-18",
-  "generated_at": "2026-12-18 00:35 UTC",
+  "generated_at": "2026-12-18 15:49 UTC",
   "macro": [
     {
       "change": "-0.02",
@@ -235,7 +325,7 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-17",
+          "known_at": "2026-12-18",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-17",
           "source": "finbert_tone",
@@ -255,14 +345,27 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-17",
+          "known_at": "2026-12-18",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-17",
+          "period_end": "2026-12-18",
           "source": "finbert_tone",
           "value": "0.15"
         }
       ],
       "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPclpUOHhrLUZOSll4Vzc3Z3JETDNpbWxUdWhzZEJwMElLWkw3MXA4ZlVHRFRKcVZaOFcyVlVxYlNIVTVISC0ySG5OUGpHcVJvODJZbWxZamJEc0w5MVRHNDNtLU8wRnhNVjFDZHcxazJBNEwyVnVZXzFjNFpEaWpDZE10ODhjcXpQSW5vdGpuNjZMVW9YZF81S2NQNGg?oc=5",
+          "domain": "www.edgeprop.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-18T05:39:52+00:00",
+          "quality": 0.65,
+          "title": "IWCity's appeal in RM76.56m TNB undersea cable suit set for Jan 4",
+          "uncertainty": 0.0
+        },
         {
           "day": null,
           "doc_id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTRWpUX2hJMy1keHgyY182RXBrV3Z4elJ5Vi0wYmN0Q1RJMVlZTWlMclJXek9VS1BjN2tEeUtiWm9YUWRfcEF4YzVqV242UzByd245Q0xRQS1RalRfVGZKUWY3VkgtUWc?oc=5",
@@ -279,9 +382,9 @@
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 1,
+        "n": 2,
         "polarity_mean": 0.0,
-        "sources": 1,
+        "sources": 2,
         "uncertainty_mean": 0.0
       },
       "upcoming": []
@@ -315,15 +418,35 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-15",
+          "known_at": "2026-12-18",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-14",
+          "period_end": "2026-12-17",
           "source": "finbert_tone",
-          "value": "0.08"
+          "value": "0.12"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONldXS0xyVXE5Q09sQkpyYUVrZE41R3FEQkRLcWVMSkJsVm5jaXpNZG9vWG5QdGFFUi1zaUZlT2dkRjg0cnYwY1Q3RFZPM1c0aFpkOV9VNzdwUXNlY3dULWs5clIwRGNzanprYlJ2QU0tV3EyMGlxa2piRUpEdGItYUJ6Y3dCRmdDT1k2NlVQOEl4R1IyQmw0bWc3dG52Z29ldGk0SERyWVpDWmFxYlR0V3hOaU9GOFMw?oc=5",
+          "domain": "www.ndtvprofit.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-17T23:10:51+00:00",
+          "quality": 0.65,
+          "title": "Fortis Healthcare: Binding Pact With Manipal Health Prevented Fortis From Engaging With IHH",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 1,
+        "polarity_mean": 0.0,
+        "sources": 1,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -348,27 +471,138 @@
     },
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 3,
       "events": [],
       "instrument_id": "MYX:3182",
       "label": "Genting",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-17",
+          "known_at": "2026-12-18",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-16",
+          "period_end": "2026-12-18",
           "source": "finbert_tone",
-          "value": "0.13"
+          "value": "0.07"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": "2026-12-18",
+          "doc_id": "web_search:https://www.businesstoday.com.my/2026/12/18/bursa-climbs-as-benchmark-index-advances-to-1516/",
+          "domain": "www.businesstoday.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-18T15:48:56.659193+00:00",
+          "quality": 1.0,
+          "title": "Bursa Climbs As Benchmark Index Advances To 1,516",
+          "uncertainty": 0.0
+        },
+        {
+          "day": "2026-12-18",
+          "doc_id": "web_search:https://www.malaymail.com/news/money/2026/12/18/bursa-malaysia-snaps-13-day-losing-streak-with-late-surge-on-heavyweight-buying/247736",
+          "domain": "www.malaymail.com",
+          "escalated": true,
+          "intensity": 0.3333333333333333,
+          "kind": "",
+          "polarity": 0.6,
+          "published_at": "2026-12-18T15:48:56.659193+00:00",
+          "quality": 1.0,
+          "title": "Bursa Malaysia snaps 13-day losing streak with late surge on heavyweight buying",
+          "uncertainty": 0.0
+        },
+        {
+          "day": "2026-12-18",
+          "doc_id": "web_search:https://emergingmarketskeptic.substack.com/p/emerging-markets-week-december-14-18-2026",
+          "domain": "emergingmarketskeptic.substack.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-18T15:48:56.659193+00:00",
+          "quality": 0.85,
+          "title": "Emerging Market Links + The Week Ahead (December 14-18, 2026)",
+          "uncertainty": 0.3676470588235294
+        },
+        {
+          "day": "2026-12-18",
+          "doc_id": "web_search:https://www.businesstoday.com.my/2026/12/18/genting-chairman-tan-sri-lim-kok-thay-acquires-26-million-shares-after-30-drop-in-price/",
+          "domain": "www.businesstoday.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-18T15:48:56.659193+00:00",
+          "quality": 1.0,
+          "title": "Genting Chairman Tan Sri Lim Kok Thay Acquires 26 Million Shares After 30% Drop In Price",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVWhKaDYyMm91NjNkcmJyTmE1azZJRkRxdmtqX3pnM2c2a0VhU2lTa25VSm9uTU9yQmhxRlRLbnU3cEtwOGdGYjBlUHVoMFJhVW1iZGFZdG1ZNThER1RQYTZfUjViZWJrS2tOMTJOaHU5MFRCNVNBc3ZRcklWYkgyaEpzZks4eElFNDJlRUpEOUlkY2xPYVdIVDV3Z3Y?oc=5",
+          "domain": "igamingbusiness.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-18T10:40:30+00:00",
+          "quality": 0.65,
+          "title": "Genting reopens Reading casino after \u00a32 million refurbishment",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU1dHcDhaQTNBQTFOUXRxQzN2ejZYWGxNMUJsd2pkeDVDMWlUaGF3by15anZDTkVNYnhjYlA4bXRJcTBFSDRXSVhNWHJEaXBCcFJ6N1JNQUtaV1lKbGJIVzF2d1BqcV9jWk14QW10SkVqam1OX3AtR29hZVpaNzlDcko2dW9NVW85NXFMT19vb1JLSDRSZEFoa3NDUFEycHFqSU5RbUpmUnpXUQ?oc=5",
+          "domain": "news.worldcasinodirectory.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-18T10:36:42+00:00",
+          "quality": 0.65,
+          "title": "Genting's \u00a340M London Trocadero Casino to Open in Oct 2027",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNmRfM0hnU2lhdnVuYnhYbVdIZHdhM0NJVGZJZHFUZTkwNjM3czEwTnc5eTZHTnVkX013Q0FONms2M1BtSWxONXlqbS1LbTFmYnU5VHQ1TGJPVlE2WUwyQkMtOXl4aVVwQWh0UHQxS09uZUdfUUg4RlVqQzg3cExLdDJBemNRQl9vbkdQSmdCNmFGd1BRNUN4UDJVT08?oc=5",
+          "domain": "www.moomoo.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-18T09:34:45+00:00",
+          "quality": 0.65,
+          "title": "SG Movers for Friday: Genting Sing Was the Top Gainer",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTDZZUmhqa0pEWFVSYUxVZnVHTkg2aG9ScjFERmpCMWwwdzVTZ3EyN0g1M2lUYlBJaWtEcmsxd1pwWW0tZFc4VGVWbTJ3bmVkRzdLUG5sOVRPUnoxeDAybnB3V1prMkNZdnF3Z3EyN3p5TTFtTzBfTFcxUGxwWDZXejRzazBIRnVkSmRRTDJseXlvd21DU3o1d21IVnVMOURZdk01SE9abXdBdk0yQ0RrZm91OE0tNEFMMUk3NUZ0QzE?oc=5",
+          "domain": "www.ad-hoc-news.de",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-18T00:50:21+00:00",
+          "quality": 0.65,
+          "title": "Genting stock: Shareholders approve MYR 1.25 billion rights issue",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.333,
+        "n": 9,
+        "polarity_mean": -0.156,
+        "sources": 8,
+        "uncertainty_mean": 0.041
+      },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 29,
+      "escalated": 35,
       "events": [],
       "instrument_id": "XNAS:NVDA",
       "label": "NVIDIA",
@@ -512,6 +746,32 @@
       ],
       "stories": [
         {
+          "day": "2026-12-18",
+          "doc_id": "web_search:https://finance.yahoo.com/technology/ai/articles/nvidia-proposes-revenue-sharing-terms-184055921.html",
+          "domain": "finance.yahoo.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-18T15:49:25.489293+00:00",
+          "quality": 1.0,
+          "title": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://www.freemalaysiatoday.com/category/opinion/2026/12/18/jensen-huang-got-his-job-back-will-malaysia-s-data-centres-get-their-chips-back",
+          "domain": "www.freemalaysiatoday.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-18T01:00:00+00:00",
+          "quality": 1.0,
+          "title": "Jensen Huang got his job back. Will Malaysia\u2019s data centres get their chips back?",
+          "uncertainty": 0.0
+        },
+        {
           "day": null,
           "doc_id": "https://finance.yahoo.com/markets/stocks/articles/apollo-stock-ai-financing-wave-231928391.html?.tsrc=rss",
           "domain": "finance.yahoo.com",
@@ -538,90 +798,64 @@
           "uncertainty": 0.12626262626262627
         },
         {
-          "day": null,
-          "doc_id": "marketaux:https://theetfbully.com/2026/12/the-bulls-are-back-but-the-economy-didnt-get-the-memo/",
-          "domain": "theetfbully.com",
+          "day": "2026-12-18",
+          "doc_id": "web_search:https://wkzo.com/2026/12/17/trading-day-nvidia-supercharges-wall-street-surge/",
+          "domain": "wkzo.com",
           "escalated": true,
           "intensity": 0.3333333333333333,
-          "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-12-17T22:11:44+00:00",
-          "quality": 0.85,
-          "title": "The Bulls Are Back, But The Economy Didn\u2019t Get The Memo",
-          "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "https://www.tikr.com/blog/nebius-soars-10-as-anthropics-17-billion-chip-loan-talks-lift-neoclouds?ref=yahoofinance&tlnk=yf-261217-4rm7gv4c&.tsrc=rss",
-          "domain": "www.tikr.com",
-          "escalated": true,
-          "intensity": 0.0,
           "kind": "",
           "polarity": 1.0,
-          "published_at": "2026-12-17T22:04:00+00:00",
+          "published_at": "2026-12-18T15:49:25.489293+00:00",
           "quality": 0.85,
-          "title": "Nebius Soars 10% as Anthropic\u2019s $17 Billion Chip Loan Talks Lift Neoclouds",
+          "title": "Trading Day: Nvidia supercharges Wall Street surge",
           "uncertainty": 0.0
         },
         {
-          "day": null,
-          "doc_id": "finnhub:144694976",
-          "domain": "Yahoo",
+          "day": "2026-12-18",
+          "doc_id": "web_search:https://www.kucoin.com/news/flash/us-markets-rally-as-nasdaq-surges-4-14-and-nvidia-jumps-11-9",
+          "domain": "www.kucoin.com",
           "escalated": true,
           "intensity": 0.3333333333333333,
           "kind": "",
           "polarity": 0.0,
-          "published_at": "2026-12-17T19:34:53+00:00",
+          "published_at": "2026-12-18T15:49:25.489293+00:00",
           "quality": 0.85,
-          "title": "Is The AI Boom Over?",
+          "title": "US Markets Rally as Nasdaq Surges 4.14% and Nvidia Jumps 11.9%",
           "uncertainty": 0.0
         },
         {
-          "day": null,
-          "doc_id": "finnhub:144694973",
-          "domain": "Yahoo",
+          "day": "2026-12-17",
+          "doc_id": "web_search:https://price-target.com/2026/12/17/180907/",
+          "domain": "price-target.com",
           "escalated": true,
           "intensity": 0.0,
           "kind": "",
           "polarity": -1.0,
-          "published_at": "2026-12-17T18:43:33+00:00",
+          "published_at": "2026-12-18T04:59:59+00:00",
           "quality": 0.85,
-          "title": "Takeaways from Lutnick testimony, economic warning signs on Wall Street",
+          "title": "Wells Fargo Lowers NVIDIA Price Target to $200",
           "uncertainty": 0.0
         },
         {
-          "day": null,
-          "doc_id": "marketaux:https://www.gurufocus.com/news/9262254/navitas-semiconductor-nvts-jumps-11-on-xfab-expansion-valuation-stays-stretched",
-          "domain": "gurufocus.com",
+          "day": "2026-12-17",
+          "doc_id": "web_search:https://www.tipranks.com/news/the-fly/trump-says-nvidia-ceo-ten-years-ahead-of-competitors-bloomberg-reports-thefly-news",
+          "domain": "www.tipranks.com",
           "escalated": true,
           "intensity": 0.0,
           "kind": "",
-          "polarity": 1.0,
-          "published_at": "2026-12-17T17:56:35+00:00",
+          "polarity": -1.0,
+          "published_at": "2026-12-18T04:59:59+00:00",
           "quality": 0.85,
-          "title": "Navitas Semiconductor (NVTS) Jumps 11% on X-FAB Expansion; Valuation Stays Stretched",
-          "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "finnhub:144692248",
-          "domain": "Yahoo",
-          "escalated": true,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-12-17T15:36:48+00:00",
-          "quality": 0.85,
-          "title": "If the AI Boom Holds, 2028 Capex Gets \u201cRevised to 2 Trillion,\u201d per Sonu Varghese. Nvidia Needs That Case",
-          "uncertainty": 0.9146341463414633
+          "title": "Trump says Nvidia CEO \u2018ten years ahead\u2019 of competitors, Bloomberg reports - TipRanks.com",
+          "uncertainty": 0.18656716417910446
         }
       ],
       "tone": {
         "intensity_max": 0.667,
-        "n": 107,
-        "polarity_mean": 0.097,
-        "sources": 38,
-        "uncertainty_mean": 0.058
+        "n": 122,
+        "polarity_mean": 0.077,
+        "sources": 48,
+        "uncertainty_mean": 0.054
       },
       "upcoming": []
     },

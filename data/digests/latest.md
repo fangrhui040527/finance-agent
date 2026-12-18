@@ -1,6 +1,6 @@
 # Digest 2026-12-18
 
-Generated 2026-12-18 00:35 UTC · slot `all` · 59070 articles in the corpus, 10594 observations, 4561 events in the fact book.
+Generated 2026-12-18 15:49 UTC · slot `all` · 59321 articles in the corpus, 10609 observations, 4561 events in the fact book.
 
 ## The book
 
@@ -8,32 +8,44 @@ Generated 2026-12-18 00:35 UTC · slot `all` · 59070 articles in the corpus, 10
 - quiet: nothing collected for this name in the window
 
 ### Tenaga (MYX:5347)
-- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- tone: 2 stories from 2 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-18 www.edgeprop.my — IWCity's appeal in RM76.56m TNB undersea cable suit set for Jan 4 [q 0.65, tone +0.0]
 - 2026-12-17 www.tradingview.com — Dunia Kekurangan 11 Juta Tenaga Kesehatan pada 2030, Binus Buka Sekolah Kesehatan [q 0.65, tone +0.0]
-- snapshot: FinBERT headline tone 0.15 (finbert_tone, 2026-12-17)
+- snapshot: FinBERT headline tone 0.15 (finbert_tone, 2026-12-18)
 
 ### Petronas Chemicals (MYX:5183)
 - quiet: nothing collected for this name in the window
 
 ### IHH (MYX:5225)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-17 www.ndtvprofit.com — Fortis Healthcare: Binding Pact With Manipal Health Prevented Fortis From Engaging With IHH [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.12 (finbert_tone, 2026-12-18)
 
 ### Press Metal (MYX:8869)
 - quiet: nothing collected for this name in the window
 
 ### Genting (MYX:3182)
-- quiet: nothing collected for this name in the window
+- tone: 9 stories from 8 sources, polarity -0.16, peak intensity 0.33, uncertainty 0.04 · 3 escalated
+- 2026-12-18 (date only) www.businesstoday.com.my — Bursa Climbs As Benchmark Index Advances To 1,516 [q 1.00, tone -1.0] ★
+- 2026-12-18 (date only) www.malaymail.com — Bursa Malaysia snaps 13-day losing streak with late surge on heavyweight buying [q 1.00, tone +0.6] ★
+- 2026-12-18 (date only) emergingmarketskeptic.substack.com — Emerging Market Links + The Week Ahead (December 14-18, 2026) [q 0.85, tone -1.0] ★
+- 2026-12-18 (date only) www.businesstoday.com.my — Genting Chairman Tan Sri Lim Kok Thay Acquires 26 Million Shares After 30% Drop In Price [q 1.00, tone +0.0]
+- 2026-12-18 igamingbusiness.com — Genting reopens Reading casino after £2 million refurbishment [q 0.65, tone +0.0]
+- 2026-12-18 news.worldcasinodirectory.com — Genting's £40M London Trocadero Casino to Open in Oct 2027 [q 0.65, tone +0.0]
+- 2026-12-18 www.moomoo.com — SG Movers for Friday: Genting Sing Was the Top Gainer [q 0.65, tone +0.0]
+- 2026-12-18 www.ad-hoc-news.de — Genting stock: Shareholders approve MYR 1.25 billion rights issue [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.07 (finbert_tone, 2026-12-18)
 
 ### NVIDIA (XNAS:NVDA)
-- tone: 107 stories from 38 sources, polarity +0.10, peak intensity 0.67, uncertainty 0.06 · 29 escalated
+- tone: 122 stories from 48 sources, polarity +0.08, peak intensity 0.67, uncertainty 0.05 · 35 escalated
+- 2026-12-18 (date only) finance.yahoo.com — Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers [q 1.00, tone +0.0] ★
+- 2026-12-18 www.freemalaysiatoday.com — Jensen Huang got his job back. Will Malaysia’s data centres get their chips back? [q 1.00, tone +0.0] ★
 - 2026-12-17 finance.yahoo.com — Apollo Stock And The AI Financing Wave What Comes Next [q 1.00, tone +0.0] ★
 - 2026-12-17 finance.yahoo.com — Nvidia Stock Rally Puts These 3 AI Chip Shares Back On The Radar [q 1.00, tone +1.0] ★
-- 2026-12-17 theetfbully.com — The Bulls Are Back, But The Economy Didn’t Get The Memo [q 0.85, tone +0.0] ★
-- 2026-12-17 www.tikr.com — Nebius Soars 10% as Anthropic’s $17 Billion Chip Loan Talks Lift Neoclouds [q 0.85, tone +1.0] ★
-- 2026-12-17 Yahoo — Is The AI Boom Over? [q 0.85, tone +0.0] ★
-- 2026-12-17 Yahoo — Takeaways from Lutnick testimony, economic warning signs on Wall Street [q 0.85, tone -1.0] ★
-- 2026-12-17 gurufocus.com — Navitas Semiconductor (NVTS) Jumps 11% on X-FAB Expansion; Valuation Stays Stretched [q 0.85, tone +1.0] ★
-- 2026-12-17 Yahoo — If the AI Boom Holds, 2028 Capex Gets “Revised to 2 Trillion,” per Sonu Varghese. Nvidia Needs That Case [q 0.85, tone +0.0] ★
+- 2026-12-18 (date only) wkzo.com — Trading Day: Nvidia supercharges Wall Street surge [q 0.85, tone +1.0] ★
+- 2026-12-18 (date only) www.kucoin.com — US Markets Rally as Nasdaq Surges 4.14% and Nvidia Jumps 11.9% [q 0.85, tone +0.0] ★
+- 2026-12-17 (date only) price-target.com — Wells Fargo Lowers NVIDIA Price Target to $200 [q 0.85, tone -1.0] ★
+- 2026-12-17 (date only) www.tipranks.com — Trump says Nvidia CEO ‘ten years ahead’ of competitors, Bloomberg reports - TipRanks.com [q 0.85, tone -1.0] ★
 - snapshot: P/E (ttm) 13.08 (finnhub, 2026-12-18) · P/B 28.81 (finnhub, 2026-12-18) · EPS (ttm) 9.31 (finnhub, 2026-12-18) · dividend yield 0.03 (finnhub, 2026-12-18) · beta 2.42 (finnhub, 2026-12-18) · 52w high 243.37 (finnhub, 2026-12-18) · 52w low 118.25 (finnhub, 2026-12-18) · target (consensus) 246.18 (fmp, 2026-12-17) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment -0.16 (marketaux_news, 2026-12-16) · FinBERT headline tone 0.19 (finbert_tone, 2026-12-18) · revenue (last quarter) 115.84bn (sec_xbrl, 2026-12-09) · net income (last quarter) 65.29bn (sec_xbrl, 2026-12-09) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
 
 ### Apple (XNAS:AAPL)
@@ -87,6 +99,16 @@ Generated 2026-12-18 00:35 UTC · slot `all` · 59070 articles in the corpus, 10
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 15:47 | finbert_tone | ok | 12 | 0 | 0 | facts 10; scored 11 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
+| 15:47 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 15:47 | twse_openapi | ok | 8 | 0 | 0 | facts 5;  |
+| 15:47 | jin10_flash | degraded | 18 | 18 | 16 | facts 0; window not covered back to 2026-12-18 00:34Z; the oldest item read is 2 |
+| 15:47 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 15:47 | nst_business | degraded | 150 | 143 | 138 | page 2 starts 4.7h before page 1 ends (2026-12-18 06:16Z under 2026-12-18 11:00Z |
+| 15:47 | fmt_business | degraded | 50 | 50 | 50 | window overflow: all 50 dated items are newer than the window's start (2026-12-1 |
+| 15:47 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: IHH, Press Metal, Genting, Maybank, Tenaga, Petronas Chemicals |
+| 15:47 | google_news | ok | 32 | 30 | 24 | named the company: 9 of 30 (lowest: Maybank 0/2, Press Metal 0/3, Tenaga 1/5) |
+| 15:47 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 | 00:34 | finbert_tone | ok | 8 | 0 | 0 | facts 8; scored 276 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
 | 00:34 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
 | 00:34 | jin10_flash | degraded | 18 | 18 | 18 | facts 0; window not covered back to 2026-12-17 18:01Z; the oldest item read is 2 |
