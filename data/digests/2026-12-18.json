@@ -1,6 +1,42 @@
 {
   "collection": [
     {
+      "at": "2026-12-18T17:50:03.034979+00:00",
+      "detail": "facts 0; ",
+      "fetched": 450,
+      "kept": 0,
+      "source": "dbnomics",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-18T17:50:01.316307+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-18 15:47Z; the oldest item read is 2026-12-18 17:13Z, so 1.4h of the window was never served",
+      "fetched": 21,
+      "kept": 20,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 16
+    },
+    {
+      "at": "2026-12-18T17:50:00.262633+00:00",
+      "detail": "facts 9; release calendar: 'FOMC Press Release' listed on 14 days of the fortnight - a daily table, not a scheduled print; not stored as a release",
+      "fetched": 491,
+      "kept": 0,
+      "source": "fred",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-18T17:49:51.975155+00:00",
+      "detail": "facts 13; fmp /earnings is outside the plan (HTTP 402); not collected for NVDA, AAPL, MSFT",
+      "fetched": 4071,
+      "kept": 0,
+      "source": "fmp",
+      "status": "ok",
+      "stored": 0
+    },
+    {
       "at": "2026-12-18T15:47:26.643684+00:00",
       "detail": "facts 10; scored 11 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 12,
@@ -173,26 +209,26 @@
     }
   ],
   "counts": {
-    "articles": 59321,
+    "articles": 59337,
     "documents": 0,
     "escalated": 7816,
-    "events": 4561,
+    "events": 4562,
     "failed_sweeps": 121,
     "linked": 28152,
-    "observations": 10609,
+    "observations": 10621,
     "series": 31,
-    "sweeps": 2380
+    "sweeps": 2384
   },
   "day": "2026-12-18",
-  "generated_at": "2026-12-18 15:49 UTC",
+  "generated_at": "2026-12-18 17:50 UTC",
   "macro": [
     {
-      "change": "-0.02",
-      "obs_date": "2026-12-16",
+      "change": "-0.18",
+      "obs_date": "2026-12-17",
       "series_id": "BAMLH0A0HYM2",
       "source": "fred",
       "title": "ICE BofA US high-yield option-adjusted spread, %",
-      "value": "3.89"
+      "value": "3.71"
     },
     {
       "change": "0",
@@ -228,27 +264,27 @@
     },
     {
       "change": "0",
-      "obs_date": "2026-12-15",
+      "obs_date": "2026-12-16",
       "series_id": "DFF",
       "source": "fred",
       "title": "Federal funds effective rate, %",
       "value": "4.14"
     },
     {
-      "change": "-0.02",
-      "obs_date": "2026-12-15",
+      "change": "0.06",
+      "obs_date": "2026-12-16",
       "series_id": "DGS10",
       "source": "fred",
       "title": "10-year Treasury yield, %",
-      "value": "4.84"
+      "value": "4.90"
     },
     {
-      "change": "-0.05",
-      "obs_date": "2026-12-15",
+      "change": "0.04",
+      "obs_date": "2026-12-16",
       "series_id": "DGS2",
       "source": "fred",
       "title": "2-year Treasury yield, %",
-      "value": "4.67"
+      "value": "4.71"
     },
     {
       "change": "0.1",
@@ -267,36 +303,36 @@
       "value": "125.16"
     },
     {
-      "change": "342.07",
-      "obs_date": "2026-12-16",
+      "change": "971.68",
+      "obs_date": "2026-12-17",
       "series_id": "NASDAQCOM",
       "source": "fred",
       "title": "NASDAQ Composite, index level",
-      "value": "23,448.50"
+      "value": "24,420.18"
     },
     {
-      "change": "-222.1734",
-      "obs_date": "2026-10-01",
+      "change": "30.7629",
+      "obs_date": "2026-11-01",
       "series_id": "PALUMUSDM",
       "source": "fred",
       "title": "Aluminium, USD per tonne (IMF PCPS via FRED)",
-      "value": "3,060.88"
+      "value": "3,091.64"
     },
     {
-      "change": "80.62",
-      "obs_date": "2026-12-16",
+      "change": "222.52",
+      "obs_date": "2026-12-17",
       "series_id": "SP500",
       "source": "fred",
       "title": "S&P 500, index level",
-      "value": "6,974.08"
+      "value": "7,196.60"
     },
     {
-      "change": "0.02",
-      "obs_date": "2026-12-16",
+      "change": "-0.01",
+      "obs_date": "2026-12-17",
       "series_id": "T10Y2Y",
       "source": "fred",
       "title": "10y minus 2y Treasury spread, %",
-      "value": "0.19"
+      "value": "0.18"
     },
     {
       "change": "-0.1",
@@ -307,12 +343,12 @@
       "value": "4"
     },
     {
-      "change": "-1.63",
-      "obs_date": "2026-12-16",
+      "change": "-3.39",
+      "obs_date": "2026-12-17",
       "series_id": "VIXCLS",
       "source": "fred",
       "title": "CBOE VIX, index",
-      "value": "23.77"
+      "value": "20.38"
     }
   ],
   "names": [
@@ -603,7 +639,15 @@
     {
       "earnings": [],
       "escalated": 35,
-      "events": [],
+      "events": [
+        {
+          "kind": "rating_reiteration",
+          "source": "fmp",
+          "title": "Wells Fargo maintain Overweight",
+          "url": "",
+          "when": "2026-12-17T00:00:00+00:00"
+        }
+      ],
       "instrument_id": "XNAS:NVDA",
       "label": "NVIDIA",
       "snapshot": [
@@ -665,7 +709,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-17",
+          "known_at": "2026-12-18",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",
@@ -939,7 +983,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-17",
+          "known_at": "2026-12-18",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",
@@ -1198,7 +1242,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-17",
+          "known_at": "2026-12-18",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",
