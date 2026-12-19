@@ -1,6 +1,96 @@
 {
   "collection": [
     {
+      "at": "2026-12-19T15:00:24.966025+00:00",
+      "detail": "facts 7; scored 13 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 8,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-19T15:00:24.452021+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-19T15:00:24.450246+00:00",
+      "detail": "facts 5; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-19T15:00:23.443108+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-19 00:29Z; the oldest item read is 2026-12-19 13:45Z, so 13.3h of the window was never served",
+      "fetched": 19,
+      "kept": 18,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 17
+    },
+    {
+      "at": "2026-12-19T15:00:11.121020+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-19T15:00:09.509471+00:00",
+      "detail": "page 2 starts 5.8h before page 1 ends (2026-12-19 01:47Z under 2026-12-19 07:38Z): the items between were served by neither",
+      "fetched": 84,
+      "kept": 83,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 82
+    },
+    {
+      "at": "2026-12-19T15:00:07.254159+00:00",
+      "detail": "",
+      "fetched": 37,
+      "kept": 37,
+      "source": "fmt_business",
+      "status": "ok",
+      "stored": 36
+    },
+    {
+      "at": "2026-12-19T15:00:06.835138+00:00",
+      "detail": "read but empty: Genting, Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-19T15:00:06.418002+00:00",
+      "detail": "read but empty: Petronas Chemicals, Press Metal; named the company: 4 of 7 (lowest: IHH 0/1, Tenaga 0/1, Genting 2/3)",
+      "fetched": 7,
+      "kept": 7,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 7
+    },
+    {
+      "at": "2026-12-19T15:00:03.767926+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: IHH, Press Metal, Genting",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    },
+    {
       "at": "2026-12-19T00:29:31.073708+00:00",
       "detail": "facts 6; scored 219 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 6,
@@ -83,18 +173,18 @@
     }
   ],
   "counts": {
-    "articles": 59731,
+    "articles": 59873,
     "documents": 0,
     "escalated": 7879,
     "events": 4570,
     "failed_sweeps": 121,
-    "linked": 28364,
-    "observations": 10670,
+    "linked": 28370,
+    "observations": 10682,
     "series": 31,
-    "sweeps": 2393
+    "sweeps": 2403
   },
   "day": "2026-12-19",
-  "generated_at": "2026-12-19 00:30 UTC",
+  "generated_at": "2026-12-19 15:00 UTC",
   "macro": [
     {
       "change": "-0.18",
@@ -235,15 +325,48 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-18",
+          "known_at": "2026-12-19",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-17",
+          "period_end": "2026-12-19",
           "source": "finbert_tone",
-          "value": "0.09"
+          "value": "0.57"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQSnN1MkUxZVhCOXplQzk0dEdZRlI0WW03T2FoWk81UlMxWjF5VU1OUjVGeDE1UVRKV2FEUFUwdE1ZQ29iNHJncG01dGxqbVc4NlZYNlJpU2FrYkNGSW5sVllHejJuNm1kSXJfb3pxYVp6TlRjWkpWSWE1d1pFN0RwbjQ5NXdaSk9ySTdhd193SDdETzIxWTRtX3JqVFdkRGo0NXhKOXp0dmp4LXR6N3dwbEo1SGdkZkg0QzlWdklFUkRWbXpRLUdpU1l1LVJmREwzM19oLUFCYlpTa0RsdDNEclI1MUs3SW44TENvUncxelI3UmlGMjktcG5QaFJmd2UteWpfbzRsbTlQY1d0WkNlbHA1WVNGSWcxYXQ1Q0xiaUtaTTh1RDRzbmhpcmhEQTF3TzJUdnhMRUhDdHJBQ0ttaGFPMHg1LU1rdUpzQlh3WVBPTHJPY0I2bXh3?oc=5",
+          "domain": "www.marketscreener.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-19T08:04:04+00:00",
+          "quality": 0.65,
+          "title": "Malayan Banking: Banking and Payment Services Industry Introduces Temporary RM10,000 Per-Transaction Limit as a Precautionary Step to Keep Digital Payments Safe",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmSHRIa21SdjRJaFVldlJKMUJlcGwxeXRNbF9peHIxMk9qTm9UTGdoU1Q4Mkp1T1ZvaFBHTzhJX0p0NVZ5NFYxZTdheURaX2p3R1JqTTlMZDRXU00ySjA3Ug?oc=5",
+          "domain": "www.kaohooninternational.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-19T02:30:25+00:00",
+          "quality": 0.65,
+          "title": "Maybank Sees Thai Construction Revival in 2027, Names STECON as Top Pick",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 2,
+        "polarity_mean": 0.0,
+        "sources": 2,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -255,11 +378,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-18",
+          "known_at": "2026-12-19",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-18",
           "source": "finbert_tone",
-          "value": "0.15"
+          "value": "0.14"
         }
       ],
       "stories": [],
@@ -335,11 +458,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-18",
+          "known_at": "2026-12-19",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-18",
+          "period_end": "2026-12-19",
           "source": "finbert_tone",
-          "value": "0.07"
+          "value": "0.12"
         }
       ],
       "stories": [
@@ -394,14 +517,40 @@
           "quality": 1.0,
           "title": "Genting Chairman Tan Sri Lim Kok Thay Acquires 26 Million Shares After 30% Drop In Price",
           "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORVZMRHVObnNtdEVOcDg0Q1llUVl6VkstcVRGNEZsbkNOalJFQi1BY1hqdVdrNGM1amNTVkYwQi13enFwTXZJMS1GZHNSdnFWalFBV0RtX3VSYVp3RlVmeUtQZ2U2LWk2cTlsc21NTF9hQ3UtXzNGT2VHTzc1cFhSSXhFX3ZOV2ZXY3J6M214RWdPVGpXNWtqaEhFWTBVOFNP?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-19T07:47:25+00:00",
+          "quality": 0.8,
+          "title": "The price of Genting\u2019s global ambitions",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN1V6Rk0wakJtV3VlODBFRWdPM3VNc0JOUFM0d18wRTlsQkpJaU5nVm5hNVltNllRVmZzb3ItNVhJTDRxZFU0T2s3NzQzOFhCU0hUVzdSbk1HWUxUUnMzZGVhWXJjWm1XUUtmeWEzOEZXdkN3Rm1lMlgxM0w5VnN5akVBczEyY3BuM2RzSnhkdC1NZGhua25aZjFTU3hOOXllSjllMndvRkVCRVhOVFNwbg?oc=5",
+          "domain": "www.casino.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-18T18:34:39+00:00",
+          "quality": 0.65,
+          "title": "Genting strengthens UK casino portfolio with \u00a32 million Reading investment",
+          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.333,
-        "n": 4,
-        "polarity_mean": -0.35,
-        "sources": 3,
-        "uncertainty_mean": 0.092
+        "n": 6,
+        "polarity_mean": -0.233,
+        "sources": 5,
+        "uncertainty_mean": 0.061
       },
       "upcoming": []
     },

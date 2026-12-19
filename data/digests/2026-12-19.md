@@ -1,11 +1,14 @@
 # Digest 2026-12-19
 
-Generated 2026-12-19 00:30 UTC · slot `all` · 59731 articles in the corpus, 10670 observations, 4570 events in the fact book.
+Generated 2026-12-19 15:00 UTC · slot `all` · 59873 articles in the corpus, 10682 observations, 4570 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- quiet: nothing collected for this name in the window
+- tone: 2 stories from 2 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-19 www.marketscreener.com — Malayan Banking: Banking and Payment Services Industry Introduces Temporary RM10,000 Per-Transaction Limit as a Precautionary Step to Keep Digital Payments Safe [q 0.65, tone +0.0]
+- 2026-12-19 www.kaohooninternational.com — Maybank Sees Thai Construction Revival in 2027, Names STECON as Top Pick [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.57 (finbert_tone, 2026-12-19)
 
 ### Tenaga (MYX:5347)
 - quiet: nothing collected for this name in the window
@@ -20,12 +23,14 @@ Generated 2026-12-19 00:30 UTC · slot `all` · 59731 articles in the corpus, 10
 - quiet: nothing collected for this name in the window
 
 ### Genting (MYX:3182)
-- tone: 4 stories from 3 sources, polarity -0.35, peak intensity 0.33, uncertainty 0.09 · 3 escalated
+- tone: 6 stories from 5 sources, polarity -0.23, peak intensity 0.33, uncertainty 0.06 · 3 escalated
 - 2026-12-18 (date only) www.businesstoday.com.my — Bursa Climbs As Benchmark Index Advances To 1,516 [q 1.00, tone -1.0] ★
 - 2026-12-18 (date only) www.malaymail.com — Bursa Malaysia snaps 13-day losing streak with late surge on heavyweight buying [q 1.00, tone +0.6] ★
 - 2026-12-18 (date only) emergingmarketskeptic.substack.com — Emerging Market Links + The Week Ahead (December 14-18, 2026) [q 0.85, tone -1.0] ★
 - 2026-12-18 (date only) www.businesstoday.com.my — Genting Chairman Tan Sri Lim Kok Thay Acquires 26 Million Shares After 30% Drop In Price [q 1.00, tone +0.0]
-- snapshot: FinBERT headline tone 0.07 (finbert_tone, 2026-12-18)
+- 2026-12-19 www.thestar.com.my — The price of Genting’s global ambitions [q 0.80, tone +0.0]
+- 2026-12-18 www.casino.com — Genting strengthens UK casino portfolio with £2 million Reading investment [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.12 (finbert_tone, 2026-12-19)
 
 ### NVIDIA (XNAS:NVDA)
 - tone: 74 stories from 28 sources, polarity -0.03, peak intensity 0.33, uncertainty 0.11 · 24 escalated
@@ -88,6 +93,16 @@ Generated 2026-12-19 00:30 UTC · slot `all` · 59731 articles in the corpus, 10
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 15:00 | finbert_tone | ok | 8 | 0 | 0 | facts 7; scored 13 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized. |
+| 15:00 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 15:00 | twse_openapi | ok | 8 | 0 | 0 | facts 5;  |
+| 15:00 | jin10_flash | degraded | 19 | 18 | 17 | facts 0; window not covered back to 2026-12-19 00:29Z; the oldest item read is 2 |
+| 15:00 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 15:00 | nst_business | degraded | 84 | 83 | 82 | page 2 starts 5.8h before page 1 ends (2026-12-19 01:47Z under 2026-12-19 07:38Z |
+| 15:00 | fmt_business | ok | 37 | 37 | 36 |  |
+| 15:00 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Genting, Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal |
+| 15:00 | google_news | ok | 7 | 7 | 7 | read but empty: Petronas Chemicals, Press Metal; named the company: 4 of 7 (lowe |
+| 15:00 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 | 00:29 | finbert_tone | ok | 6 | 0 | 0 | facts 6; scored 219 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
 | 00:29 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
 | 00:29 | jin10_flash | degraded | 20 | 20 | 18 | facts 0; window not covered back to 2026-12-18 17:50Z; the oldest item read is 2 |
