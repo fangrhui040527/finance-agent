@@ -1,11 +1,13 @@
 # Digest 2026-12-20
 
-Generated 2026-12-20 07:50 UTC · slot `all` · 60065 articles in the corpus, 10725 observations, 4571 events in the fact book.
+Generated 2026-12-20 15:17 UTC · slot `all` · 60218 articles in the corpus, 10730 observations, 4571 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-19 www.worldfirst.com — Maybank Foreign Currency Account Review: Master FCA (2027) [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.41 (finbert_tone, 2026-12-20)
 
 ### Tenaga (MYX:5347)
 - quiet: nothing collected for this name in the window
@@ -20,7 +22,9 @@ Generated 2026-12-20 07:50 UTC · slot `all` · 60065 articles in the corpus, 10
 - quiet: nothing collected for this name in the window
 
 ### Genting (MYX:3182)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-20 www.smartkarma.com — Bursa Short Interest Weekly (Dec 18th): Genting, PPB, IOI, Sunway Construction, Mah Sing [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.06 (finbert_tone, 2026-12-20)
 
 ### NVIDIA (XNAS:NVDA)
 - tone: 30 stories from 16 sources, polarity +0.01, peak intensity 0.00, uncertainty 0.14 · 10 escalated
@@ -83,6 +87,16 @@ Generated 2026-12-20 07:50 UTC · slot `all` · 60065 articles in the corpus, 10
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 15:16 | finbert_tone | ok | 6 | 0 | 0 | facts 5; scored 5 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.o |
+| 15:16 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 15:16 | twse_openapi | ok | 8 | 0 | 0 | facts 0;  |
+| 15:16 | jin10_flash | degraded | 17 | 17 | 17 | facts 0; window not covered back to 2026-12-19 23:52Z; the oldest item read is 2 |
+| 15:16 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 15:16 | nst_business | degraded | 95 | 95 | 92 | page 2 starts 5.1h before page 1 ends (2026-12-20 02:27Z under 2026-12-20 07:33Z |
+| 15:16 | fmt_business | ok | 36 | 36 | 36 |  |
+| 15:16 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Genting, Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal |
+| 15:16 | google_news | ok | 3 | 3 | 3 | read but empty: Tenaga, IHH, Press Metal; named the company: 2 of 3 (lowest: Pet |
+| 15:16 | gdelt | throttled | 11 | 11 | 5 | grouped 3 names per request; 2 requests (HTTP 429 on request 2: the rest of the  |
 | 07:50 | sec_xbrl | ok | 4481 | 0 | 0 | facts 0;  |
 | 07:50 | finmind | ok | 77 | 0 | 0 | facts 5;  |
 | 07:50 | twse_openapi | ok | 8 | 0 | 0 | facts 0;  |
