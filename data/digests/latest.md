@@ -1,13 +1,11 @@
-# Digest 2026-12-20
+# Digest 2026-12-21
 
-Generated 2026-12-20 15:17 UTC · slot `all` · 60218 articles in the corpus, 10730 observations, 4571 events in the fact book.
+Generated 2026-12-21 00:25 UTC · slot `all` · 60382 articles in the corpus, 10786 observations, 4571 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
-- 2026-12-19 www.worldfirst.com — Maybank Foreign Currency Account Review: Master FCA (2027) [q 0.65, tone +0.0]
-- snapshot: FinBERT headline tone 0.41 (finbert_tone, 2026-12-20)
+- quiet: nothing collected for this name in the window
 
 ### Tenaga (MYX:5347)
 - quiet: nothing collected for this name in the window
@@ -22,45 +20,43 @@ Generated 2026-12-20 15:17 UTC · slot `all` · 60218 articles in the corpus, 10
 - quiet: nothing collected for this name in the window
 
 ### Genting (MYX:3182)
-- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
-- 2026-12-20 www.smartkarma.com — Bursa Short Interest Weekly (Dec 18th): Genting, PPB, IOI, Sunway Construction, Mah Sing [q 0.65, tone +0.0]
-- snapshot: FinBERT headline tone 0.06 (finbert_tone, 2026-12-20)
+- quiet: nothing collected for this name in the window
 
 ### NVIDIA (XNAS:NVDA)
-- tone: 30 stories from 16 sources, polarity +0.01, peak intensity 0.00, uncertainty 0.14 · 10 escalated
-- 2026-12-19 finance.yahoo.com — ‘We’re Super Bullish’: Elon Musk’s SpaceX Wins Major Vote of Confidence From Apollo as $44 Billion AI Financing Deal Takes Shape [q 1.00, tone +1.0] ★
-- 2026-12-19 finance.yahoo.com — BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore [q 1.00, tone -1.0] ★
-- 2026-12-19 www.tikr.com — CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More? [q 0.85, tone +1.0] ★
-- 2026-12-19 www.tikr.com — AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index [q 0.85, tone +0.3] ★
-- 2026-12-19 finance.yahoo.com — Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes [q 0.80, tone -1.0] ★
-- 2026-12-19 finance.yahoo.com — Nvidia Selloff Puts Palo Alto Networks Stock And AI Software Growth Back On Watch [q 0.80, tone +1.0] ★
-- 2026-12-19 finance.yahoo.com — Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments [q 0.80, tone +0.0] ★
-- 2026-12-19 www.benzinga.com — AppLovin Stock Nears Golden Cross Despite Warning From Analyst Who Flagged Nvidia Risk [q 0.65, tone -1.0] ★
-- snapshot: P/E (ttm) 14.61 (finnhub, 2026-12-19) · P/B 28.81 (finnhub, 2026-12-19) · EPS (ttm) 9.31 (finnhub, 2026-12-19) · dividend yield 0.03 (finnhub, 2026-12-19) · beta 2.39 (finnhub, 2026-12-19) · 52w high 243.37 (finnhub, 2026-12-19) · 52w low 118.25 (finnhub, 2026-12-19) · target (consensus) 246.18 (fmp, 2026-12-20) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.19 (marketaux_news, 2026-12-19) · FinBERT headline tone 0.12 (finbert_tone, 2026-12-19) · revenue (last quarter) 115.84bn (sec_xbrl, 2026-12-09) · net income (last quarter) 65.29bn (sec_xbrl, 2026-12-09) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
+- tone: 33 stories from 18 sources, polarity +0.03, peak intensity 0.00, uncertainty 0.08 · 13 escalated
+- 2026-12-20 finance.yahoo.com — 'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness [q 1.00, tone +0.0] ★
+- 2026-12-20 www.tikr.com — HBM in Data Centers Is “So Constrained” AI Designers Are Working Around It. Micron’s Scarcity Cuts Both Ways [q 0.85, tone -1.0] ★
+- 2026-12-20 thestockmarketwatch.com — Tech Stocks Lead Weekend Rebound as Nvidia Regulatory Fears Ease [q 0.85, tone +1.0] ★
+- 2026-12-20 www.tikr.com — Bill Ackman Calls Stocks “Stupid Cheap” Yet Passed on Nvidia. So Are Its Margins Safe? [q 0.85, tone +1.0] ★
+- 2026-12-20 www.tikr.com — The Street Has Lowballed AI Capex by “50% a Year,” per Goldman’s Tony Pasquarello. That’s Great News for Nvidia [q 0.85, tone +1.0] ★
+- 2026-12-20 financefeeds.com — Nvidia Stock $141: House Votes on 5 Chip Bills Monday [q 0.85, tone +0.0] ★
+- 2026-12-20 www.benzinga.com — Analysts Slash Nvidia Price Targets and Turn Bullish on Broadcom as a Safer AI Bet [q 0.65, tone +0.0] ★
+- 2026-12-20 coinpaper.com — AI Investing Without Nvidia Stock? New ETF Targets the AI Infrastructure Debt Market [q 0.65, tone +0.0] ★
+- snapshot: P/E (ttm) 14.98 (finnhub, 2026-12-21) · P/B 28.81 (finnhub, 2026-12-21) · EPS (ttm) 9.31 (finnhub, 2026-12-21) · dividend yield 0.03 (finnhub, 2026-12-21) · beta 2.38 (finnhub, 2026-12-21) · 52w high 243.37 (finnhub, 2026-12-21) · 52w low 118.25 (finnhub, 2026-12-21) · target (consensus) 246.18 (fmp, 2026-12-20) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.25 (marketaux_news, 2026-12-21) · FinBERT headline tone 0.06 (finbert_tone, 2026-12-21) · revenue (last quarter) 115.84bn (sec_xbrl, 2026-12-09) · net income (last quarter) 65.29bn (sec_xbrl, 2026-12-09) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
 
 ### Apple (XNAS:AAPL)
-- tone: 13 stories from 11 sources, polarity +0.00, peak intensity 0.33, uncertainty 0.00 · 2 escalated
-- 2026-12-19 financefeeds.com — Apple Stock Up 2.75% to $337.76 on 3.4x Normal Volume [q 0.85, tone -1.0] ★
-- 2026-12-19 pluang.com — Apple posted record fiscal 2026 revenue as its 2.5 billion active devices support its Siri AI rollout. [q 0.65, tone +1.0] ★
-- 2026-12-19 tradersunion.com — Consensus that Apple is fumbling contrasts with nearly 50% market-cap lead, Sunny Aggarwal says [q 0.65, tone +0.0]
-- 2026-12-19 www.theglobeandmail.com — Apple Is in the Magnificent Seven and Michael Hartnett's "Cloud 9." Which One Is It Really? [q 0.65, tone +0.0]
-- 2026-12-19 m.economictimes.com — Just 12 days after Apple was founded, cofounder Ronald Wayne sold his 10% stake for just $800 in 1976; it [q 0.65, tone +0.0]
-- 2026-12-19 www.tikr.com — Apple Is “Doing Nothing in AI” and Still Led Big Tech This Year. Microsoft’s Capex Has Some Explaining to Do [q 0.65, tone +0.0]
-- 2026-12-19 shattered.io — Apple AI Capex: $9.04B vs Microsoft $116B, Stock +24.6% [q 0.65, tone +0.0]
-- 2026-12-19 www.bleap.finance — Apple xStock (AAPLx) - $342.04 [q 0.65, tone +0.0]
-- snapshot: P/E (ttm) 37.06 (finnhub, 2026-12-19) · P/B 44.06 (finnhub, 2026-12-19) · EPS (ttm) 8.97 (finnhub, 2026-12-19) · dividend yield 0.51 (finnhub, 2026-12-19) · beta 1.11 (finnhub, 2026-12-19) · 52w high 360.83 (finnhub, 2026-12-19) · 52w low 243.42 (finnhub, 2026-12-19) · target (consensus) 340.60 (fmp, 2026-12-20) · analysts: buy 21 (finnhub, 2026-12-02) · analysts: hold 13 (finnhub, 2026-12-02) · analysts: sell 3 (finnhub, 2026-12-02) · vendor sentiment -0.23 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.24 (marketaux_news, 2026-12-19) · FinBERT headline tone 0.28 (finbert_tone, 2026-12-19) · revenue (last quarter) 114.48bn (sec_xbrl, 2026-11-03) · net income (last quarter) 30.71bn (sec_xbrl, 2026-11-03) · last EPS surprise % 3.64 (finnhub, 2026-11-08)
+- tone: 17 stories from 16 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 4 escalated
+- 2026-12-20 finance.yahoo.com — Opinion: AI Will Be “15 to 20 Percent” of Apple Services, per Dan Ives. Time to Buy? [q 0.80, tone +0.0] ★
+- 2026-12-20 simplywall.st — How US Made 5G Memory Will Impact Apple (AAPL) Stock [q 0.65, tone +0.0] ★
+- 2026-12-20 www.bleap.finance — 1 TESLA ERA to SOL - The Next Apple to Solana Live Exchange Rate [q 0.65, tone +0.0] ★
+- 2026-12-20 www.tradingkey.com — Apple Stock Outlook Into 2027: Can AAPL Hold $323.18 After 8% Drop? [q 0.65, tone +0.0] ★
+- 2026-12-20 finance.yahoo.com — Steve Jobs paid just $385/month in child support — 4 days before Apple's IPO made him worth $200 million [q 0.80, tone +0.0]
+- 2026-12-20 www.foreignpolicyjournal.com — Apple (NASDAQ: AAPL) Stands Alone As The Only Stock In Both The Magnificent Seven And Bank Of America's New Cloud 9 Group [q 0.65, tone +0.0]
+- 2026-12-20 www.greaterkashmir.com — Revisiting Apple Economy of Sopore [q 0.65, tone +0.0]
+- 2026-12-20 thekashmirimages.com — Protect Kashmir’s Apple Economy [q 0.65, tone +0.0]
+- snapshot: P/E (ttm) 37.14 (finnhub, 2026-12-21) · P/B 44.06 (finnhub, 2026-12-21) · EPS (ttm) 8.97 (finnhub, 2026-12-21) · dividend yield 0.51 (finnhub, 2026-12-21) · beta 1.10 (finnhub, 2026-12-21) · 52w high 360.83 (finnhub, 2026-12-21) · 52w low 243.42 (finnhub, 2026-12-21) · target (consensus) 340.60 (fmp, 2026-12-20) · analysts: buy 21 (finnhub, 2026-12-02) · analysts: hold 13 (finnhub, 2026-12-02) · analysts: sell 3 (finnhub, 2026-12-02) · vendor sentiment -0.23 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.50 (marketaux_news, 2026-12-21) · FinBERT headline tone 0.13 (finbert_tone, 2026-12-21) · revenue (last quarter) 114.48bn (sec_xbrl, 2026-11-03) · net income (last quarter) 30.71bn (sec_xbrl, 2026-11-03) · last EPS surprise % 3.64 (finnhub, 2026-11-08)
 
 ### Microsoft (XNAS:MSFT)
-- tone: 18 stories from 8 sources, polarity +0.07, peak intensity 0.00, uncertainty 0.09 · 6 escalated
-- 2026-12-19 finance.yahoo.com — What Atea (OB:ATEA) Holders Saw Early [q 1.00, tone +1.0] ★
-- 2026-12-19 www.tikr.com — AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index [q 0.85, tone +0.3] ★
-- 2026-12-19 www.ad-hoc-news.de — Microsoft Rides Tech Rebound as Wall Street Split Emerges on Price Targets [q 0.65, tone +0.0] ★
-- 2026-12-19 www.tikr.com — Opinion: “99% of the Population” Will Barely Feel AI, per Elad Gil. So Who Pays for Microsoft’s Build? [q 0.65, tone +0.0] ★
-- 2026-12-19 www.tikr.com — Chevron Is Up 28.7% in 2026. Texas Just Cleared Its 2.67-Gigawatt Microsoft Power Plant [q 0.65, tone +1.0] ★
-- 2026-12-19 www.tikr.com — Citi Cut Its Microsoft Target, but Still Sees 44% Upside. Here’s How [q 0.65, tone -1.0] ★
-- 2026-12-19 finance.yahoo.com — Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, Weeks Before Washington’s 7% Capital Gains Tax. A 66-Year-Old With 2,500 Shares Can Sell Half and Owe the State $0 [q 0.80, tone +0.0]
-- 2026-12-19 www.foreignpolicyjournal.com — Microsoft (NASDAQ: MSFT) Stock Price Trades At A Five-Year Valuation Low Even As Citi Sees 44% Upside To $650 [q 0.65, tone +0.0]
-- snapshot: P/E (ttm) 22.87 (finnhub, 2026-12-19) · P/B 6.26 (finnhub, 2026-12-19) · EPS (ttm) 19.15 (finnhub, 2026-12-19) · dividend yield 0.79 (finnhub, 2026-12-19) · beta 1.08 (finnhub, 2026-12-19) · 52w high 559.15 (finnhub, 2026-12-19) · 52w low 349.20 (finnhub, 2026-12-19) · target (consensus) 617.97 (fmp, 2026-12-20) · analysts: buy 40 (finnhub, 2026-12-02) · analysts: hold 2 (finnhub, 2026-12-02) · analysts: sell 0 (finnhub, 2026-12-02) · vendor sentiment 0.29 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.53 (marketaux_news, 2026-12-19) · FinBERT headline tone 0.14 (finbert_tone, 2026-12-19) · revenue (last quarter) 92.28bn (sec_xbrl, 2026-10-28) · net income (last quarter) 36.63bn (sec_xbrl, 2026-10-28) · last EPS surprise % 1.53 (finnhub, 2026-10-28)
+- tone: 12 stories from 9 sources, polarity +0.08, peak intensity 0.00, uncertainty 0.00 · 2 escalated
+- 2026-12-20 www.tikr.com — Bill Ackman Calls Stocks “Stupid Cheap” Yet Passed on Nvidia. So Are Its Margins Safe? [q 0.85, tone +1.0] ★
+- 2026-12-20 www.tikr.com — Opinion: AI Will Be “30, 40% of IT Budgets,” per Dan Ives. Microsoft Collects; Salesforce Has to Fight [q 0.65, tone +0.0] ★
+- 2026-12-20 seekingalpha.com — Microsoft’s Nadella warns AI cyberattacks threaten to impose ‘permanent tax’ on global economy [q 0.80, tone +0.0]
+- 2026-12-20 finance.biggo.com — Nadella's $285 Million Microsoft Sale, Five Years Later: What the Shares Would Be Worth Now [q 0.65, tone +0.0]
+- 2026-12-20 www.livemint.com — Satya Nadella sold $285 million in Microsoft shares before Washington's 7% tax kicked in: What's their value today? [q 0.65, tone +0.0]
+- 2026-12-20 www.ad-hoc-news.de — Microsoft Climbs 3.5% in Tech Rebound as Azure Outage, Copilot Slowdown and Patent Suit Crowd the We [q 0.65, tone +0.0]
+- 2026-12-20 coinpaper.com — Microsoft CEO Satya Nadella's Stock Sale: How Much Did He Sell and Why? [q 0.65, tone +0.0]
+- 2026-12-20 www.barchart.com — $1,000 in IREN Stock at Its Peak Is Now Worth About $174. Its $9.7 Billion Microsoft Deal Explains Why Bulls Haven’t Given Up. [q 0.65, tone +0.0]
+- snapshot: P/E (ttm) 23.54 (finnhub, 2026-12-21) · P/B 6.26 (finnhub, 2026-12-21) · EPS (ttm) 19.15 (finnhub, 2026-12-21) · dividend yield 0.79 (finnhub, 2026-12-21) · beta 1.07 (finnhub, 2026-12-21) · 52w high 559.15 (finnhub, 2026-12-21) · 52w low 349.20 (finnhub, 2026-12-21) · target (consensus) 617.97 (fmp, 2026-12-20) · analysts: buy 40 (finnhub, 2026-12-02) · analysts: hold 2 (finnhub, 2026-12-02) · analysts: sell 0 (finnhub, 2026-12-02) · vendor sentiment 0.29 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.47 (marketaux_news, 2026-12-21) · FinBERT headline tone 0.06 (finbert_tone, 2026-12-21) · revenue (last quarter) 92.28bn (sec_xbrl, 2026-10-28) · net income (last quarter) 36.63bn (sec_xbrl, 2026-10-28) · last EPS surprise % 1.53 (finnhub, 2026-10-28)
 
 ## Macro
 
@@ -87,22 +83,15 @@ Generated 2026-12-20 15:17 UTC · slot `all` · 60218 articles in the corpus, 10
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
-| 15:16 | finbert_tone | ok | 6 | 0 | 0 | facts 5; scored 5 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.o |
-| 15:16 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
-| 15:16 | twse_openapi | ok | 8 | 0 | 0 | facts 0;  |
-| 15:16 | jin10_flash | degraded | 17 | 17 | 17 | facts 0; window not covered back to 2026-12-19 23:52Z; the oldest item read is 2 |
-| 15:16 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
-| 15:16 | nst_business | degraded | 95 | 95 | 92 | page 2 starts 5.1h before page 1 ends (2026-12-20 02:27Z under 2026-12-20 07:33Z |
-| 15:16 | fmt_business | ok | 36 | 36 | 36 |  |
-| 15:16 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Genting, Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal |
-| 15:16 | google_news | ok | 3 | 3 | 3 | read but empty: Tenaga, IHH, Press Metal; named the company: 2 of 3 (lowest: Pet |
-| 15:16 | gdelt | throttled | 11 | 11 | 5 | grouped 3 names per request; 2 requests (HTTP 429 on request 2: the rest of the  |
-| 07:50 | sec_xbrl | ok | 4481 | 0 | 0 | facts 0;  |
-| 07:50 | finmind | ok | 77 | 0 | 0 | facts 5;  |
-| 07:50 | twse_openapi | ok | 8 | 0 | 0 | facts 0;  |
-| 07:50 | dbnomics | ok | 450 | 0 | 0 | facts 0;  |
-| 07:50 | fmp | ok | 4096 | 0 | 0 | facts 27; fmp /earnings is outside the plan (HTTP 402); not collected for NVDA,  |
-| 07:50 | dosm_cpi | ok | 36 | 0 | 0 | facts 1;  |
+| 00:24 | finbert_tone | ok | 12 | 0 | 0 | facts 9; scored 206 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
+| 00:23 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
+| 00:23 | jin10_flash | degraded | 20 | 20 | 18 | facts 0; window not covered back to 2026-12-20 15:16Z; the oldest item read is 2 |
+| 00:23 | marketaux_news | ok | 15 | 15 | 15 | facts 8;  |
+| 00:23 | finnhub | ok | 204 | 0 | 0 | facts 39;  |
+| 00:23 | edgar | ok | 0 | 0 | 0 | facts 0;  |
+| 00:23 | yahoo_rss | ok | 43 | 43 | 26 | named the company: 16 of 43 (lowest: Apple 2/8, NVIDIA 7/19, Microsoft 7/16) |
+| 00:23 | google_news | ok | 128 | 117 | 105 | named the company: 93 of 117 (lowest: Apple 23/29, NVIDIA 46/58, Microsoft 24/30 |
+| 00:23 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 
 ---
 
