@@ -1,6 +1,42 @@
 {
   "collection": [
     {
+      "at": "2026-12-21T21:15:29.974679+00:00",
+      "detail": "facts 0; ",
+      "fetched": 450,
+      "kept": 0,
+      "source": "dbnomics",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-21T21:15:28.389820+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-21 19:00Z; the oldest item read is 2026-12-21 20:48Z, so 1.8h of the window was never served",
+      "fetched": 19,
+      "kept": 19,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 16
+    },
+    {
+      "at": "2026-12-21T21:15:27.157782+00:00",
+      "detail": "facts 9; release calendar: 'FOMC Press Release' listed on 11 days of the fortnight - a daily table, not a scheduled print; not stored as a release",
+      "fetched": 466,
+      "kept": 0,
+      "source": "fred",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-21T21:15:21.215204+00:00",
+      "detail": "facts 12; fmp /earnings is outside the plan (HTTP 402); not collected for NVDA, AAPL, MSFT",
+      "fetched": 4072,
+      "kept": 0,
+      "source": "fmp",
+      "status": "ok",
+      "stored": 0
+    },
+    {
       "at": "2026-12-21T19:00:08.198496+00:00",
       "detail": "facts 13; scored 10 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 14,
@@ -173,26 +209,26 @@
     }
   ],
   "counts": {
-    "articles": 60590,
+    "articles": 60606,
     "documents": 0,
     "escalated": 7945,
-    "events": 4571,
+    "events": 4572,
     "failed_sweeps": 121,
     "linked": 28594,
-    "observations": 10799,
+    "observations": 10811,
     "series": 31,
-    "sweeps": 2447
+    "sweeps": 2451
   },
   "day": "2026-12-21",
-  "generated_at": "2026-12-21 19:01 UTC",
+  "generated_at": "2026-12-21 21:15 UTC",
   "macro": [
     {
-      "change": "-0.18",
-      "obs_date": "2026-12-17",
+      "change": "-0.06",
+      "obs_date": "2026-12-18",
       "series_id": "BAMLH0A0HYM2",
       "source": "fred",
       "title": "ICE BofA US high-yield option-adjusted spread, %",
-      "value": "3.71"
+      "value": "3.65"
     },
     {
       "change": "0",
@@ -228,27 +264,27 @@
     },
     {
       "change": "0",
-      "obs_date": "2026-12-16",
+      "obs_date": "2026-12-17",
       "series_id": "DFF",
       "source": "fred",
       "title": "Federal funds effective rate, %",
       "value": "4.14"
     },
     {
-      "change": "0.06",
-      "obs_date": "2026-12-16",
+      "change": "0.09",
+      "obs_date": "2026-12-17",
       "series_id": "DGS10",
       "source": "fred",
       "title": "10-year Treasury yield, %",
-      "value": "4.90"
+      "value": "4.99"
     },
     {
-      "change": "0.04",
-      "obs_date": "2026-12-16",
+      "change": "0.1",
+      "obs_date": "2026-12-17",
       "series_id": "DGS2",
       "source": "fred",
       "title": "2-year Treasury yield, %",
-      "value": "4.71"
+      "value": "4.81"
     },
     {
       "change": "-0.1",
@@ -267,12 +303,12 @@
       "value": "125.16"
     },
     {
-      "change": "971.68",
-      "obs_date": "2026-12-17",
+      "change": "468",
+      "obs_date": "2026-12-18",
       "series_id": "NASDAQCOM",
       "source": "fred",
       "title": "NASDAQ Composite, index level",
-      "value": "24,420.18"
+      "value": "24,888.18"
     },
     {
       "change": "30.7629",
@@ -283,20 +319,20 @@
       "value": "3,091.64"
     },
     {
-      "change": "222.52",
-      "obs_date": "2026-12-17",
+      "change": "104.73",
+      "obs_date": "2026-12-18",
       "series_id": "SP500",
       "source": "fred",
       "title": "S&P 500, index level",
-      "value": "7,196.60"
+      "value": "7,301.33"
     },
     {
       "change": "-0.01",
-      "obs_date": "2026-12-17",
+      "obs_date": "2026-12-18",
       "series_id": "T10Y2Y",
       "source": "fred",
       "title": "10y minus 2y Treasury spread, %",
-      "value": "0.18"
+      "value": "0.17"
     },
     {
       "change": "-0.1",
@@ -307,12 +343,12 @@
       "value": "4"
     },
     {
-      "change": "-3.39",
-      "obs_date": "2026-12-17",
+      "change": "-2.99",
+      "obs_date": "2026-12-18",
       "series_id": "VIXCLS",
       "source": "fred",
       "title": "CBOE VIX, index",
-      "value": "20.38"
+      "value": "17.39"
     }
   ],
   "names": [
@@ -647,7 +683,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-20",
+          "known_at": "2026-12-21",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",
@@ -906,7 +942,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-20",
+          "known_at": "2026-12-21",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",
@@ -1165,7 +1201,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-20",
+          "known_at": "2026-12-21",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",
