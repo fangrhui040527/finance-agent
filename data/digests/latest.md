@@ -1,29 +1,43 @@
 # Digest 2026-12-21
 
-Generated 2026-12-21 00:25 UTC · slot `all` · 60382 articles in the corpus, 10786 observations, 4571 events in the fact book.
+Generated 2026-12-21 19:01 UTC · slot `all` · 60590 articles in the corpus, 10799 observations, 4571 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- quiet: nothing collected for this name in the window
+- tone: 2 stories from 2 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-21 simplywall.st — Maybank (KLSE:MAYBANK) Stock Looks Reasonably Priced Today [q 0.65, tone +0.0]
+- 2026-12-21 www.marketscreener.com — Malayan Banking: Banking Services Remain Accessible as Temporary Limits on Transactions Strengthen Protection for Customer [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.72 (finbert_tone, 2026-12-21)
 
 ### Tenaga (MYX:5347)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 1 escalated
+- 2026-12-20 www.thestar.com.my — TNB earnings outlook steady on grid investments [q 0.80, tone +0.0] ★
+- snapshot: FinBERT headline tone 0.27 (finbert_tone, 2026-12-21)
 
 ### Petronas Chemicals (MYX:5183)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-21 www.businesstoday.com.my — Stock Picks: Cnergenz And Petronas Chemicals [q 0.80, tone +0.0]
+- snapshot: FinBERT headline tone 0.08 (finbert_tone, 2026-12-21)
 
 ### IHH (MYX:5225)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-21 www.wsj.com — Exclusive | IHH Healthcare Drops Pursuit of TPG’s Malaysian Hospital Assets [q 0.80, tone +0.0]
+- snapshot: FinBERT headline tone -0.18 (finbert_tone, 2026-12-21)
 
 ### Press Metal (MYX:8869)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-21 news.metal.com — Press Metal's Indonesian Alumina Refinery to Start Production in 2027, Boosting Self-Sufficiency [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.85 (finbert_tone, 2026-12-21)
 
 ### Genting (MYX:3182)
-- quiet: nothing collected for this name in the window
+- tone: 2 stories from 2 sources, polarity +0.50, peak intensity 0.00, uncertainty 0.00 · 1 escalated
+- 2026-12-21 affpapa.com — Genting reopens Reading casino after £2M upgrade [q 0.65, tone +1.0] ★
+- 2026-12-21 igamingfuture.com — Genting Casino Stratford Pledges £100k to Newham [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.20 (finbert_tone, 2026-12-21)
 
 ### NVIDIA (XNAS:NVDA)
-- tone: 33 stories from 18 sources, polarity +0.03, peak intensity 0.00, uncertainty 0.08 · 13 escalated
+- tone: 34 stories from 19 sources, polarity +0.03, peak intensity 0.00, uncertainty 0.10 · 13 escalated
 - 2026-12-20 finance.yahoo.com — 'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness [q 1.00, tone +0.0] ★
 - 2026-12-20 www.tikr.com — HBM in Data Centers Is “So Constrained” AI Designers Are Working Around It. Micron’s Scarcity Cuts Both Ways [q 0.85, tone -1.0] ★
 - 2026-12-20 thestockmarketwatch.com — Tech Stocks Lead Weekend Rebound as Nvidia Regulatory Fears Ease [q 0.85, tone +1.0] ★
@@ -83,6 +97,16 @@ Generated 2026-12-21 00:25 UTC · slot `all` · 60382 articles in the corpus, 10
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 19:00 | finbert_tone | ok | 14 | 0 | 0 | facts 13; scored 10 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
+| 19:00 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 19:00 | twse_openapi | ok | 8 | 0 | 0 | facts 0;  |
+| 19:00 | jin10_flash | degraded | 16 | 16 | 13 | facts 0; window not covered back to 2026-12-21 00:23Z; the oldest item read is 2 |
+| 19:00 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 19:00 | nst_business | degraded | 150 | 134 | 125 | window overflow: all 150 dated items are newer than the window's start (2026-12- |
+| 18:59 | fmt_business | degraded | 50 | 49 | 49 | window overflow: all 50 dated items are newer than the window's start (2026-12-2 |
+| 18:59 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Genting, Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal |
+| 18:59 | google_news | ok | 28 | 27 | 21 | named the company: 10 of 27 (lowest: Tenaga 1/4, Genting 2/6, Petronas Chemicals |
+| 18:59 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 | 00:24 | finbert_tone | ok | 12 | 0 | 0 | facts 9; scored 206 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
 | 00:23 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
 | 00:23 | jin10_flash | degraded | 20 | 20 | 18 | facts 0; window not covered back to 2026-12-20 15:16Z; the oldest item read is 2 |

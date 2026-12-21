@@ -1,6 +1,96 @@
 {
   "collection": [
     {
+      "at": "2026-12-21T19:00:08.198496+00:00",
+      "detail": "facts 13; scored 10 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 14,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-21T19:00:07.712034+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-21T19:00:07.710530+00:00",
+      "detail": "facts 0; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-21T19:00:06.298732+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-21 00:23Z; the oldest item read is 2026-12-21 17:54Z, so 17.5h of the window was never served",
+      "fetched": 16,
+      "kept": 16,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 13
+    },
+    {
+      "at": "2026-12-21T19:00:04.863411+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-21T19:00:03.322888+00:00",
+      "detail": "window overflow: all 150 dated items are newer than the window's start (2026-12-20 15:16Z); the oldest is 2026-12-21 00:20Z, so 9.1h scrolled off unseen; read 3 pages, the most this feed may; page 2 starts 3.9h before page 1 ends (2026-12-21 06:37Z under 2026-12-21 10:34Z): the items between were served by neither",
+      "fetched": 150,
+      "kept": 134,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 125
+    },
+    {
+      "at": "2026-12-21T18:59:59.178108+00:00",
+      "detail": "window overflow: all 50 dated items are newer than the window's start (2026-12-20 15:16Z); the oldest is 2026-12-20 21:43Z, so 6.4h scrolled off unseen",
+      "fetched": 50,
+      "kept": 49,
+      "source": "fmt_business",
+      "status": "degraded",
+      "stored": 49
+    },
+    {
+      "at": "2026-12-21T18:59:58.434148+00:00",
+      "detail": "read but empty: Genting, Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-21T18:59:58.003959+00:00",
+      "detail": "named the company: 10 of 27 (lowest: Tenaga 1/4, Genting 2/6, Petronas Chemicals 1/3)",
+      "fetched": 28,
+      "kept": 27,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 21
+    },
+    {
+      "at": "2026-12-21T18:59:56.266507+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: Petronas Chemicals, IHH, Press Metal",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    },
+    {
       "at": "2026-12-21T00:24:01.281007+00:00",
       "detail": "facts 9; scored 206 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 12,
@@ -83,18 +173,18 @@
     }
   ],
   "counts": {
-    "articles": 60382,
+    "articles": 60590,
     "documents": 0,
-    "escalated": 7943,
+    "escalated": 7945,
     "events": 4571,
     "failed_sweeps": 121,
-    "linked": 28584,
-    "observations": 10786,
+    "linked": 28594,
+    "observations": 10799,
     "series": 31,
-    "sweeps": 2437
+    "sweeps": 2447
   },
   "day": "2026-12-21",
-  "generated_at": "2026-12-21 00:25 UTC",
+  "generated_at": "2026-12-21 19:01 UTC",
   "macro": [
     {
       "change": "-0.18",
@@ -235,35 +325,88 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-20",
+          "known_at": "2026-12-21",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-19",
+          "period_end": "2026-12-21",
           "source": "finbert_tone",
-          "value": "0.41"
+          "value": "0.72"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZlFCN2ZENk5VbURSbHNZdzR4TXlvVFQyYXNIejdjRk80Y2VVdXdIajM5Rnc5dUxCbmhtR3I4N1J2QS1odmQxR3FRdVJtOS1RdDd3MHh4UXd5ajRubUx0MFhla2l5b1JqVE1NVkZfQS03bXlJTm1OQ1VtcjhrUGZING8tNC1aekdfU2JtOHYxem1HeDJEdEI4MERiMGJVWlZGV21pSlNNU3hOXzBWZnIzWFVOUmM0ZS1QbHdrTzVRcnlhV0VQZC1fcmxmMTQzX3F0cEs2MDJVRUbSAd4BQVVfeXFMTW9saW9yaW5mcHplLXJ4ZEp4T1RjamllOE1nVi1WdVZwX0dnU3gyNWROc0FITFotYUxhdFAyb2lsV1NwTVFwYlRtakNqYm1QTmtBQWNJcnNKU25JYm1PbmVnckIzSlNoWjNaSklGaTJuVUttLVNUOGZlU3Awa1UwYnN5aTFBSVBzdmNsOElHdVdrRG9uVEE5Z01GUFRDUFlac2FjM3hWY1RWMGR4eWY1dnB4TlVOQkZRaFVxUlJ4V3BpeUFjbC01dDNsaEh1XzBsX2s3MTdmb05pcU1jTDJR?oc=5",
+          "domain": "simplywall.st",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-21T08:10:06+00:00",
+          "quality": 0.65,
+          "title": "Maybank (KLSE:MAYBANK) Stock Looks Reasonably Priced Today",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNVWZyZWxMdWpEd1oxdUNCQW90NkJ3aFBDbUVSRjBzU2F3VFFqcHA5SjR3TFhDWVZ0N3EyNHNIMUJTaFNkQUprRm5NZ1VQS0pIdWljQ0tJalpBaEFrbVRWRzZzUDBHQkpsNHAtbk9RbUVxSXIxckhkbDRsYW5BeTE5bGtDb0ZXVUJWQk92dkROYTRxWGxwcUljMHc2MEVQNzBFRDF2emVJY2NCOFU3bHZGQXhlUXBMRC1fMTFHTkN0SGZLVTRSMWdxTmY0eDNSekV5Q3ZPUlVSeHhla2pXcGh5cXpSdlM2UGJlR2Z2T3VMOFJ4bDN4cXctMk5VSTMzQzBJakRiOTJRcGotWWljRWxOREZyYURrdmp2ZUlzRVB0eDhoLXNtM3NFUEpsTV8yaVY5U2l4Q3laNWp1RXRTTnFSeENHLXRVT2ZmYTFZQWhsOGwtclVBS0RQZA?oc=5",
+          "domain": "www.marketscreener.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-21T04:14:03+00:00",
+          "quality": 0.65,
+          "title": "Malayan Banking: Banking Services Remain Accessible as Temporary Limits on Transactions Strengthen Protection for Customer",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 2,
+        "polarity_mean": 0.0,
+        "sources": 2,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 1,
       "events": [],
       "instrument_id": "MYX:5347",
       "label": "Tenaga",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-19",
+          "known_at": "2026-12-21",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-18",
+          "period_end": "2026-12-20",
           "source": "finbert_tone",
-          "value": "0.14"
+          "value": "0.27"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc1J6dVMwUTUyb0F0OVYwd1Z5c1pJZzdhZ1M2dWdmTHB6MVBPNjVHdG5wMmlmaERmNTVHMTI0T3ZrcnJld05hb0l6ZEdFeFZpVHN6cGw5WGVGVklmbEo1c25vRDEtLUVRclFWRTFSODE5VC01RGdHZ3JjNTRnZnNPVHBfeTVVODZ2c2ZwNmg5VEpNM2ltRUdpOGp5cnFGaWhhRW5qT1RpVjJtQjFL?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-20T23:30:49+00:00",
+          "quality": 0.8,
+          "title": "TNB earnings outlook steady on grid investments",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 1,
+        "polarity_mean": 0.0,
+        "sources": 1,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -275,15 +418,35 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-16",
+          "known_at": "2026-12-21",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-15",
+          "period_end": "2026-12-21",
           "source": "finbert_tone",
-          "value": "0.22"
+          "value": "0.08"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTURZLXZQT0ZoaXFNZWR4ZFRnUTBRYVEybmRTNHR6OFU1RkNjRlljRHFxYjFRdVJwTXIzWmJqdTN0OUJtQ3pvbXlGbVdYYjdQQXZWVGJoT3UwY3k5aWs4NkgwdVdSRnBrVEhSVWtJeEEzWkdOSHJhOWdYSEtFMnBWT1VZTzJOZ09pcDNmbjBvSWdNQQ?oc=5",
+          "domain": "www.businesstoday.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-21T00:17:02+00:00",
+          "quality": 0.8,
+          "title": "Stock Picks: Cnergenz And Petronas Chemicals",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 1,
+        "polarity_mean": 0.0,
+        "sources": 1,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -295,15 +458,35 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-18",
+          "known_at": "2026-12-21",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-17",
+          "period_end": "2026-12-21",
           "source": "finbert_tone",
-          "value": "0.12"
+          "value": "-0.18"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOHQ4dEFicFNfTWMtZVJXVGgwUlFzTGhqcVhQeVdaX1g1STZ4bVZXWHREWmdWRXR6Vk5OS1R6LUJDUEdTTTlGY0J2WjBPeU1mYXVWd25RTHdjVU41VzFscWpKM0hqcTUxelQxYnQ3Vk5La19jeWFwN1lqZlhXcm5KcFBjVWVUYnpHZHd5X2lIaWtzS2wyYTlPWWd5VVp0S0huX0Nzd3VQRm9Gdw?oc=5",
+          "domain": "www.wsj.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-21T09:24:00+00:00",
+          "quality": 0.8,
+          "title": "Exclusive | IHH Healthcare Drops Pursuit of TPG\u2019s Malaysian Hospital Assets",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 1,
+        "polarity_mean": 0.0,
+        "sources": 1,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -315,35 +498,88 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-17",
+          "known_at": "2026-12-21",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-16",
+          "period_end": "2026-12-21",
           "source": "finbert_tone",
-          "value": "0.70"
+          "value": "0.85"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQS1MV2loazdMNW5oSFZLaC14TWJrRkRrMmx4Rm5Va0dfNGh2MEVLb1NxQlpjZURnUjN6LU5CTFlZSFluX1pqWm9NUTBhUHdDcWFhaVhsSktWTkllTXpWMExma2JrNmVmM1JUbUpUdlA0SG0wTlRJMnRPLWFPNnItOFlxXzMyMnZfOW54V3NhektsY3hmWmRUeFllQ1V6RTdqNUlhSWhVT04ybXh0MWI3VmtUbmIxNGxIbWE4c05KS2sySmhWVEZHclgtV254V2llc19veUlVWVJWR2ZkY2ZfYnZXWndSTEhPazRsUVQ1S3FiNDFCd0ZpNU1Zd21Gdw?oc=5",
+          "domain": "news.metal.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-21T07:47:00+00:00",
+          "quality": 0.65,
+          "title": "Press Metal's Indonesian Alumina Refinery to Start Production in 2027, Boosting Self-Sufficiency",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 1,
+        "polarity_mean": 0.0,
+        "sources": 1,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 1,
       "events": [],
       "instrument_id": "MYX:3182",
       "label": "Genting",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-20",
+          "known_at": "2026-12-21",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-20",
+          "period_end": "2026-12-21",
           "source": "finbert_tone",
-          "value": "0.06"
+          "value": "0.20"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoa1JzbWJSdzY0ZXBTZFFFeklweVdROXhwOGlMRE0tMTg2ZERPWE1DcVh1OWt3R1VDMVhVaTRTSFRDWWpqRXBpclJJZG00S21Sc09jdmJSWjl4Rl9KRl9wS2RXZXRkZERyWFU5SWNXLUNoUjc0RC1meTQxNkZwVFk?oc=5",
+          "domain": "affpapa.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-21T06:52:10+00:00",
+          "quality": 0.65,
+          "title": "Genting reopens Reading casino after \u00a32M upgrade",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16MjdfY1JEeHo0TzNZQWR4TmwxOXZsOEROMGZsZUdILW5GNW9KLU9LVGViVVhISzdROXdVclEtVzcwQkJXUk1HYTJySkZOX0NJenNOdXNVTV90cnh0SEw4Yg?oc=5",
+          "domain": "igamingfuture.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-21T10:32:32+00:00",
+          "quality": 0.65,
+          "title": "Genting Casino Stratford Pledges \u00a3100k to Newham",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 2,
+        "polarity_mean": 0.5,
+        "sources": 2,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -598,10 +834,10 @@
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 33,
-        "polarity_mean": 0.03,
-        "sources": 18,
-        "uncertainty_mean": 0.083
+        "n": 34,
+        "polarity_mean": 0.029,
+        "sources": 19,
+        "uncertainty_mean": 0.097
       },
       "upcoming": []
     },
