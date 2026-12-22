@@ -1,29 +1,48 @@
 # Digest 2026-12-22
 
-Generated 2026-12-22 02:42 UTC · slot `all` · 61031 articles in the corpus, 10868 observations, 4572 events in the fact book.
+Generated 2026-12-22 16:49 UTC · slot `all` · 61245 articles in the corpus, 10886 observations, 4572 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- quiet: nothing collected for this name in the window
+- tone: 2 stories from 2 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 1 escalated
+- 2026-12-22 www.moomoo.com — Maybank Affirms Buy On Westports; Remains Positive On Broader Outlook [q 0.65, tone +0.0] ★
+- 2026-12-22 technode.global — US chip export bill threatens China’s chipmakers, equipment suppliers – Maybank [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.10 (finbert_tone, 2026-12-22)
 
 ### Tenaga (MYX:5347)
-- quiet: nothing collected for this name in the window
+- tone: 2 stories from 2 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-22 en.ilsole24ore.com — Azimut shares rise in Milan; TNB project moves forward to analysts’ acclaim [q 0.65, tone +0.0]
+- 2026-12-22 www.marketscreener.com — Azimut announces start of authorization process for TNB bank [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.30 (finbert_tone, 2026-12-22)
 
 ### Petronas Chemicals (MYX:5183)
 - quiet: nothing collected for this name in the window
 
 ### IHH (MYX:5225)
-- quiet: nothing collected for this name in the window
+- tone: 2 stories from 2 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-22 theedgemalaysia.com — Brokers Digest: Local Equities - Consumer, VSTECS Bhd, Sime Darby Bhd, IHH Healthcare Bhd [q 0.80, tone +0.0]
+- 2026-12-22 privateequitywire.com — IHH abandons pursuit of TPG’s $7bn Malaysian hospital business [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone -0.02 (finbert_tone, 2026-12-22)
 
 ### Press Metal (MYX:8869)
 - quiet: nothing collected for this name in the window
 
 ### Genting (MYX:3182)
-- quiet: nothing collected for this name in the window
+- tone: 9 stories from 8 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.11 · 0 escalated
+- 2026-12-22 theedgemalaysia.com — Genting, Revenue IF, Ramssol, MSM, JAG, Yew Lee Pacific, JS Solar, LAC Med [q 0.80, tone +0.0]
+- 2026-12-22 www.nst.com.my — Genting sets RM1.01 rights issue price to raise RM1.3bil [q 0.80, tone +0.0]
+- 2026-12-22 www.thestar.com.my — Genting sets rights issue price at RM1.01, to raise RM1.3bil [q 0.80, tone +0.0]
+- 2026-12-22 themalaysianreserve.com — Genting fixes rights issue price at RM1.01 to raise RM1.3b [q 0.80, tone +0.0]
+- 2026-12-22 www.businesstoday.com.my — Genting Sets Rights Issue Price At RM1.01 Per Share, Aims To Raise RM1.3 Billion [q 0.80, tone +0.0]
+- 2026-12-22 theedgemalaysia.com — Genting sets rights issue price at RM1.01 a share to raise RM1.3 bil [q 0.80, tone +0.0]
+- 2026-12-22 deadspin.com — Genting Americas Executive Talks Resorts World Bet NJ iGaming Debut [q 0.65, tone +0.0]
+- 2026-12-22 finimize.com — Malaysia Stocks Rebounded, But Genting Sank On Rights Pricing [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.10 (finbert_tone, 2026-12-22)
 
 ### NVIDIA (XNAS:NVDA)
-- tone: 84 stories from 33 sources, polarity +0.03, peak intensity 0.33, uncertainty 0.12 · 25 escalated
+- tone: 85 stories from 34 sources, polarity +0.04, peak intensity 0.33, uncertainty 0.12 · 26 escalated
+- 2026-12-22 www.nst.com.my — Intel wins major China AI chip commitments as Nvidia falters [q 1.00, tone +1.0] ★
 - 2026-12-21 finance.yahoo.com — NinjaTrader plans more single-stock perps as Nvidia leads early demand [q 1.00, tone +0.0] ★
 - 2026-12-21 stocktwits.com — Congress Clears Sweeping AI Chip Curbs For China After Nvidia Scandal [q 0.85, tone +1.0] ★
 - 2026-12-21 theetfbully.com — Santa Rally Or Holiday Head Fake? [q 0.85, tone -1.0] ★
@@ -31,11 +50,10 @@ Generated 2026-12-22 02:42 UTC · slot `all` · 61031 articles in the corpus, 10
 - 2026-12-21 Yahoo — Why Is SpaceX Worth 34 Times Paccar? [q 0.85, tone +0.3] ★
 - 2026-12-21 Yahoo — Nvidia's $422,000 Tax Bill On A $2.4 Million Sale [q 0.85, tone -1.0] ★
 - 2026-12-21 Yahoo — Nvidia Is Driving “About a Quarter of S&P Earnings Growth,” per Goldman. Index Funds Can’t Escape Its Slump [q 0.85, tone +1.0] ★
-- 2026-12-21 Yahoo — Ways to survive the AI trade in 2027, catalysts to Nvidia rally [q 0.85, tone +0.0] ★
 - snapshot: P/E (ttm) 14.98 (finnhub, 2026-12-22) · P/B 28.81 (finnhub, 2026-12-22) · EPS (ttm) 9.31 (finnhub, 2026-12-22) · dividend yield 0.03 (finnhub, 2026-12-22) · beta 2.38 (finnhub, 2026-12-22) · 52w high 243.37 (finnhub, 2026-12-22) · 52w low 118.25 (finnhub, 2026-12-22) · target (consensus) 246.18 (fmp, 2026-12-21) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.65 (marketaux_news, 2026-12-22) · FinBERT headline tone -0.13 (finbert_tone, 2026-12-22) · revenue (last quarter) 115.84bn (sec_xbrl, 2026-12-09) · net income (last quarter) 65.29bn (sec_xbrl, 2026-12-09) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
 
 ### Apple (XNAS:AAPL)
-- tone: 39 stories from 24 sources, polarity +0.05, peak intensity 0.33, uncertainty 0.08 · 12 escalated
+- tone: 40 stories from 25 sources, polarity +0.05, peak intensity 0.33, uncertainty 0.08 · 12 escalated
 - 2026-12-21 finance.yahoo.com — What Could Apple (AAPL) Opening iPhone Replies to Rival Watches Mean in Japan? [q 1.00, tone +0.0] ★
 - 2026-12-21 Yahoo — Dan Ives Says Market Is Mispricing These 5 AI Tech Winners For 2027 — Names MSFT, PLTR, AAPL, CRWD, AMZN [q 0.85, tone +0.0] ★
 - 2026-12-21 Yahoo — AI Solution for Blind People, Hiding in Plain Sight [q 0.85, tone +0.0] ★
@@ -83,6 +101,16 @@ Generated 2026-12-22 02:42 UTC · slot `all` · 61031 articles in the corpus, 10
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 16:49 | finbert_tone | ok | 18 | 0 | 0 | facts 13; scored 23 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
+| 16:49 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 16:49 | twse_openapi | ok | 8 | 0 | 0 | facts 5;  |
+| 16:49 | jin10_flash | degraded | 17 | 14 | 14 | facts 0; window not covered back to 2026-12-22 02:40Z; the oldest item read is 2 |
+| 16:49 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 16:49 | nst_business | degraded | 145 | 137 | 128 | page 2 starts 5.0h before page 1 ends (2026-12-22 05:46Z under 2026-12-22 10:46Z |
+| 16:48 | fmt_business | ok | 47 | 47 | 47 |  |
+| 16:48 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Petronas Chemicals, IHH, Press Metal, Genting, Maybank, Tenaga |
+| 16:48 | google_news | ok | 36 | 34 | 25 | named the company: 16 of 34 (lowest: Petronas Chemicals 0/1, Press Metal 0/1, Te |
+| 16:48 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 | 02:40 | finbert_tone | ok | 12 | 0 | 0 | facts 12; scored 247 titles with Xenova/finbert@8f269abebfdd onnx/model_quantize |
 | 02:40 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
 | 02:40 | jin10_flash | degraded | 18 | 18 | 18 | facts 0; window not covered back to 2026-12-21 21:15Z; the oldest item read is 2 |

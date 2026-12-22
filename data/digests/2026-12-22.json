@@ -1,6 +1,96 @@
 {
   "collection": [
     {
+      "at": "2026-12-22T16:49:09.610799+00:00",
+      "detail": "facts 13; scored 23 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 18,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-22T16:49:09.177426+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-22T16:49:09.175967+00:00",
+      "detail": "facts 5; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-22T16:49:04.116887+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-22 02:40Z; the oldest item read is 2026-12-22 16:31Z, so 13.8h of the window was never served",
+      "fetched": 17,
+      "kept": 14,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 14
+    },
+    {
+      "at": "2026-12-22T16:49:02.836763+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-22T16:49:00.125162+00:00",
+      "detail": "page 2 starts 5.0h before page 1 ends (2026-12-22 05:46Z under 2026-12-22 10:46Z): the items between were served by neither",
+      "fetched": 145,
+      "kept": 137,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 128
+    },
+    {
+      "at": "2026-12-22T16:48:55.995187+00:00",
+      "detail": "",
+      "fetched": 47,
+      "kept": 47,
+      "source": "fmt_business",
+      "status": "ok",
+      "stored": 47
+    },
+    {
+      "at": "2026-12-22T16:48:55.179828+00:00",
+      "detail": "read but empty: Petronas Chemicals, IHH, Press Metal, Genting, Maybank, Tenaga",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-22T16:48:54.384007+00:00",
+      "detail": "named the company: 16 of 34 (lowest: Petronas Chemicals 0/1, Press Metal 0/1, Tenaga 2/7)",
+      "fetched": 36,
+      "kept": 34,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 25
+    },
+    {
+      "at": "2026-12-22T16:48:52.158757+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: Genting, Maybank, Tenaga",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    },
+    {
       "at": "2026-12-22T02:40:59.420031+00:00",
       "detail": "facts 12; scored 247 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 12,
@@ -83,18 +173,18 @@
     }
   ],
   "counts": {
-    "articles": 61031,
+    "articles": 61245,
     "documents": 0,
-    "escalated": 8016,
+    "escalated": 8018,
     "events": 4572,
     "failed_sweeps": 121,
-    "linked": 28849,
-    "observations": 10868,
+    "linked": 28866,
+    "observations": 10886,
     "series": 31,
-    "sweeps": 2460
+    "sweeps": 2470
   },
   "day": "2026-12-22",
-  "generated_at": "2026-12-22 02:42 UTC",
+  "generated_at": "2026-12-22 16:49 UTC",
   "macro": [
     {
       "change": "-0.06",
@@ -228,22 +318,55 @@
   "names": [
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 1,
       "events": [],
       "instrument_id": "MYX:1155",
       "label": "Maybank",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-21",
+          "known_at": "2026-12-22",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-21",
+          "period_end": "2026-12-22",
           "source": "finbert_tone",
-          "value": "0.72"
+          "value": "0.10"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sUWZtdE5VRmdFRjRXdFRlS0VTZHpvWFM0Zk0yMXlDcm9DMFhpX2tqcFdzQ09rNU9TS2RJYjAxS2hIQXBBUE5YbFJKTkhyUzlKY0t2TGlWVmk4OXd2ZUZseTNWemhhMTUxUGpCM2djajRSU3RuZFd3eW5MMGFDdw?oc=5",
+          "domain": "www.moomoo.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-22T04:56:35+00:00",
+          "quality": 0.65,
+          "title": "Maybank Affirms Buy On Westports; Remains Positive On Broader Outlook",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWk1GdUJMTnhEYXkxLXlXRG81TlkxYURIbU9HQzdwRW9DZmRzVk04QV93T083YXlzbkVJY1RmUW4wRGZvU0lROHZJR3VJUEhyUVdsSUZPRFdsLTBqek84UHFwaWNLc3lFOTRYZkd4R3lOeDc4UTlkQnRHSGxyVXdPd2Q3Vm9GWmxRbGxGOXBjRFlkSVpuaXNQR0JVTDBMOU1lX0RLMElWcnBvTmlka094Qg?oc=5",
+          "domain": "technode.global",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-22T07:48:13+00:00",
+          "quality": 0.65,
+          "title": "US chip export bill threatens China\u2019s chipmakers, equipment suppliers \u2013 Maybank",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 2,
+        "polarity_mean": 0.0,
+        "sources": 2,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -255,15 +378,48 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-21",
+          "known_at": "2026-12-22",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-20",
+          "period_end": "2026-12-22",
           "source": "finbert_tone",
-          "value": "0.27"
+          "value": "0.30"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUmxzVWFDRHZRU09XUjdXeHNZcFAwb2VsMWxZemNaZHFza3YzNWNFT0I3YkNGbENhSVZvMm9QWkVTRVNMNmRNSmI3QmJxQ2tGU0FneGh5dklEV09WS0R6V0hEcHJyQnI4X3hLWlRhUlRwMGFJWTFhOWN5WU1iNURYT3E3SExpLTNFV1BYQ3hUd3N6bmt1VHFnN1g5Y080Z0JBUDNzQjZENUZmUHlJQ0lJ?oc=5",
+          "domain": "en.ilsole24ore.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-22T09:18:27+00:00",
+          "quality": 0.65,
+          "title": "Azimut shares rise in Milan; TNB project moves forward to analysts\u2019 acclaim",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQi1jZTJrR0pTU241X2lNX3dlQ190TlVmR1VUQk91alJxVDNTNml4Sm53akFoRW9EaXNaSnFESnc0dGZRUGFqMzdYN19pU3I5TEFjUi10bW5jYmZoeWNYdTY0eE9TcEl4MHpLU2ZwOTZMYlozeDlyYmEzTUFMZTd1UXRZTnNaR1FhMjJoTi1kdlhNdFFoZ3c3bkZxS2pKdFVkYlFTWVFKT2w5SEU3WUMxOVJJOA?oc=5",
+          "domain": "www.marketscreener.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-22T07:42:22+00:00",
+          "quality": 0.65,
+          "title": "Azimut announces start of authorization process for TNB bank",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 2,
+        "polarity_mean": 0.0,
+        "sources": 2,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -275,11 +431,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-21",
+          "known_at": "2026-12-22",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-21",
           "source": "finbert_tone",
-          "value": "0.08"
+          "value": "0.10"
         }
       ],
       "stories": [],
@@ -295,15 +451,48 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-21",
+          "known_at": "2026-12-22",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-21",
+          "period_end": "2026-12-22",
           "source": "finbert_tone",
-          "value": "-0.18"
+          "value": "-0.02"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XNXRxYk1fR29BZ29XT09jVGRkNDdRc09QUjhKbmRBSVdyS0NYZmxUNmc2ZWlneHEwS2lncWZFWmVqQUdMc1hmWUtHTFV0WDRV?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-22T06:30:00+00:00",
+          "quality": 0.8,
+          "title": "Brokers Digest: Local Equities - Consumer, VSTECS Bhd, Sime Darby Bhd, IHH Healthcare Bhd",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOazZSRURQZG1ObVBmRFZjemgwZDFkdEpuVFEtckM0UXJjZ3U3OVhwZDBaMlBUdWc1ek1aVW9OT281Z0FRalZJZXI4WEFwVk1RQzZaV0g5amJlaklsanlMOXBDcTI0X0liVVNGTVVWU05DNGc3OTNYS0tUOWVRVTdlRmgxMG9aYWswOTdlenducW44dlhsZXNMLUVOdw?oc=5",
+          "domain": "privateequitywire.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-22T10:27:42+00:00",
+          "quality": 0.65,
+          "title": "IHH abandons pursuit of TPG\u2019s $7bn Malaysian hospital business",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 2,
+        "polarity_mean": 0.0,
+        "sources": 2,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -315,11 +504,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-21",
+          "known_at": "2026-12-22",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-21",
           "source": "finbert_tone",
-          "value": "0.85"
+          "value": "0.68"
         }
       ],
       "stories": [],
@@ -335,20 +524,131 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-21",
+          "known_at": "2026-12-22",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-21",
+          "period_end": "2026-12-22",
           "source": "finbert_tone",
-          "value": "0.20"
+          "value": "0.10"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LWDZxMThBcXdOTk9WR1Z6N1RGTE52UEFTb0pWeHVWbmxxaFByQ3hISm1VdUxvS1EzazZodmdtZUZ5MVZlYXh5SUk4aDV4N2pP?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-22T15:17:55+00:00",
+          "quality": 0.8,
+          "title": "Genting, Revenue IF, Ramssol, MSM, JAG, Yew Lee Pacific, JS Solar, LAC Med",
+          "uncertainty": 0.9615384615384615
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcWgtQnV1c0wwdE1fLUdGQ2hGbzhPZm54d3JqUVpDQV9pNTVuUm9iUnlIdUZsM19EUTEzbWg3Nk9Fb3h1dVNiV2hkb1I1VGNDaWowelF2UDBNWTdXN1JpWWlLSFNkb1c2aDFIOU4zRlo1VHpSTkNOcS1DWU1scVdxWXlLYjcxd0VmS05jazkxd1VYSzJFVTBVNmpGZnY0WW5xemFhUXV4WXZxSW0zRmfSAbMBQVVfeXFMTS1EM0FualpSeERicjFvM0xVYWpGSHMwamZyMGFUQ3N6c1JqVGd3WDcxdlBvY2tWN2xhbHFXTFoyd0VsNGFmMHNyTjFsLUdoZWVObExEZmZQSndjaXFEOFE1UjFNVVpMVHgtaHA5aVp5eDloZk5JV0pQOW9kRkVRSTViZjdSV1FCYV8yMlJILU1odDRkNFJTaW9VUUxZckVPdHR0dlZFSHNhb05OdXhZMmxhblk?oc=5",
+          "domain": "www.nst.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-22T10:14:33+00:00",
+          "quality": 0.8,
+          "title": "Genting sets RM1.01 rights issue price to raise RM1.3bil",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV09TWEUyMm8tcU16YldEM2ZYeGNlQWN4MVF6SXFYZTY2WjZKY1gxX1E5cUE3ZGg2T2g3enFtV0pZY2N5UXBPaHAzTEhYZGU3T1QxcERwVjhNOUFXTTVRWmtwNklEQUo4RDZEX2dPUkQyLXdCcUhzX19jTDR3Z3hyek5rb1QyZ0NrVmFKUWJiRUdIQ1M5dEotLW1DZWxBZ0p5b0hVU2RCREg1OHd1M0JHeldCeWVFSjB3SVE?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-22T10:11:00+00:00",
+          "quality": 0.8,
+          "title": "Genting sets rights issue price at RM1.01, to raise RM1.3bil",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNekFHei1aZ1k0WEdzMl8yZHZ1M2NLZmlKeGJZWjFKYXhTU1A1YlMxa2E0Z1NnN19GeGJ5OUtFN2lyc2xITXE1cS1HN2U4TFBiLWZXTFN6NlNaeGd4cHA3RGZha1gyaHNlbGJPVWtzM0kwR2tTRTdfTGJ5a0VRQVlhNXVPREdfY3BJMEVZRUk4djZvckxoTlRnai1zSlNVNW9DbWhLYg?oc=5",
+          "domain": "themalaysianreserve.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-22T08:06:51+00:00",
+          "quality": 0.8,
+          "title": "Genting fixes rights issue price at RM1.01 to raise RM1.3b",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN1czZGJQY2ZxVFhjelZjMGc5b29hMEIxRnNGZkF1R2VEUFhMOWpManJGZ0t6Yld1QmFYYktDNUlOM2dqM3lVYXIxd0FvbWYtSjMyOERSSEFWZjBuUFlBdGlzQ3VZV1NUZ3c3cGJNWUxEWTVWbUg5UTFUNkk4dEhVVURhWWh5V3lPZkpzdDJvQTFlWVVxZ1l6aWR3YURmVEFJel9qTjFoYThhV0pmRWtsS183MjhoY01makEtaXQwODNBdw?oc=5",
+          "domain": "www.businesstoday.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-22T07:30:45+00:00",
+          "quality": 0.8,
+          "title": "Genting Sets Rights Issue Price At RM1.01 Per Share, Aims To Raise RM1.3 Billion",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13QUd2ZGotcTJHcHRtSXhPVDdKaGpDNkR5bzhuTmtsUlhZVmp5cVktOVB1aVRya3JDbTllMEVVeUtNUno4eTlWZ3NqeVJyT0hx?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-22T07:14:30+00:00",
+          "quality": 0.8,
+          "title": "Genting sets rights issue price at RM1.01 a share to raise RM1.3 bil",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNFF3bEMxb2ZONHRQOXNnT3JteFp4Y1g2OFdMM3FlYjZwc3daTGo5ZnJfWUctZHpWNE1sY2tHNV9ZRGtwdlN3d0ROTzhsU0FBbjNENG85bDZnSURjZ2dxRElfbE5KN2FHNWp2TkRaWmJUQUZqb0FyWVk5QnE1azlRUHNZeUhNRFlLeFZua09oWFQ5WElQTUk1bGNBbkFpM2pBbnBwMHVLWGk1RjA?oc=5",
+          "domain": "deadspin.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-22T10:11:00+00:00",
+          "quality": 0.65,
+          "title": "Genting Americas Executive Talks Resorts World Bet NJ iGaming Debut",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPamtjWlZFQ3hpYXBDWWFKR0hyZnNvU0EwbWwxTC1keFJsZjFPaXIxY0ZOeEM1NFpwWUNtTUROY19qSTF1bEY0WktiWHJmWW8xNzFNSmhoMWxVMmNUeWs2WER1d1NQb1ZDZjVDakN2bnNVMmRtZnB5VzAyUG1SUWlLZVJzV2NlRWs1VzhHRU5xY3pmSDg?oc=5",
+          "domain": "finimize.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-22T09:54:19+00:00",
+          "quality": 0.65,
+          "title": "Malaysia Stocks Rebounded, But Genting Sank On Rights Pricing",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 9,
+        "polarity_mean": 0.0,
+        "sources": 8,
+        "uncertainty_mean": 0.107
+      },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 25,
+      "escalated": 26,
       "events": [],
       "instrument_id": "XNAS:NVDA",
       "label": "NVIDIA",
@@ -493,6 +793,19 @@
       "stories": [
         {
           "day": null,
+          "doc_id": "https://www.nst.com.my/business/corporate/2026/12/1604282/intel-wins-major-china-ai-chip-commitments-nvidia-falters",
+          "domain": "www.nst.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-22T12:13:59+00:00",
+          "quality": 1.0,
+          "title": "Intel wins major China AI chip commitments as Nvidia falters",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
           "doc_id": "https://finance.yahoo.com/markets/options/articles/ninjatrader-plans-more-single-stock-161001065.html?.tsrc=rss",
           "domain": "finance.yahoo.com",
           "escalated": true,
@@ -581,27 +894,14 @@
           "quality": 0.85,
           "title": "Nvidia Is Driving \u201cAbout a Quarter of S&P Earnings Growth,\u201d per Goldman. Index Funds Can\u2019t Escape Its Slump",
           "uncertainty": 0.17857142857142855
-        },
-        {
-          "day": null,
-          "doc_id": "finnhub:144784763",
-          "domain": "Yahoo",
-          "escalated": true,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-12-21T15:04:32+00:00",
-          "quality": 0.85,
-          "title": "Ways to survive the AI trade in 2027, catalysts to Nvidia rally",
-          "uncertainty": 0.3865979381443299
         }
       ],
       "tone": {
         "intensity_max": 0.333,
-        "n": 84,
-        "polarity_mean": 0.028,
-        "sources": 33,
-        "uncertainty_mean": 0.116
+        "n": 85,
+        "polarity_mean": 0.039,
+        "sources": 34,
+        "uncertainty_mean": 0.115
       },
       "upcoming": []
     },
@@ -857,10 +1157,10 @@
       ],
       "tone": {
         "intensity_max": 0.333,
-        "n": 39,
-        "polarity_mean": 0.051,
-        "sources": 24,
-        "uncertainty_mean": 0.08
+        "n": 40,
+        "polarity_mean": 0.05,
+        "sources": 25,
+        "uncertainty_mean": 0.078
       },
       "upcoming": []
     },
