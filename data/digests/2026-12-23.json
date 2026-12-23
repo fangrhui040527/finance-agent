@@ -1,6 +1,96 @@
 {
   "collection": [
     {
+      "at": "2026-12-23T16:40:01.878517+00:00",
+      "detail": "facts 14; scored 32 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 16,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-23T16:40:00.420228+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-23T16:40:00.418192+00:00",
+      "detail": "facts 5; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-23T16:39:55.154237+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-23 01:24Z; the oldest item read is 2026-12-23 16:26Z, so 15.0h of the window was never served",
+      "fetched": 17,
+      "kept": 16,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 16
+    },
+    {
+      "at": "2026-12-23T16:39:53.609053+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-23T16:39:51.810383+00:00",
+      "detail": "window overflow: all 150 dated items are newer than the window's start (2026-12-22 16:49Z); the oldest is 2026-12-22 22:27Z, so 5.6h scrolled off unseen; read 3 pages, the most this feed may; page 2 starts 3.8h before page 1 ends (2026-12-23 06:52Z under 2026-12-23 10:42Z): the items between were served by neither",
+      "fetched": 150,
+      "kept": 144,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 136
+    },
+    {
+      "at": "2026-12-23T16:39:45.633313+00:00",
+      "detail": "window overflow: all 50 dated items are newer than the window's start (2026-12-22 16:48Z); the oldest is 2026-12-22 21:15Z, so 4.4h scrolled off unseen",
+      "fetched": 50,
+      "kept": 50,
+      "source": "fmt_business",
+      "status": "degraded",
+      "stored": 48
+    },
+    {
+      "at": "2026-12-23T16:39:44.202667+00:00",
+      "detail": "read but empty: Press Metal, Genting, Maybank, Tenaga, Petronas Chemicals, IHH",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-23T16:39:43.345212+00:00",
+      "detail": "read but empty: Petronas Chemicals; named the company: 13 of 29 (lowest: Press Metal 0/4, Tenaga 1/5, Genting 2/7)",
+      "fetched": 30,
+      "kept": 29,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 23
+    },
+    {
+      "at": "2026-12-23T16:39:41.267708+00:00",
+      "detail": "grouped 3 names per request; 2 requests (HTTP 429 on request 2: the rest of the slot is deferred, not asked); read but empty: Press Metal, Maybank; failed: GDELT fetch failed: HTTP Error 429: Too Many Requests (Tenaga, Petronas Chemicals, IHH); named the company: 1 of 24 (lowest: Press Metal + Genting + Maybank 1/24)",
+      "fetched": 27,
+      "kept": 24,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 3
+    },
+    {
       "at": "2026-12-23T01:24:03.794097+00:00",
       "detail": "facts 10; scored 275 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 10,
@@ -83,18 +173,18 @@
     }
   ],
   "counts": {
-    "articles": 61825,
+    "articles": 62051,
     "documents": 0,
-    "escalated": 8111,
+    "escalated": 8113,
     "events": 4572,
     "failed_sweeps": 121,
-    "linked": 29150,
-    "observations": 10951,
+    "linked": 29163,
+    "observations": 10970,
     "series": 31,
-    "sweeps": 2483
+    "sweeps": 2493
   },
   "day": "2026-12-23",
-  "generated_at": "2026-12-23 01:25 UTC",
+  "generated_at": "2026-12-23 16:40 UTC",
   "macro": [
     {
       "change": "-0.08",
@@ -228,22 +318,94 @@
   "names": [
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 1,
       "events": [],
       "instrument_id": "MYX:1155",
       "label": "Maybank",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-22",
+          "known_at": "2026-12-23",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-22",
+          "period_end": "2026-12-23",
           "source": "finbert_tone",
-          "value": "0.10"
+          "value": "0.18"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://www.nst.com.my/news/nation/2026/12/1605037/maybank2u-website-undergo-nightly-maintenance-until-jan-4",
+          "domain": "www.nst.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-23T15:12:58+00:00",
+          "quality": 1.0,
+          "title": "Maybank2u website to undergo nightly maintenance until Jan 4",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYkxKVjBnOHNmblY1U1EySUlGSWl2Wjh6T3RTajJYaDg2UHIxNlNJV0tuSUlGRU1YNjJZTWo2LXdGaWxDLUJhSExSSk14U3VVZVRoRWlTYXd2TVBiano3eEFDQTZWaHB3STA2QkhVcXZ3dlh2SGhTU3pmay1aWXRBRWx5Tnp6SHYwdlZsSnNUZWZ5RjhzTVNibg?oc=5",
+          "domain": "www.bangkokpost.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-23T02:03:00+00:00",
+          "quality": 0.65,
+          "title": "Tough market forces Maybank to diversify",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVmJOeDFLOHdpVGhRcXBsRmNMaVF6SlNyUnFRNXkzUzdPRmJ0aWNWdzlHSEtJSWNXMlFHY0JNRloyUUlqdHotS3dWOFJDSDJoTVBxcW1zSkRza1k4X0xkYlVLVlJCSlRwaXlOVXBDNUd0dnBRWmd6bXFDRnJONXhEMExjLU9aU2RlRkhseFA1NnhqQXRWbmxyMjd0bDBwSXhuMWZWdWM4d3JNYXFXYndjU3ln?oc=5",
+          "domain": "www.ad-hoc-news.de",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-23T00:46:54+00:00",
+          "quality": 0.65,
+          "title": "Muangthai Capital stock: Maybank sees limited cap risk",
+          "uncertainty": 1.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yMlRVNHlaR2p5QWJrS0FDUkU4WUpsejdjYTBlQkplY29RWmVLMTRZQVBEU3E5amhvOEFGbHVPRk5wcnNpMlcwT181NDl6RzN5YmkyQlQ0ZTR1ZmxDSWhnTUEwYXU0cGItdVhUU2ZmdVF0TTNFV2c?oc=5",
+          "domain": "www.tradingview.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-22T22:08:05+00:00",
+          "quality": 0.65,
+          "title": "PT Bank Maybank Indonesia Tbk Class A Market Cap \u2013 IDX:BNII",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pb2YzRUdZSkp1OXViX0syQ1I4RTFLVlZEajFCWnhFc1hSbWczUHRHajdFMFFINGRqT1pBS0hDWVJZemR2ajAydzY2cW56MXlXem1RQ1Blc0x6OXJCZ1dGenliaTFuUkc2ajRPaEcwNGlBbFJ4c0tqNjRB?oc=5",
+          "domain": "www.tradingview.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-22T18:00:53+00:00",
+          "quality": 0.65,
+          "title": "Malayan Banking Bhd. Market Cap \u2013 MYX:MAYBANK",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 5,
+        "polarity_mean": 0.0,
+        "sources": 4,
+        "uncertainty_mean": 0.2
+      },
       "upcoming": []
     },
     {
@@ -255,15 +417,35 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-22",
+          "known_at": "2026-12-23",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-22",
+          "period_end": "2026-12-23",
           "source": "finbert_tone",
-          "value": "0.30"
+          "value": "0.11"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR180VDVudFZSTjBXWFhjX2llNE9KSkwyTTZQWFhCeTNCblZZZExDYUVDZWFDMHNEcV9IR245TmdEeEc1OXV0TU9LOGoxQlhfZXN0bVdlLWtRSUl1dXo4V1BKMm1QYjJOQWo1d0RtTmNjX3BzOGVSSVBzcm1KN0o5al9IVTdyUUxnUVpxYmRnTUI4V3dXcWxiZzdhRWlWUlhWVENTVnVZdXVFX1RpeFVKV1p0REhnTWY4WFpiM2FzRGI?oc=5",
+          "domain": "www.ad-hoc-news.de",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-23T01:47:14+00:00",
+          "quality": 0.65,
+          "title": "Tenaga Nasional stock: RHB Research keeps buy call, RM16.50 target",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 1,
+        "polarity_mean": 0.0,
+        "sources": 1,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -295,15 +477,74 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-22",
+          "known_at": "2026-12-23",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-22",
+          "period_end": "2026-12-23",
           "source": "finbert_tone",
-          "value": "-0.02"
+          "value": "0.02"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqMjI4OHV6N2JsS1ZtOE9zQ0Jtem5MUEd5NUgwV0xZMi01eExNc3k2ZW90bEJOM2tMQktxeThtSGthemJjSlEzUVVLclMtR2dh?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-23T14:59:36+00:00",
+          "quality": 0.8,
+          "title": "IHH, Nexgram, Carlsberg, Big Caring, Gadang, Vestland, Warisan TC, HB Global, PJBumi, Elridge, Critical Holdings, CBH Engineering & Inta Bina",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOam5COE93LXk5d1I3OEFQYzhZVW91cThfTjZ4SDQ2UzBPVkZuRl92Y1poUUxiUUxIRUFTLU13d01DRTFHQ2xtRC1BcEFJaDhaWldCd3U5aWZFWGpiTTFiWF9neEItY01BaGphMXZBSzU4ZDdackdaaHd6Mlh2Ymxuc0dDMnFYdTV1MjlqNnpUN0J3T1FISnhPcE1Sb2NTRU43UUhWdmNFMkxiZG5EVmdOZ1lzUVBnNDd3OUHSAb8BQVVfeXFMT0ZjbnlyTzRpT0ZDWHl3NWJRMVUxYkpiMENEbzlUZ19Bemd5Z3M4aXpLeWQ0R0NTaWVZWHJpUVhyV0s5a2tiTmpnT3hWa196dUtuQ0VWTkdpR0gyOU1ydnI4b0J0b3hpOVlEMzgwVU1McHc5eGZzWllqSElYN0VhU3lQTDZSWk0yY3B2TmVQYmVJN1c3SFdkT1llZWVFanVHd2tIQS1pVFZ2S2RpbVhNcHppQl9VbE5GdTZLMWlOb3c?oc=5",
+          "domain": "www.nst.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-23T05:24:59+00:00",
+          "quality": 0.8,
+          "title": "IHH walks away from Asia OneHealthcare deal over US$7bil valuation",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHVEJoUElwNldlTEdMZHlxT2tIdkYxU2tOVGZ5MnNBRDY4cmMybnFNcTMyS09vaGdGTjFNVE1zMHhXWE0zTmhQMkhBSW5aTHln?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-23T03:54:13+00:00",
+          "quality": 0.8,
+          "title": "IHH Healthcare drops pursuit of Asia OneHealthcare \u2014 WSJ",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaUIwc21pVlVIa216YnJPeXdtWXNUUHg2bjRaQV9GeHVwdXRYeFNnRWtjQk1Vb2VYMXlsdGdLelRETjdXWE1XdTJmOWNxTVdKdm5YYzB3QVZpWG16b050bG1WZEo0a01BRHRTZG4zdkNxdzU1SWVBYUlVUXNLTnJmQk5sUFc4Z3ZlX2h1UmNBRER6SkNmeGVwbFZIX1BOR1FDMXVZbg?oc=5",
+          "domain": "tradersunion.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-23T04:10:48+00:00",
+          "quality": 0.65,
+          "title": "IHH Healthcare drops Asia OneHealthcare acquisition plan",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 4,
+        "polarity_mean": 0.0,
+        "sources": 3,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -328,18 +569,18 @@
     },
     {
       "earnings": [],
-      "escalated": 2,
+      "escalated": 3,
       "events": [],
       "instrument_id": "MYX:3182",
       "label": "Genting",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-22",
+          "known_at": "2026-12-23",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-22",
+          "period_end": "2026-12-23",
           "source": "finbert_tone",
-          "value": "0.10"
+          "value": "0.04"
         }
       ],
       "stories": [
@@ -370,6 +611,19 @@
           "uncertainty": 0.0
         },
         {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONEhRam9SZ0RPSG5WVUFKYnhnblJIZEpUTmpYTHB6NHNZS1JBVGhFdGNZbDVuVzQ2aUpQemNBNVRfd3Z2NnFDMGlFSGFrc3JvUVlXc2RSNDNuUTNtT3VrUU9HQW1ZSEg4b2JkWV9rX09DR0FZNlRUOF9vWDV5YkVyRGQ3S280NjFKSjBhUWdjS0JnRVNQZWVzeUdVM29sUDloUXFYNzFDcHM5UQ?oc=5",
+          "domain": "www.businesstoday.com.my",
+          "escalated": true,
+          "intensity": 0.3333333333333333,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-23T04:26:05+00:00",
+          "quality": 0.8,
+          "title": "Genting Share Price Plunge 57% YTD, 2027 Outlook Remains Cloudy",
+          "uncertainty": 0.0
+        },
+        {
           "day": "2026-12-23",
           "doc_id": "web_search:https://www.nst.com.my/business/corporate/2026/12/1604196/genting-sets-rm101-rights-issue-price-raise-rm13bil",
           "domain": "www.nst.com.my",
@@ -393,6 +647,19 @@
           "published_at": "2026-12-23T01:25:29.423794+00:00",
           "quality": 0.85,
           "title": "Malaysia Stocks Rebounded, But Genting Sank On Rights Pricing - Finimize",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUTdMMzJaZWJkdW5tNzE4Ui1UWGdzQmlaczBoSC1zMnhkSXNBVmtNSnRSdVY0eWQtd05RQTliRk51STRjd0NlcURHckpBbEREZ0tGTVVSTUtTZERkVVZmRFFaTHpXWG8xTjdiUU5NSUEwczY2RFJkbTRaNDVFNG5rVXIwRTVpTnI5X3dybkM1MXFxNXdqTVRFWnZKbGM5bkFScXpscmQxX0tQdw?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-22T21:05:07+00:00",
+          "quality": 0.8,
+          "title": "Genting shares drop 13% as rights issue priced",
           "uncertainty": 0.0
         },
         {
@@ -423,11 +690,11 @@
         }
       ],
       "tone": {
-        "intensity_max": 0.0,
-        "n": 6,
+        "intensity_max": 0.333,
+        "n": 8,
         "polarity_mean": 0.0,
-        "sources": 5,
-        "uncertainty_mean": 0.173
+        "sources": 6,
+        "uncertainty_mean": 0.13
       },
       "upcoming": []
     },
@@ -683,10 +950,10 @@
       ],
       "tone": {
         "intensity_max": 0.333,
-        "n": 115,
+        "n": 116,
         "polarity_mean": -0.06,
         "sources": 42,
-        "uncertainty_mean": 0.093
+        "uncertainty_mean": 0.092
       },
       "upcoming": []
     },

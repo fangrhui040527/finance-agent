@@ -1,36 +1,51 @@
 # Digest 2026-12-23
 
-Generated 2026-12-23 01:25 UTC · slot `all` · 61825 articles in the corpus, 10951 observations, 4572 events in the fact book.
+Generated 2026-12-23 16:40 UTC · slot `all` · 62051 articles in the corpus, 10970 observations, 4572 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- quiet: nothing collected for this name in the window
+- tone: 5 stories from 4 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.20 · 1 escalated
+- 2026-12-23 www.nst.com.my — Maybank2u website to undergo nightly maintenance until Jan 4 [q 1.00, tone +0.0] ★
+- 2026-12-23 www.bangkokpost.com — Tough market forces Maybank to diversify [q 0.65, tone +0.0]
+- 2026-12-23 www.ad-hoc-news.de — Muangthai Capital stock: Maybank sees limited cap risk [q 0.65, tone +0.0]
+- 2026-12-22 www.tradingview.com — PT Bank Maybank Indonesia Tbk Class A Market Cap – IDX:BNII [q 0.65, tone +0.0]
+- 2026-12-22 www.tradingview.com — Malayan Banking Bhd. Market Cap – MYX:MAYBANK [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.18 (finbert_tone, 2026-12-23)
 
 ### Tenaga (MYX:5347)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-23 www.ad-hoc-news.de — Tenaga Nasional stock: RHB Research keeps buy call, RM16.50 target [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.11 (finbert_tone, 2026-12-23)
 
 ### Petronas Chemicals (MYX:5183)
 - quiet: nothing collected for this name in the window
 
 ### IHH (MYX:5225)
-- quiet: nothing collected for this name in the window
+- tone: 4 stories from 3 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-23 theedgemalaysia.com — IHH, Nexgram, Carlsberg, Big Caring, Gadang, Vestland, Warisan TC, HB Global, PJBumi, Elridge, Critical Holdings, CBH Engineering & Inta Bina [q 0.80, tone +0.0]
+- 2026-12-23 www.nst.com.my — IHH walks away from Asia OneHealthcare deal over US$7bil valuation [q 0.80, tone +0.0]
+- 2026-12-23 theedgemalaysia.com — IHH Healthcare drops pursuit of Asia OneHealthcare — WSJ [q 0.80, tone +0.0]
+- 2026-12-23 tradersunion.com — IHH Healthcare drops Asia OneHealthcare acquisition plan [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.02 (finbert_tone, 2026-12-23)
 
 ### Press Metal (MYX:8869)
 - quiet: nothing collected for this name in the window
 
 ### Genting (MYX:3182)
-- tone: 6 stories from 5 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.17 · 2 escalated
+- tone: 8 stories from 6 sources, polarity +0.00, peak intensity 0.33, uncertainty 0.13 · 3 escalated
 - 2026-12-23 (date only) www.thestar.com.my — Genting sets rights issue price at RM1.01, to raise RM1.3bil [q 1.00, tone +0.0] ★
 - 2026-12-23 (date only) www.tipranks.com — Genting Berhad Announces 1-for-3 Rights Issue of 1,283,525,366 Shares at RM1.01 - TipRanks.com [q 0.85, tone +0.0] ★
+- 2026-12-23 www.businesstoday.com.my — Genting Share Price Plunge 57% YTD, 2027 Outlook Remains Cloudy [q 0.80, tone +0.0] ★
 - 2026-12-23 (date only) www.nst.com.my — Genting sets RM1.01 rights issue price to raise RM1.3bil [q 1.00, tone +0.0]
 - 2026-12-23 (date only) finimize.com — Malaysia Stocks Rebounded, But Genting Sank On Rights Pricing - Finimize [q 0.85, tone +0.0]
+- 2026-12-22 www.thestar.com.my — Genting shares drop 13% as rights issue priced [q 0.80, tone +0.0]
 - 2026-12-22 theedgemalaysia.com — Genting, Revenue IF, Ramssol, MSM, JAG, Yew Lee Pacific, JS Solar, LAC Med [q 0.80, tone +0.0]
 - 2026-12-23 (date only) www.tipranks.com — Genting Berhad Fixes RM1.01 Price for Proposed Rights Issue, RM1,296.4 Million Proceeds, 25.30% Below TERP - TipRanks.com [q 0.65, tone +0.0]
-- snapshot: FinBERT headline tone 0.10 (finbert_tone, 2026-12-22)
+- snapshot: FinBERT headline tone 0.04 (finbert_tone, 2026-12-23)
 
 ### NVIDIA (XNAS:NVDA)
-- tone: 115 stories from 42 sources, polarity -0.06, peak intensity 0.33, uncertainty 0.09 · 50 escalated
+- tone: 116 stories from 42 sources, polarity -0.06, peak intensity 0.33, uncertainty 0.09 · 50 escalated
 - 2026-12-23 finance.yahoo.com — Marvell (MRVL) Could Soar in 2027 as AI Giants Ramp Up Spending on Custom Chips [q 1.00, tone +0.0] ★
 - 2026-12-23 finance.yahoo.com — Coherent Stock Is Down 12.6% Has The Bull Case Changed? [q 1.00, tone +1.0] ★
 - 2026-12-23 finance.yahoo.com — Even If We Exclude Its Dividends, Valero Energy (VLO) Still Beats Nvidia’s 5-Year Total Return [q 1.00, tone +1.0] ★
@@ -90,6 +105,16 @@ Generated 2026-12-23 01:25 UTC · slot `all` · 61825 articles in the corpus, 10
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 16:40 | finbert_tone | ok | 16 | 0 | 0 | facts 14; scored 32 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
+| 16:40 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 16:40 | twse_openapi | ok | 8 | 0 | 0 | facts 5;  |
+| 16:39 | jin10_flash | degraded | 17 | 16 | 16 | facts 0; window not covered back to 2026-12-23 01:24Z; the oldest item read is 2 |
+| 16:39 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 16:39 | nst_business | degraded | 150 | 144 | 136 | window overflow: all 150 dated items are newer than the window's start (2026-12- |
+| 16:39 | fmt_business | degraded | 50 | 50 | 48 | window overflow: all 50 dated items are newer than the window's start (2026-12-2 |
+| 16:39 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Press Metal, Genting, Maybank, Tenaga, Petronas Chemicals, IHH |
+| 16:39 | google_news | ok | 30 | 29 | 23 | read but empty: Petronas Chemicals; named the company: 13 of 29 (lowest: Press M |
+| 16:39 | gdelt | throttled | 27 | 24 | 3 | grouped 3 names per request; 2 requests (HTTP 429 on request 2: the rest of the  |
 | 01:24 | finbert_tone | ok | 10 | 0 | 0 | facts 10; scored 275 titles with Xenova/finbert@8f269abebfdd onnx/model_quantize |
 | 01:24 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
 | 01:24 | jin10_flash | degraded | 18 | 18 | 17 | facts 0; window not covered back to 2026-12-22 19:34Z; the oldest item read is 2 |
