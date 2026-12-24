@@ -1,6 +1,96 @@
 {
   "collection": [
     {
+      "at": "2026-12-24T16:32:00.843114+00:00",
+      "detail": "facts 14; scored 36 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 16,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-24T16:32:00.192904+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-24T16:32:00.190707+00:00",
+      "detail": "facts 5; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-24T16:31:54.574141+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-24 01:29Z; the oldest item read is 2026-12-24 15:57Z, so 14.5h of the window was never served",
+      "fetched": 18,
+      "kept": 18,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 17
+    },
+    {
+      "at": "2026-12-24T16:31:53.245964+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-24T16:31:50.613109+00:00",
+      "detail": "window overflow: all 150 dated items are newer than the window's start (2026-12-23 16:39Z); the oldest is 2026-12-23 23:57Z, so 7.3h scrolled off unseen; read 3 pages, the most this feed may; page 2 starts 3.8h before page 1 ends (2026-12-24 07:26Z under 2026-12-24 11:17Z): the items between were served by neither",
+      "fetched": 150,
+      "kept": 149,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 140
+    },
+    {
+      "at": "2026-12-24T16:31:46.393262+00:00",
+      "detail": "",
+      "fetched": 47,
+      "kept": 47,
+      "source": "fmt_business",
+      "status": "ok",
+      "stored": 46
+    },
+    {
+      "at": "2026-12-24T16:31:45.635896+00:00",
+      "detail": "read but empty: IHH, Press Metal, Genting, Maybank, Tenaga, Petronas Chemicals",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-24T16:31:44.835077+00:00",
+      "detail": "read but empty: Petronas Chemicals; named the company: 15 of 33 (lowest: Press Metal 0/1, Genting 2/7, Maybank 4/11)",
+      "fetched": 36,
+      "kept": 33,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 29
+    },
+    {
+      "at": "2026-12-24T16:31:40.852458+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: Maybank, Tenaga, Petronas Chemicals",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    },
+    {
       "at": "2026-12-24T01:29:17.473673+00:00",
       "detail": "facts 12; scored 247 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 12,
@@ -83,18 +173,18 @@
     }
   ],
   "counts": {
-    "articles": 62475,
+    "articles": 62707,
     "documents": 0,
     "escalated": 8181,
     "events": 4573,
     "failed_sweeps": 121,
-    "linked": 29400,
-    "observations": 11039,
+    "linked": 29419,
+    "observations": 11058,
     "series": 31,
-    "sweeps": 2506
+    "sweeps": 2516
   },
   "day": "2026-12-24",
-  "generated_at": "2026-12-24 01:30 UTC",
+  "generated_at": "2026-12-24 16:36 UTC",
   "macro": [
     {
       "change": "0.01",
@@ -235,11 +325,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-23",
+          "known_at": "2026-12-24",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-23",
+          "period_end": "2026-12-24",
           "source": "finbert_tone",
-          "value": "0.18"
+          "value": "-0.10"
         }
       ],
       "stories": [
@@ -255,13 +345,78 @@
           "quality": 1.0,
           "title": "Maybank2u website to undergo nightly maintenance until Jan 4",
           "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/rhb-maybank-report-digital-banking-disruptions-amid-heightened-cyber-threat",
+          "domain": "www.freemalaysiatoday.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T14:31:00+00:00",
+          "quality": 0.8,
+          "title": "RHB, Maybank report digital banking disruptions amid heightened cyber threat",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBISDBfam1Qa290NzVtSmxqV0p3d05qcWRQbHU1c1VKMG1EZDRtdEhTdG1za1ZxWGFVRkNrbWU1RDl6YWlJM2MtSWpxTWVESm1q?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T14:29:30+00:00",
+          "quality": 0.8,
+          "title": "Yinson, Maybank, RHB Bank, ETA Group, MN Holdings, YTL Power, PRG, Capital A, Warisan TC, Handal Energy, Aquawalk, PTT Synergy, MClean",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeVFVUzNqdnFVLTVxMG9CMWxMNDJYUlBzRWZ0YmlCQUdjT0t0bzRMdklsU29fQTNYblRVV0JNb0E1RUZ2NnNrVG83bW5kR0FTV2s0dmdyY0U3Zm1QTkRSMVpYN01FbGI3ZzUyRmNubnR6TUowalB2VVc3NlNFalFMaVBpUGpTcWhKcmxfbTlTTFQzaHd2MjZ3VG9OdVpqUzRyWVZTTHZDLXJMeFQxeGRiZnNBM1hBWEpiek5MdldibjZIZmR3LXZSOFFMX0VZUHUzelF6R2thN2E?oc=5",
+          "domain": "kalkine.com.au",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T03:35:44+00:00",
+          "quality": 0.65,
+          "title": "Maybank Securities Lodges Initial Substantial Holding Notice for Starpharma Holdings with 8.19% Stake",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9lcTMtTXQzbUg1dy1WSldEMUx2WUNIWE10ZzJmWEN6a3Zza0FhUUlBTFlvaW9RQ2hwRVBhM18yZDFvWUNhN29mUzBR?oc=5",
+          "domain": "yespress.io",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T00:54:55+00:00",
+          "quality": 0.65,
+          "title": "Alexis Maybank - Co-founder and founding CEO, Gilt.com",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95Tml2S3BkVU1WczN0VUpjclFVY05rU2s0NnlwczA3cUNGcTQ3Q2tmN1R5MmdKNDBZc2x2QVFybHBYYWZ3OGtNRThvakMxQUM5SllTcktvVmtLRUVfLWVMS3ZWR0xFWG5IM1NlUVJBNjhuNHBD?oc=5",
+          "domain": "www.tradingview.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-23T22:48:57+00:00",
+          "quality": 0.65,
+          "title": "Maybank Securities (Thailand) Public Company Limited Market Cap \u2013 SET:MST",
+          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 1,
+        "n": 6,
         "polarity_mean": 0.0,
-        "sources": 1,
+        "sources": 6,
         "uncertainty_mean": 0.0
       },
       "upcoming": []
@@ -275,15 +430,113 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-23",
+          "known_at": "2026-12-24",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-23",
+          "period_end": "2026-12-24",
           "source": "finbert_tone",
-          "value": "0.11"
+          "value": "0.54"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZHlFM1ZkVkVGRjJVbzc1ZDAtZHJlU2kxY0YxMjJLR2ZhY05XNmVHU3h1WV9Idk5lUGxnQU16LWFVQUh1SThzOS1wRDYxSVo0Um5Qdkg0dXhvQ01kd29aSVBTbjljUzUxdXo3Z2duTzVUOVlXVG9zZlpCUTZMeXNtb2ZTaklscFNicVRpQjJuQmJXcEkzd3dESFBINnJqSVllcnF1T0tLUDF2UV9fbG5BMko5Y1FFWkVMZjlN0gHAAUFVX3lxTFBhWm1mNjdyYmpLZ01WaGVMcWhFTkp6WkVVbE9IeDB2M3duMENjdFN5bzQ3SXk0ZmM3bzlQR0gzRi03bWFQbkJseEtnanBnYWMzQ2VlNWJjcEVsbWxXMUZUR3Q3ZUNDVmlTenhqNk1SV1hJT3QtcUFkYWVwdXBPa24xS3g2c0dXczFHTGFzaVFnTHZ6MVZNdXRNanowcWVrVk1Kdi15VlFXa0tGQ1pqMGFHN0FMRmkwRDY1OFp1VGc2NQ?oc=5",
+          "domain": "www.nst.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T11:50:49+00:00",
+          "quality": 0.8,
+          "title": "MN Holdings secures RM161mil high voltage power infra job from TNB",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SY3ZSNmNrTGY1X3R6OHBDaWEtbWZlV3Z6VHI3RWd4NlVQNy1ldVd1Zm5tQ2RCaGtieGh6MFMwY1JMcUVDR2NEWGhodUE4eVlP?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T11:41:47+00:00",
+          "quality": 0.8,
+          "title": "MN Holdings JV bags RM161 mil in power infrastructure contracts from Tenaga",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GU0dsYmxFNGNFOGJiNkQ4S2lRWDB5cVVpZDJwV0EwcXdBa3lEbWdwY01PSG5ZVW1ObG1zbkw5bjZUdmlQeWNqNm5kRFVIZTZWVlB2ZTNITHhnTE9BajVSeENDSkxsd1l3M3dQTEEtMzN2dllaMWZBZA?oc=5",
+          "domain": "www.tradingview.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T12:11:15+00:00",
+          "quality": 0.65,
+          "title": "Tenaga Nasional Bhd Market Cap \u2013 MYX:TENAGA",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDNoQjBoeHNnYVoxVHp0dEUtSlNMaE9kZFBuQlZUQXVUaGlnX2Z5cTFYYjBSNFR6SnM2M0pZbHN5ZW91cG9SQldWdnpDNHJ5dG42amk5WUpWbnBEVjE3T2hzUGpvZGx4TDFNZ0RzcF9udEJRTDgtdmxqNEpuS1NJdnZFWVBlanN3UkFiVEluV052WGZKeTBuS1Q3QTc?oc=5",
+          "domain": "themalaysianreserve.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 1.0,
+          "published_at": "2026-12-24T11:34:36+00:00",
+          "quality": 0.8,
+          "title": "MN Holdings JV wins RM161m TNB contracts in KL, Johor",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSUFqTVFqUDdWRS00SXhXUXYzZDNQTTZiQ0U4Yzh0b1BNMVc1MjJIZzZyUmc4ODl6aGF2RUcyM2tGNFJMSk5LUXlfMXZ5VTNBckoyeWdseFJVeXV3NVBxMGtzVlowVkp0UzNIU09STG1FZFVUQUpROHlub0Zkc05HazVsc2ZjUnRYbHFfbWV0bU9MNnNNdXZFTHFPUnJkMnJTUC1JY0JhbWx6QW8xOG95MmFYRzdFUzRWaGZacW5SQXhOZGpOZVlMcg?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T11:23:00+00:00",
+          "quality": 0.8,
+          "title": "MN Holdings Secures RM161mil power infrastructure contracts from TNB",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQenl0TF9zSHZnWEdlZktqOEIzeUJHQXl1eXV2LXpqbU1FT080UFpCV3VfS2dJd3FKdW03Sjk5dG1NbGloOHZ4T1BfdTEtTV9RM1l0TC16TUd3MU5HWVhudlJJVkxjQnhhZTh6VlVERk4zak5FRC1zTTF0R28yLUxtS3JibDkzdE0yUWhVSjlOSHhYbzZZVlBBRWtPYWNsWDBXT2NUSzRxUFR6am5iUUtLdXp0UDU4WDMyaUdoanJ4aWxqVGlaMkdWdEhpbW1zWTdYaHJv?oc=5",
+          "domain": "www.businesstoday.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T11:15:09+00:00",
+          "quality": 0.8,
+          "title": "MN Holdings Secure RM161 Million TNB Contracts For Power Infrastructure Upgrades In KL, Johor",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPci1fSmU5TnY0bW9sbWVUWHJBTUNELWs2dmRlSko4TjFaNGltRzZlZ0t4dzFZdjJaMU04WmdWOGdWX05lWXppOVh3Vm1UZk44Wk9uSkNER21ub3lTdkVlN2swR0NVS0ZySTRzNXdBdUFiR1ZlaUJ2RjV4ZFpHNWJjMFNRWVhJUW12WHgtMEFyREk0ODlQcGNhSml0bw?oc=5",
+          "domain": "tradersunion.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 1.0,
+          "published_at": "2026-12-24T11:56:42+00:00",
+          "quality": 0.65,
+          "title": "MN Holdings joint venture wins TNB contracts worth RM160.99 million",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 7,
+        "polarity_mean": 0.286,
+        "sources": 7,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -315,11 +568,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-23",
+          "known_at": "2026-12-24",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-23",
+          "period_end": "2026-12-24",
           "source": "finbert_tone",
-          "value": "0.02"
+          "value": "0.21"
         }
       ],
       "stories": [
@@ -390,6 +643,19 @@
         },
         {
           "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNamRsTk9wMmhPd2hZdmFLd0owN0VQTDI0VVAtZ3BfbXg3eWthd0VnZ2pTOXh5YTZiYzFKMHBidkprb2d4d000ZnZ3cFlvWGJwc1ZxMW04MDYxSXcxeUowZ2Y3cWtkcWhiVTdxU3FPTVdpcTYtNDRESzJBb2ltZEdOd016ak8tdWVsN2c?oc=5",
+          "domain": "www.businesstoday.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T00:28:02+00:00",
+          "quality": 0.8,
+          "title": "Stock Picks: MR DIY And IHH Healthcare",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
           "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqMjI4OHV6N2JsS1ZtOE9zQ0Jtem5MUEd5NUgwV0xZMi01eExNc3k2ZW90bEJOM2tMQktxeThtSGthemJjSlEzUVVLclMtR2dh?oc=5",
           "domain": "theedgemalaysia.com",
           "escalated": false,
@@ -400,14 +666,27 @@
           "quality": 0.8,
           "title": "IHH, Nexgram, Carlsberg, Big Caring, Gadang, Vestland, Warisan TC, HB Global, PJBumi, Elridge, Critical Holdings, CBH Engineering & Inta Bina",
           "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSVFKZXNNU0N1d3M1MlRISWhMM2hHeHJZRkg4Ykg2T0lDQXVRTTFPWjJ6UWY1VmdQNmNLUmRrNzNoVEtXblR1Z0VwMVk3YmoxZ1oxUG9sTEs4eXpGOW9oWXVDTkp2bE9DMS1Ub0JqMzlVZGpFUHBLcFVyTS01UFVtc3M5dnRBSUNDQVR6TlZOWkRUNGl5NGtjLUFMWWRjY05pdFAwU3ZkRHFwbjBPZ0Z3cDlSamFfUjJEUWRvWE5oTjgtdw?oc=5",
+          "domain": "www.tipranks.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T09:49:04+00:00",
+          "quality": 0.65,
+          "title": "Employees Provident Fund Board Disposes 130,500 IHH Shares on 21 Dec 2026",
+          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 6,
-        "polarity_mean": 0.167,
+        "n": 8,
+        "polarity_mean": 0.125,
         "sources": 5,
-        "uncertainty_mean": 0.121
+        "uncertainty_mean": 0.091
       },
       "upcoming": []
     },
@@ -420,11 +699,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-22",
+          "known_at": "2026-12-24",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-21",
+          "period_end": "2026-12-24",
           "source": "finbert_tone",
-          "value": "0.68"
+          "value": "0.66"
         }
       ],
       "stories": [
@@ -460,15 +739,48 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-23",
+          "known_at": "2026-12-24",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-23",
           "source": "finbert_tone",
-          "value": "0.04"
+          "value": "0.05"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5VFMtUlczQ0FLZFRvVjB5MmtkdUxmU2tlRDRrMlZsc3BvdDM4NFM2Z01YNEItdlA0TjJTekNsaWk5UGZXNHNBaHpqZWh3eWYycmNYUzN0d3RZRUxYMEdqTjdFMl9nN25kc1NaMThmMy16YkVXSldra0Vn?oc=5",
+          "domain": "www.tradingview.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-23T18:19:03+00:00",
+          "quality": 0.65,
+          "title": "Genting Bhd. Market Cap \u2013 MYX:GENTING",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ0F0WUVRQUFidGVHUmhtdzBrUG56ZjNnejZTUW5TNUdFRjRERllOVFFlUUg4b2ZOM1BsYXlzNGpyallCM2kxUGdmYkhGQmZYM1luMVVpWG1RSFJ4RVZDdWNUekpQTTYtMHdwMWJTREZsNW90SUVVX3Y5SU54QjFjc1BqOVU5Y1NIcUlqeG5BYWVySzhTSEFrVlNMaVptVmlWbjZvdw?oc=5",
+          "domain": "www.insidermedia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-23T16:52:25+00:00",
+          "quality": 0.65,
+          "title": "Genting Casino Reading reopens following \u00a32m refurbishment",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 2,
+        "polarity_mean": 0.0,
+        "sources": 2,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {

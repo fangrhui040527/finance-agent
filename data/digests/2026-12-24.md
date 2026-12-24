@@ -1,37 +1,55 @@
 # Digest 2026-12-24
 
-Generated 2026-12-24 01:30 UTC · slot `all` · 62475 articles in the corpus, 11039 observations, 4573 events in the fact book.
+Generated 2026-12-24 16:36 UTC · slot `all` · 62707 articles in the corpus, 11058 observations, 4573 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 1 escalated
+- tone: 6 stories from 6 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 1 escalated
 - 2026-12-23 www.nst.com.my — Maybank2u website to undergo nightly maintenance until Jan 4 [q 1.00, tone +0.0] ★
-- snapshot: FinBERT headline tone 0.18 (finbert_tone, 2026-12-23)
+- 2026-12-24 www.freemalaysiatoday.com — RHB, Maybank report digital banking disruptions amid heightened cyber threat [q 0.80, tone +0.0]
+- 2026-12-24 theedgemalaysia.com — Yinson, Maybank, RHB Bank, ETA Group, MN Holdings, YTL Power, PRG, Capital A, Warisan TC, Handal Energy, Aquawalk, PTT Synergy, MClean [q 0.80, tone +0.0]
+- 2026-12-24 kalkine.com.au — Maybank Securities Lodges Initial Substantial Holding Notice for Starpharma Holdings with 8.19% Stake [q 0.65, tone +0.0]
+- 2026-12-24 yespress.io — Alexis Maybank - Co-founder and founding CEO, Gilt.com [q 0.65, tone +0.0]
+- 2026-12-23 www.tradingview.com — Maybank Securities (Thailand) Public Company Limited Market Cap – SET:MST [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone -0.10 (finbert_tone, 2026-12-24)
 
 ### Tenaga (MYX:5347)
-- quiet: nothing collected for this name in the window
+- tone: 7 stories from 7 sources, polarity +0.29, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-24 www.nst.com.my — MN Holdings secures RM161mil high voltage power infra job from TNB [q 0.80, tone +0.0]
+- 2026-12-24 theedgemalaysia.com — MN Holdings JV bags RM161 mil in power infrastructure contracts from Tenaga [q 0.80, tone +0.0]
+- 2026-12-24 www.tradingview.com — Tenaga Nasional Bhd Market Cap – MYX:TENAGA [q 0.65, tone +0.0]
+- 2026-12-24 themalaysianreserve.com — MN Holdings JV wins RM161m TNB contracts in KL, Johor [q 0.80, tone +1.0] [mention]
+- 2026-12-24 www.thestar.com.my — MN Holdings Secures RM161mil power infrastructure contracts from TNB [q 0.80, tone +0.0] [mention]
+- 2026-12-24 www.businesstoday.com.my — MN Holdings Secure RM161 Million TNB Contracts For Power Infrastructure Upgrades In KL, Johor [q 0.80, tone +0.0] [mention]
+- 2026-12-24 tradersunion.com — MN Holdings joint venture wins TNB contracts worth RM160.99 million [q 0.65, tone +1.0] [mention]
+- snapshot: FinBERT headline tone 0.54 (finbert_tone, 2026-12-24)
 
 ### Petronas Chemicals (MYX:5183)
 - quiet: nothing collected for this name in the window
 
 ### IHH (MYX:5225)
-- tone: 6 stories from 5 sources, polarity +0.17, peak intensity 0.00, uncertainty 0.12 · 1 escalated
+- tone: 8 stories from 5 sources, polarity +0.12, peak intensity 0.00, uncertainty 0.09 · 1 escalated
 - 2026-12-24 (date only) www.freemalaysiatoday.com — Bursa’s key index extends gains amid year-end window dressing [q 1.00, tone +1.0] ★
 - 2026-12-24 (date only) theedgemalaysia.com — IHH Healthcare drops pursuit of Asia OneHealthcare — WSJ [q 1.00, tone +0.0]
 - 2026-12-24 (date only) www.businesstoday.com.my — Stock Picks: MR DIY And IHH Healthcare - BusinessToday [q 1.00, tone +0.0]
 - 2026-12-24 (date only) www.malaymail.com — Bursa opens slightly higher despite Wall Street dip, political uncertainty [q 1.00, tone +0.0]
 - 2026-12-24 (date only) www.tipranks.com — EPF Reports Transfer of 10,195,322 IHH Healthcare Shares on Dec. 18, 2026 - TipRanks.com [q 0.85, tone +0.0]
+- 2026-12-24 www.businesstoday.com.my — Stock Picks: MR DIY And IHH Healthcare [q 0.80, tone +0.0]
 - 2026-12-23 theedgemalaysia.com — IHH, Nexgram, Carlsberg, Big Caring, Gadang, Vestland, Warisan TC, HB Global, PJBumi, Elridge, Critical Holdings, CBH Engineering & Inta Bina [q 0.80, tone +0.0]
-- snapshot: FinBERT headline tone 0.02 (finbert_tone, 2026-12-23)
+- 2026-12-24 www.tipranks.com — Employees Provident Fund Board Disposes 130,500 IHH Shares on 21 Dec 2026 [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.21 (finbert_tone, 2026-12-24)
 
 ### Press Metal (MYX:8869)
 - tone: 1 stories from 1 sources, polarity +1.00, peak intensity 0.00, uncertainty 0.00 · 1 escalated
 - 2026-12-24 (date only) www.freemalaysiatoday.com — Bursa’s key index extends gains amid year-end window dressing [q 1.00, tone +1.0] ★
-- snapshot: FinBERT headline tone 0.68 (finbert_tone, 2026-12-22)
+- snapshot: FinBERT headline tone 0.66 (finbert_tone, 2026-12-24)
 
 ### Genting (MYX:3182)
-- quiet: nothing collected for this name in the window
+- tone: 2 stories from 2 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-23 www.tradingview.com — Genting Bhd. Market Cap – MYX:GENTING [q 0.65, tone +0.0]
+- 2026-12-23 www.insidermedia.com — Genting Casino Reading reopens following £2m refurbishment [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.05 (finbert_tone, 2026-12-24)
 
 ### NVIDIA (XNAS:NVDA)
 - tone: 86 stories from 28 sources, polarity +0.01, peak intensity 0.33, uncertainty 0.14 · 30 escalated
@@ -95,6 +113,16 @@ Generated 2026-12-24 01:30 UTC · slot `all` · 62475 articles in the corpus, 11
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 16:32 | finbert_tone | ok | 16 | 0 | 0 | facts 14; scored 36 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
+| 16:32 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 16:32 | twse_openapi | ok | 8 | 0 | 0 | facts 5;  |
+| 16:31 | jin10_flash | degraded | 18 | 18 | 17 | facts 0; window not covered back to 2026-12-24 01:29Z; the oldest item read is 2 |
+| 16:31 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 16:31 | nst_business | degraded | 150 | 149 | 140 | window overflow: all 150 dated items are newer than the window's start (2026-12- |
+| 16:31 | fmt_business | ok | 47 | 47 | 46 |  |
+| 16:31 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: IHH, Press Metal, Genting, Maybank, Tenaga, Petronas Chemicals |
+| 16:31 | google_news | ok | 36 | 33 | 29 | read but empty: Petronas Chemicals; named the company: 15 of 33 (lowest: Press M |
+| 16:31 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 | 01:29 | finbert_tone | ok | 12 | 0 | 0 | facts 12; scored 247 titles with Xenova/finbert@8f269abebfdd onnx/model_quantize |
 | 01:29 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
 | 01:29 | jin10_flash | degraded | 18 | 18 | 18 | facts 0; window not covered back to 2026-12-23 19:15Z; the oldest item read is 2 |
