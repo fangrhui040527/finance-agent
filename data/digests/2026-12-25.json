@@ -1,0 +1,1182 @@
+{
+  "collection": [
+    {
+      "at": "2026-12-25T01:20:06.197734+00:00",
+      "detail": "facts 8; scored 173 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 8,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-25T01:20:01.551847+00:00",
+      "detail": "skipped: every asked name was refused: outside the plan or over today's credits (XNAS:MSFT, XNAS:NVDA)",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-25T01:20:00.542155+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-24 19:09Z; the oldest item read is 2026-12-25 00:52Z, so 5.7h of the window was never served",
+      "fetched": 14,
+      "kept": 14,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 11
+    },
+    {
+      "at": "2026-12-25T01:19:59.081617+00:00",
+      "detail": "facts 4; XNAS:NVDA: 2026-12-24 not aggregated - 8 full pages ended part-way through that day",
+      "fetched": 31,
+      "kept": 29,
+      "source": "marketaux_news",
+      "status": "ok",
+      "stored": 25
+    },
+    {
+      "at": "2026-12-25T01:19:56.331718+00:00",
+      "detail": "facts 40; ",
+      "fetched": 258,
+      "kept": 222,
+      "source": "finnhub",
+      "status": "ok",
+      "stored": 133
+    },
+    {
+      "at": "2026-12-25T01:19:51.312730+00:00",
+      "detail": "facts 0; ",
+      "fetched": 0,
+      "kept": 0,
+      "source": "edgar",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-25T01:19:51.157798+00:00",
+      "detail": "named the company: 21 of 56 (lowest: NVIDIA 6/18, Microsoft 7/18, Apple 8/20)",
+      "fetched": 56,
+      "kept": 56,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 27
+    },
+    {
+      "at": "2026-12-25T01:19:49.808127+00:00",
+      "detail": "named the company: 117 of 142 (lowest: Microsoft 31/41, Apple 29/36, NVIDIA 57/65)",
+      "fetched": 172,
+      "kept": 142,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 126
+    },
+    {
+      "at": "2026-12-25T01:19:46.041950+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked)",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    }
+  ],
+  "counts": {
+    "articles": 63043,
+    "documents": 0,
+    "escalated": 8236,
+    "events": 4575,
+    "failed_sweeps": 121,
+    "linked": 29591,
+    "observations": 11121,
+    "series": 31,
+    "sweeps": 2529
+  },
+  "day": "2026-12-25",
+  "generated_at": "2026-12-25 01:21 UTC",
+  "macro": [
+    {
+      "change": "-0.03",
+      "obs_date": "2026-12-23",
+      "series_id": "BAMLH0A0HYM2",
+      "source": "fred",
+      "title": "ICE BofA US high-yield option-adjusted spread, %",
+      "value": "3.55"
+    },
+    {
+      "change": "0",
+      "obs_date": "2026-11-05",
+      "series_id": "BNM:OPR",
+      "source": "bnm_opr",
+      "title": "BNM Overnight Policy Rate, %",
+      "value": "2.75"
+    },
+    {
+      "change": "-0.28",
+      "obs_date": "2026-11-01",
+      "series_id": "CPIAUCSL",
+      "source": "fred",
+      "title": "US CPI, all items, index 1982-84=100",
+      "value": "337.20"
+    },
+    {
+      "change": "1.04",
+      "obs_date": "2026-12-22",
+      "series_id": "DCOILBRENTEU",
+      "source": "fred",
+      "title": "Brent crude, USD per barrel (EIA, daily)",
+      "value": "93.05"
+    },
+    {
+      "change": "0.002",
+      "obs_date": "2026-12-18",
+      "series_id": "DEXMAUS",
+      "source": "fred",
+      "title": "Malaysian ringgit per US dollar",
+      "value": "4.18"
+    },
+    {
+      "change": "0",
+      "obs_date": "2026-12-22",
+      "series_id": "DFF",
+      "source": "fred",
+      "title": "Federal funds effective rate, %",
+      "value": "4.14"
+    },
+    {
+      "change": "0",
+      "obs_date": "2026-12-22",
+      "series_id": "DGS10",
+      "source": "fred",
+      "title": "10-year Treasury yield, %",
+      "value": "5.02"
+    },
+    {
+      "change": "-0.01",
+      "obs_date": "2026-12-22",
+      "series_id": "DGS2",
+      "source": "fred",
+      "title": "2-year Treasury yield, %",
+      "value": "4.85"
+    },
+    {
+      "change": "-0.1",
+      "obs_date": "2026-11-01",
+      "series_id": "DOSM:CPI_HEADLINE",
+      "source": "dosm_cpi",
+      "title": "Malaysia CPI headline, index 2010=100",
+      "value": "137.60"
+    },
+    {
+      "change": "0.0975",
+      "obs_date": "2026-12-18",
+      "series_id": "DTWEXBGS",
+      "source": "fred",
+      "title": "Broad US dollar index",
+      "value": "125.88"
+    },
+    {
+      "change": "282.98",
+      "obs_date": "2026-12-23",
+      "series_id": "NASDAQCOM",
+      "source": "fred",
+      "title": "NASDAQ Composite, index level",
+      "value": "25,028.96"
+    },
+    {
+      "change": "30.7629",
+      "obs_date": "2026-11-01",
+      "series_id": "PALUMUSDM",
+      "source": "fred",
+      "title": "Aluminium, USD per tonne (IMF PCPS via FRED)",
+      "value": "3,091.64"
+    },
+    {
+      "change": "60.37",
+      "obs_date": "2026-12-23",
+      "series_id": "SP500",
+      "source": "fred",
+      "title": "S&P 500, index level",
+      "value": "7,378.44"
+    },
+    {
+      "change": "0",
+      "obs_date": "2026-12-23",
+      "series_id": "T10Y2Y",
+      "source": "fred",
+      "title": "10y minus 2y Treasury spread, %",
+      "value": "0.17"
+    },
+    {
+      "change": "-0.1",
+      "obs_date": "2026-11-01",
+      "series_id": "UNRATE",
+      "source": "fred",
+      "title": "US unemployment rate, %",
+      "value": "4"
+    },
+    {
+      "change": "-1.67",
+      "obs_date": "2026-12-23",
+      "series_id": "VIXCLS",
+      "source": "fred",
+      "title": "CBOE VIX, index",
+      "value": "15.68"
+    }
+  ],
+  "names": [
+    {
+      "earnings": [],
+      "escalated": 0,
+      "events": [],
+      "instrument_id": "MYX:1155",
+      "label": "Maybank",
+      "snapshot": [
+        {
+          "concept": "finbert_sentiment",
+          "known_at": "2026-12-24",
+          "label": "FinBERT headline tone",
+          "period_end": "2026-12-24",
+          "source": "finbert_tone",
+          "value": "-0.10"
+        }
+      ],
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/rhb-maybank-report-digital-banking-disruptions-amid-heightened-cyber-threat",
+          "domain": "www.freemalaysiatoday.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T14:31:00+00:00",
+          "quality": 0.8,
+          "title": "RHB, Maybank report digital banking disruptions amid heightened cyber threat",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBISDBfam1Qa290NzVtSmxqV0p3d05qcWRQbHU1c1VKMG1EZDRtdEhTdG1za1ZxWGFVRkNrbWU1RDl6YWlJM2MtSWpxTWVESm1q?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T14:29:30+00:00",
+          "quality": 0.8,
+          "title": "Yinson, Maybank, RHB Bank, ETA Group, MN Holdings, YTL Power, PRG, Capital A, Warisan TC, Handal Energy, Aquawalk, PTT Synergy, MClean",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 2,
+        "polarity_mean": 0.0,
+        "sources": 2,
+        "uncertainty_mean": 0.0
+      },
+      "upcoming": []
+    },
+    {
+      "earnings": [],
+      "escalated": 0,
+      "events": [],
+      "instrument_id": "MYX:5347",
+      "label": "Tenaga",
+      "snapshot": [
+        {
+          "concept": "finbert_sentiment",
+          "known_at": "2026-12-24",
+          "label": "FinBERT headline tone",
+          "period_end": "2026-12-24",
+          "source": "finbert_tone",
+          "value": "0.54"
+        }
+      ],
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GU0dsYmxFNGNFOGJiNkQ4S2lRWDB5cVVpZDJwV0EwcXdBa3lEbWdwY01PSG5ZVW1ObG1zbkw5bjZUdmlQeWNqNm5kRFVIZTZWVlB2ZTNITHhnTE9BajVSeENDSkxsd1l3M3dQTEEtMzN2dllaMWZBZA?oc=5",
+          "domain": "www.tradingview.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T12:11:15+00:00",
+          "quality": 0.65,
+          "title": "Tenaga Nasional Bhd Market Cap \u2013 MYX:TENAGA",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 1,
+        "polarity_mean": 0.0,
+        "sources": 1,
+        "uncertainty_mean": 0.0
+      },
+      "upcoming": []
+    },
+    {
+      "earnings": [],
+      "escalated": 0,
+      "events": [],
+      "instrument_id": "MYX:5183",
+      "label": "Petronas Chemicals",
+      "snapshot": [
+        {
+          "concept": "finbert_sentiment",
+          "known_at": "2026-12-22",
+          "label": "FinBERT headline tone",
+          "period_end": "2026-12-21",
+          "source": "finbert_tone",
+          "value": "0.10"
+        }
+      ],
+      "stories": [],
+      "tone": {},
+      "upcoming": []
+    },
+    {
+      "earnings": [],
+      "escalated": 0,
+      "events": [],
+      "instrument_id": "MYX:5225",
+      "label": "IHH",
+      "snapshot": [
+        {
+          "concept": "finbert_sentiment",
+          "known_at": "2026-12-24",
+          "label": "FinBERT headline tone",
+          "period_end": "2026-12-24",
+          "source": "finbert_tone",
+          "value": "0.21"
+        }
+      ],
+      "stories": [],
+      "tone": {},
+      "upcoming": []
+    },
+    {
+      "earnings": [],
+      "escalated": 0,
+      "events": [],
+      "instrument_id": "MYX:8869",
+      "label": "Press Metal",
+      "snapshot": [
+        {
+          "concept": "finbert_sentiment",
+          "known_at": "2026-12-24",
+          "label": "FinBERT headline tone",
+          "period_end": "2026-12-24",
+          "source": "finbert_tone",
+          "value": "0.66"
+        }
+      ],
+      "stories": [],
+      "tone": {},
+      "upcoming": []
+    },
+    {
+      "earnings": [],
+      "escalated": 0,
+      "events": [],
+      "instrument_id": "MYX:3182",
+      "label": "Genting",
+      "snapshot": [
+        {
+          "concept": "finbert_sentiment",
+          "known_at": "2026-12-24",
+          "label": "FinBERT headline tone",
+          "period_end": "2026-12-23",
+          "source": "finbert_tone",
+          "value": "0.05"
+        }
+      ],
+      "stories": [],
+      "tone": {},
+      "upcoming": []
+    },
+    {
+      "earnings": [],
+      "escalated": 23,
+      "events": [],
+      "instrument_id": "XNAS:NVDA",
+      "label": "NVIDIA",
+      "snapshot": [
+        {
+          "concept": "pe_ttm",
+          "known_at": "2026-12-25",
+          "label": "P/E (ttm)",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "14.94"
+        },
+        {
+          "concept": "pb",
+          "known_at": "2026-12-25",
+          "label": "P/B",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "28.81"
+        },
+        {
+          "concept": "eps_ttm",
+          "known_at": "2026-12-25",
+          "label": "EPS (ttm)",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "9.31"
+        },
+        {
+          "concept": "dividend_yield",
+          "known_at": "2026-12-25",
+          "label": "dividend yield",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "0.03"
+        },
+        {
+          "concept": "beta",
+          "known_at": "2026-12-25",
+          "label": "beta",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "2.38"
+        },
+        {
+          "concept": "high_52w",
+          "known_at": "2026-12-25",
+          "label": "52w high",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "243.37"
+        },
+        {
+          "concept": "low_52w",
+          "known_at": "2026-12-25",
+          "label": "52w low",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "118.25"
+        },
+        {
+          "concept": "price_target_consensus",
+          "known_at": "2026-12-24",
+          "label": "target (consensus)",
+          "period_end": null,
+          "source": "fmp",
+          "value": "234.34"
+        },
+        {
+          "concept": "analyst_buy",
+          "known_at": "2026-12-02",
+          "label": "analysts: buy",
+          "period_end": "2026-12-01",
+          "source": "finnhub",
+          "value": "37"
+        },
+        {
+          "concept": "analyst_hold",
+          "known_at": "2026-12-02",
+          "label": "analysts: hold",
+          "period_end": "2026-12-01",
+          "source": "finnhub",
+          "value": "11"
+        },
+        {
+          "concept": "analyst_sell",
+          "known_at": "2026-12-02",
+          "label": "analysts: sell",
+          "period_end": "2026-12-01",
+          "source": "finnhub",
+          "value": "1"
+        },
+        {
+          "concept": "av_news_sentiment",
+          "known_at": "2026-10-06",
+          "label": "vendor sentiment",
+          "period_end": "2026-10-05",
+          "source": "alphavantage_news",
+          "value": "0.25"
+        },
+        {
+          "concept": "mx_news_sentiment",
+          "known_at": "2026-12-22",
+          "label": "Marketaux sentiment",
+          "period_end": "2026-12-22",
+          "source": "marketaux_news",
+          "value": "0.65"
+        },
+        {
+          "concept": "finbert_sentiment",
+          "known_at": "2026-12-25",
+          "label": "FinBERT headline tone",
+          "period_end": "2026-12-24",
+          "source": "finbert_tone",
+          "value": "0.11"
+        },
+        {
+          "concept": "revenue",
+          "known_at": "2026-12-09",
+          "label": "revenue (last quarter)",
+          "period_end": "2026-10-25",
+          "source": "sec_xbrl",
+          "value": "115.84bn"
+        },
+        {
+          "concept": "net_income",
+          "known_at": "2026-12-09",
+          "label": "net income (last quarter)",
+          "period_end": "2026-10-25",
+          "source": "sec_xbrl",
+          "value": "65.29bn"
+        },
+        {
+          "concept": "eps_surprise_pct",
+          "known_at": "2026-11-21",
+          "label": "last EPS surprise %",
+          "period_end": "2026-12-31",
+          "source": "finnhub",
+          "value": "6.13"
+        }
+      ],
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html?.tsrc=rss",
+          "domain": "finance.yahoo.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-24T18:35:40+00:00",
+          "quality": 1.0,
+          "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144866369",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T18:29:18+00:00",
+          "quality": 0.85,
+          "title": "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
+          "uncertainty": 0.3048780487804878
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144865499",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T17:01:00+00:00",
+          "quality": 0.85,
+          "title": "How 2026 Became the Year of AI Discomfort",
+          "uncertainty": 0.18115942028985504
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144865500",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-24T16:57:58+00:00",
+          "quality": 0.85,
+          "title": "Cloud firm Megaspeed accused of smuggling Nvidia chips faces two charges in Singapore",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144862862",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-24T13:06:33+00:00",
+          "quality": 0.85,
+          "title": "\u201cJust Two Stocks,\u201d Micron and Nvidia, Drive About Half of Expected S&P Earnings Growth, Sonders Says. Index Funds Ride Them",
+          "uncertainty": 0.45454545454545453
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144862863",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.3333333333333333,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-24T13:01:09+00:00",
+          "quality": 0.85,
+          "title": "China Curbs Are \u201cEconomically Irrelevant for Nvidia at Worst,\u201d per Gavin Baker. It Will Sell Every Rubin It Can Make",
+          "uncertainty": 0.3571428571428571
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144862864",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T13:00:47+00:00",
+          "quality": 0.85,
+          "title": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144862209",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.3333333333333333,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-24T12:00:00+00:00",
+          "quality": 0.85,
+          "title": "The 10 biggest AI moments of 2026, ranked",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.333,
+        "n": 64,
+        "polarity_mean": -0.062,
+        "sources": 20,
+        "uncertainty_mean": 0.106
+      },
+      "upcoming": []
+    },
+    {
+      "earnings": [],
+      "escalated": 8,
+      "events": [],
+      "instrument_id": "XNAS:AAPL",
+      "label": "Apple",
+      "snapshot": [
+        {
+          "concept": "pe_ttm",
+          "known_at": "2026-12-25",
+          "label": "P/E (ttm)",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "37.65"
+        },
+        {
+          "concept": "pb",
+          "known_at": "2026-12-25",
+          "label": "P/B",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "44.06"
+        },
+        {
+          "concept": "eps_ttm",
+          "known_at": "2026-12-25",
+          "label": "EPS (ttm)",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "8.97"
+        },
+        {
+          "concept": "dividend_yield",
+          "known_at": "2026-12-25",
+          "label": "dividend yield",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "0.51"
+        },
+        {
+          "concept": "beta",
+          "known_at": "2026-12-25",
+          "label": "beta",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "1.10"
+        },
+        {
+          "concept": "high_52w",
+          "known_at": "2026-12-25",
+          "label": "52w high",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "360.83"
+        },
+        {
+          "concept": "low_52w",
+          "known_at": "2026-12-25",
+          "label": "52w low",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "243.42"
+        },
+        {
+          "concept": "price_target_consensus",
+          "known_at": "2026-12-24",
+          "label": "target (consensus)",
+          "period_end": null,
+          "source": "fmp",
+          "value": "343.70"
+        },
+        {
+          "concept": "analyst_buy",
+          "known_at": "2026-12-02",
+          "label": "analysts: buy",
+          "period_end": "2026-12-01",
+          "source": "finnhub",
+          "value": "21"
+        },
+        {
+          "concept": "analyst_hold",
+          "known_at": "2026-12-02",
+          "label": "analysts: hold",
+          "period_end": "2026-12-01",
+          "source": "finnhub",
+          "value": "13"
+        },
+        {
+          "concept": "analyst_sell",
+          "known_at": "2026-12-02",
+          "label": "analysts: sell",
+          "period_end": "2026-12-01",
+          "source": "finnhub",
+          "value": "3"
+        },
+        {
+          "concept": "av_news_sentiment",
+          "known_at": "2026-10-06",
+          "label": "vendor sentiment",
+          "period_end": "2026-10-06",
+          "source": "alphavantage_news",
+          "value": "-0.23"
+        },
+        {
+          "concept": "mx_news_sentiment",
+          "known_at": "2026-12-25",
+          "label": "Marketaux sentiment",
+          "period_end": "2026-12-24",
+          "source": "marketaux_news",
+          "value": "0.35"
+        },
+        {
+          "concept": "finbert_sentiment",
+          "known_at": "2026-12-25",
+          "label": "FinBERT headline tone",
+          "period_end": "2026-12-24",
+          "source": "finbert_tone",
+          "value": "0.20"
+        },
+        {
+          "concept": "revenue",
+          "known_at": "2026-11-03",
+          "label": "revenue (last quarter)",
+          "period_end": "2026-09-26",
+          "source": "sec_xbrl",
+          "value": "114.48bn"
+        },
+        {
+          "concept": "net_income",
+          "known_at": "2026-11-03",
+          "label": "net income (last quarter)",
+          "period_end": "2026-09-26",
+          "source": "sec_xbrl",
+          "value": "30.71bn"
+        },
+        {
+          "concept": "eps_surprise_pct",
+          "known_at": "2026-11-08",
+          "label": "last EPS surprise %",
+          "period_end": "2026-09-30",
+          "source": "finnhub",
+          "value": "3.64"
+        }
+      ],
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnpVRTRyNDBqWlo2TFpQSEdLY1F3dHllTkd4ak1RblJ2aDNIU2xzdURzdU03dFEtbkIzdVhvUFZ4RTlFRTU5ckdRS3FmRzZZcG1vTzBMMHcwZEN5SmNkWWxIS2FBcm85b0xXQkVDSXVIZnJub3U3NG9IWEI0ZVZHYndWRnpSajdoRklkU2xjSEpZXzlQUC1yMEpBemc0QQ?oc=5",
+          "domain": "www.nasdaq.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T21:57:00+00:00",
+          "quality": 0.65,
+          "title": "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVV2emktaDFrb3RaMjFqT1Z6MXpMclp2ZnZNTzRpVS1pVDFOU2JidW5DaHpvX1VUY2hrRUotNGp2a240bHFTUHBDMk1Da1BMdDYwOWNXZWVYSWF5TEtKTVV3S2RKdUlCaXM0d1R0bmNjMFhKaFl0VFpRVFlYVzlLZDVOVVowU29MYXhZ?oc=5",
+          "domain": "www.nasdaq.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T20:36:00+00:00",
+          "quality": 0.65,
+          "title": "Apple Reportedly Plans Camera-Equipped AirPods For 2027",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xT3BXTWRZWFp1bUZPcURZbDNUYWlxYkZXMHZHdFEwSzBIa0d1Sk5nN1RRc09qV3RqOExEbjRHWnBtcGxhYTc0NVJhUmc3Q0ZGZC1QbWJBWlRsVDg3NFpkWVFn?oc=5",
+          "domain": "news.jkn.co.kr",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T18:34:00+00:00",
+          "quality": 0.65,
+          "title": "Apple Shares Edge Higher on Wall Street Amid Bullish Long-Term Outlook",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOempDdFZ3Y1BKSzR5UTA1bzhwMjFWMk5sQmtEYU8zUTBRdVBNVjRvM1F0OERmWUdwcU1xSXhxOWtmSjdnbXRlczBtZ3pIT1JESk1pMFBSQjA3ZUowMm5vYXBwdi10LWpCUnpFYVlPWHpGc1p2eU5pT29sTF9xZkp3RFduN1B1SU96a0NtQkJQQ3VIdmE0TmtwSQ?oc=5",
+          "domain": "countercurrents.org",
+          "escalated": true,
+          "intensity": 0.3333333333333333,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T17:22:56+00:00",
+          "quality": 0.65,
+          "title": "Kashmir\u2019s Apple Crisis: From Land Reform to Market Capture",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEE4Vm5mOGpqNjJwS0hJUnBtYndMYmo4NW1Kb0NwcEhmOW1TeWd0R2JzOTh6bFM1eGk1RmVnVWd6X09Vbk41NF9pMlhubE81TkszcW0xaDZoNWpiWkR3V2RVN0FqZnl3cjRSV2tySldfMGdYTEJHYnFiX3FFYW5ZNWtIUHZaaGJNTHJv0gGQAUFVX3lxTE5fSm5JNlV5QjVsX3lMWk9qazhCNm1QbkRPeXZuSExZcjZHcWFpUENTMDE3QzR1eGlWN3VtVElyQWtyM3hVNTd2Vk16cG9VaG05Q3VNVzJYeUxObXFxdWlaelVkRF9WbFR1M3UwdnY1amh5VWVtaUM1dW1wVmdzcWd3dUpRX1R4bTRtXzV3d05BYw?oc=5",
+          "domain": "wccftech.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-24T15:29:33+00:00",
+          "quality": 0.65,
+          "title": "Overall PC Shipments Declined By 13.6% In The US, But Apple\u2019s Sub-$700 Laptops Like MacBook Neo Saved The Market, Helping It Grow By 9%",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMDB4TGdCVTdRVzhlYlFWZktVUkxJR0hQdGR5ekhOc1NXV2FPQUdCT3U5akpqWS1VQ3V5OEl1VDBYbldfUjlNWjliSkV1V2JIbkt5Q1E3U212cEo3ZEFZZ1p3R01LaU53eXdZNTgzaTVpMC01R0tQN1NwWGxkT1FKbWJFS1EtNkpWcGtmLQ?oc=5",
+          "domain": "tradersunion.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T14:54:04+00:00",
+          "quality": 0.65,
+          "title": "Apple stock forecast: Thin holiday trading could cap gains near $345",
+          "uncertainty": 1.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNkF5b2VCaTRyOHFPTWlqZ3hROWFTS2tHZmk4d3JsemlRaldyTUNLSlZUaDZPd0xkdEFCMl9NdWE2WFAtWjJOeTZyX0k5Y2tPS0JnWHlrendzOXI3ZnJqd3c2djJWeGxXRktoM3gtNzg5ZGNKRjRlaFpKUl9KNGVMc1dIN2wxd0M4VGxzNw?oc=5",
+          "domain": "tradersunion.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-24T14:41:43+00:00",
+          "quality": 0.65,
+          "title": "Apple stock consolidates as weak momentum and buyer support define the current setup",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV0djbEN3NTl6djl6R01kTjFsYzliX05YTENaZU02b25ic1lTREFqeE04TXYxaXJBTlJWbXBndjhWQjRNU3FsREFheVNEaEhXaEYtaFpYd0N3MHhua0xFZTNSSkRNS0kwVkh2ZTB6X1d6emZxcUx3YXQ2Y0xMMU1QalNFNlJ1TGVKUU1zVWVmYXFJY09NWUE?oc=5",
+          "domain": "fourweekmba.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-24T14:35:51+00:00",
+          "quality": 0.65,
+          "title": "Apple (AAPL) Services: 26% of Sales, 40% of Gross Profit",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.333,
+        "n": 25,
+        "polarity_mean": -0.04,
+        "sources": 19,
+        "uncertainty_mean": 0.121
+      },
+      "upcoming": []
+    },
+    {
+      "earnings": [],
+      "escalated": 8,
+      "events": [],
+      "instrument_id": "XNAS:MSFT",
+      "label": "Microsoft",
+      "snapshot": [
+        {
+          "concept": "pe_ttm",
+          "known_at": "2026-12-25",
+          "label": "P/E (ttm)",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "23.96"
+        },
+        {
+          "concept": "pb",
+          "known_at": "2026-12-25",
+          "label": "P/B",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "6.26"
+        },
+        {
+          "concept": "eps_ttm",
+          "known_at": "2026-12-25",
+          "label": "EPS (ttm)",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "19.15"
+        },
+        {
+          "concept": "dividend_yield",
+          "known_at": "2026-12-25",
+          "label": "dividend yield",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "0.79"
+        },
+        {
+          "concept": "beta",
+          "known_at": "2026-12-25",
+          "label": "beta",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "1.07"
+        },
+        {
+          "concept": "high_52w",
+          "known_at": "2026-12-25",
+          "label": "52w high",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "559.15"
+        },
+        {
+          "concept": "low_52w",
+          "known_at": "2026-12-25",
+          "label": "52w low",
+          "period_end": null,
+          "source": "finnhub",
+          "value": "349.20"
+        },
+        {
+          "concept": "price_target_consensus",
+          "known_at": "2026-12-24",
+          "label": "target (consensus)",
+          "period_end": null,
+          "source": "fmp",
+          "value": "617.97"
+        },
+        {
+          "concept": "analyst_buy",
+          "known_at": "2026-12-02",
+          "label": "analysts: buy",
+          "period_end": "2026-12-01",
+          "source": "finnhub",
+          "value": "40"
+        },
+        {
+          "concept": "analyst_hold",
+          "known_at": "2026-12-02",
+          "label": "analysts: hold",
+          "period_end": "2026-12-01",
+          "source": "finnhub",
+          "value": "2"
+        },
+        {
+          "concept": "analyst_sell",
+          "known_at": "2026-12-02",
+          "label": "analysts: sell",
+          "period_end": "2026-12-01",
+          "source": "finnhub",
+          "value": "0"
+        },
+        {
+          "concept": "av_news_sentiment",
+          "known_at": "2026-10-06",
+          "label": "vendor sentiment",
+          "period_end": "2026-10-05",
+          "source": "alphavantage_news",
+          "value": "0.29"
+        },
+        {
+          "concept": "mx_news_sentiment",
+          "known_at": "2026-12-25",
+          "label": "Marketaux sentiment",
+          "period_end": "2026-12-24",
+          "source": "marketaux_news",
+          "value": "0.27"
+        },
+        {
+          "concept": "finbert_sentiment",
+          "known_at": "2026-12-25",
+          "label": "FinBERT headline tone",
+          "period_end": "2026-12-25",
+          "source": "finbert_tone",
+          "value": "0.53"
+        },
+        {
+          "concept": "revenue",
+          "known_at": "2026-10-28",
+          "label": "revenue (last quarter)",
+          "period_end": "2026-09-30",
+          "source": "sec_xbrl",
+          "value": "92.28bn"
+        },
+        {
+          "concept": "net_income",
+          "known_at": "2026-10-28",
+          "label": "net income (last quarter)",
+          "period_end": "2026-09-30",
+          "source": "sec_xbrl",
+          "value": "36.63bn"
+        },
+        {
+          "concept": "eps_surprise_pct",
+          "known_at": "2026-10-28",
+          "label": "last EPS surprise %",
+          "period_end": "2027-03-31",
+          "source": "finnhub",
+          "value": "1.53"
+        }
+      ],
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-rents-us-data-151019820.html?.tsrc=rss",
+          "domain": "finance.yahoo.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-24T15:10:19+00:00",
+          "quality": 1.0,
+          "title": "Microsoft (MSFT) Rents US Data Center AI Capacity To Chinese Firms",
+          "uncertainty": 0.1358695652173913
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON08wT2ZsMGdIOFRHMGVhcXFsVTY1ZUFUc09LZG5WSktzNE5ybmwtcThud3FndHl3aXVfSG9qZE0wZmlBZGV6NXBVdTJWY1FwYUp0b2cxNHgtX2hnLUMzal9kTzFsSEJyM1YzY1BaRHhadURNTHl5WjNkRU5xWG1ZS200UzFCNWxsQTQ5eXF5bW9oazVWQmkxcTYwU1NBOGs?oc=5",
+          "domain": "finance.yahoo.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-24T16:08:10+00:00",
+          "quality": 0.8,
+          "title": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd3dUVVBCTGlkalh0UnEwVjFzbS05em9TSzFtZm1jVGJfaTZ6TVhlUmpiMEpYVUZTNGpWSEZjRXBvNFZUZllqaTFGY0dTYUVJTVJGUjNwVFF5S1hnaUxpclh0NU00VEZjV1VJRi1KQ2g1QkktUFIzNHl1NFZFcmxsbXoyYU5ENmN3?oc=5",
+          "domain": "en.cryptonomist.ch",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T19:19:39+00:00",
+          "quality": 0.65,
+          "title": "Microsoft stock gains 1.46% as signals complicate daily outlook",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93WlNxMHI1b0w3YTc2eGNjZ0p0b0NYQ2ZxVkFFTDA1T2dCOHhzdGVkcjMwY01UblJLU1lQZXk0ck9oZXZISFpIWVlPWXNxbm5kSG9UWkJFbkk5Ykx3NDlBQkVR?oc=5",
+          "domain": "news.jkn.co.kr",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-24T18:28:00+00:00",
+          "quality": 0.65,
+          "title": "Microsoft Edges Higher as Strong Artificial Intelligence Demand Persists",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMXM2U29oRDk2RlRwd0Y0cVBlTjZGb29kVGZ4eHpqYzFwZHIxTW9PcEhjYkVETHVjZ2ZjeExLUTNBMVNtVENRTlVaUV9RcFdxeVk2WXNjVFdKWG9mQXl2YXdDS3gyQ2JRZXBvV2V3cTFWc3pNenNJQmxqNmpRS2h0WVpnMTBGeElqOTRxaw?oc=5",
+          "domain": "tradersunion.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T15:59:58+00:00",
+          "quality": 0.65,
+          "title": "Microsoft stock forecast: Breakout could put $480 in reach",
+          "uncertainty": 1.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQR2NyOXB4UGxzT0pDNGF3X0k4bE8zbC1BTmNCTldFZEtPYWNBVTFLSy1HVEx2dklkOHZDbVhFVkowUTQ2RUxqX0lnWG1RSjgxa2V2REpNT2xhcXM1V2ktZ2o2QzJfSVJwT0pBekNfYTdHZWY1NmVuVEpoUy1aa1hnWklHbDROZlhfbVF6UjdPRDhXYkJRMVlKbEczQUxOeEwweE1LT0g3X0VaTHNUbV9UZ002dVFzZVY3UVp3RjRUSFpkaEZSbXZDRkt4aUhfOXZqS2NYWnFWRzZIV19YZjEyYVBic1ZmQQ?oc=5",
+          "domain": "kalkine.ca",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T15:36:00+00:00",
+          "quality": 0.65,
+          "title": "Microsoft Stock: Cloud and AI monetisation remain key tests for the software giant \u2013 What Investors Should Watch Next",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQakJTVE5uYmR1NklTdnk2TVhMam10b01PSFUxVGthWjdQNllOV2ZtTXNhdnphNGtMb0pEenpGTHk3a2FTcHlFQ2RWOGR2ZlNNc25sczhlT1doV1VJb1NfcWppNWdicFNOcG4zYlhVVnZFR3V1TWFHS2p5OWhta3ZFdEpJTDNFYjRlUGlkT1g4Nm0xQzVZbXlSc3lNelFlQlNVU1VtZFREcHhQNGNTaXg4ZDhQZ3gwamM?oc=5",
+          "domain": "scanx.trade",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-24T12:58:06+00:00",
+          "quality": 0.65,
+          "title": "Nebius shares slide on downgrade and Microsoft delay risks",
+          "uncertainty": 1.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS0FneGJVZVlkRE1HMHFUWmNQN0V2MkJ5Yk9qalpUajhjVUNRSDQway1hZkdqT2o5SWROV1FBTEZ4U0Jwa2p6SERkMjBQdEduMVF3YTVoMm5IenNVQXFORGplWXRzLXFZZDEzWFY1MkRoWmxBMFVFazV5T0tvS1R3azdDM2VpOFdMRjlQWndCRTFCUVJPakNadDNPaU8yQ043QkgzRTdURWk3bTFXVkt6ZGtMRkxDLWlwSWJ6emlQVUw3NF9DSzVyUDljYmg0dlZwdW9lQ1dsMVlaUlBr?oc=5",
+          "domain": "www.foreignpolicyjournal.com",
+          "escalated": true,
+          "intensity": 0.3333333333333333,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-24T12:35:00+00:00",
+          "quality": 0.65,
+          "title": "Azure's 48% Surge Dwarfs Copilot Seat Concerns As Microsoft (NASDAQ: MSFT) Faces Its AI Payback Test",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.333,
+        "n": 22,
+        "polarity_mean": 0.045,
+        "sources": 16,
+        "uncertainty_mean": 0.135
+      },
+      "upcoming": []
+    }
+  ],
+  "notice": "This is analysis, not advice, and this system cannot place orders.",
+  "slot": "all"
+}
