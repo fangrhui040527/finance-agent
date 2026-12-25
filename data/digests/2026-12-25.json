@@ -1,6 +1,96 @@
 {
   "collection": [
     {
+      "at": "2026-12-25T16:37:09.208008+00:00",
+      "detail": "facts 7; scored 22 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 10,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-25T16:37:08.411068+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-25T16:37:08.408987+00:00",
+      "detail": "facts 5; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-25T16:37:04.021025+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-25 01:20Z; the oldest item read is 2026-12-25 14:59Z, so 13.7h of the window was never served",
+      "fetched": 17,
+      "kept": 16,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 15
+    },
+    {
+      "at": "2026-12-25T16:37:02.748584+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-25T16:37:00.865947+00:00",
+      "detail": "page 2 starts 6.1h before page 1 ends (2026-12-25 02:18Z under 2026-12-25 08:27Z): the items between were served by neither",
+      "fetched": 89,
+      "kept": 82,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 76
+    },
+    {
+      "at": "2026-12-25T16:36:58.215871+00:00",
+      "detail": "",
+      "fetched": 39,
+      "kept": 39,
+      "source": "fmt_business",
+      "status": "ok",
+      "stored": 38
+    },
+    {
+      "at": "2026-12-25T16:36:57.321304+00:00",
+      "detail": "read but empty: Genting, Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-25T16:36:56.255014+00:00",
+      "detail": "read but empty: Genting, IHH, Press Metal; named the company: 3 of 6 (lowest: Maybank 0/3, Petronas Chemicals 1/1, Tenaga 2/2)",
+      "fetched": 6,
+      "kept": 6,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 6
+    },
+    {
+      "at": "2026-12-25T16:36:54.408540+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: Petronas Chemicals, IHH, Press Metal",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    },
+    {
       "at": "2026-12-25T01:20:06.197734+00:00",
       "detail": "facts 8; scored 173 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 8,
@@ -83,18 +173,18 @@
     }
   ],
   "counts": {
-    "articles": 63043,
+    "articles": 63178,
     "documents": 0,
     "escalated": 8236,
     "events": 4575,
     "failed_sweeps": 121,
-    "linked": 29591,
-    "observations": 11121,
+    "linked": 29594,
+    "observations": 11133,
     "series": 31,
-    "sweeps": 2529
+    "sweeps": 2539
   },
   "day": "2026-12-25",
-  "generated_at": "2026-12-25 01:21 UTC",
+  "generated_at": "2026-12-25 16:37 UTC",
   "macro": [
     {
       "change": "-0.03",
@@ -235,7 +325,7 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-24",
+          "known_at": "2026-12-25",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-24",
           "source": "finbert_tone",
@@ -288,14 +378,27 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-24",
+          "known_at": "2026-12-25",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-24",
           "source": "finbert_tone",
-          "value": "0.54"
+          "value": "0.44"
         }
       ],
       "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUTY2N3gySWhXLWZQSFpmUTFFQndULVNkTjk1MjdkTnFQaXYyTkJDZzN0OG1OX2lKQ2EyengyWDV3dzhEc1BMc0hCbGQtUmwzanpOOTRZT1doLS1GWFlfV0VadF9CdlRUU19zb01ibXptSnRfMUdRLXdEak1uNmVBMExBX0xjWTEtUjZIUlctWFVDdmZDcEIwRkJqRVd2SHdoVHAzeWQ4V0p3NVVUM2ZtanV5bC1zZw?oc=5",
+          "domain": "thesun.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T19:51:38+00:00",
+          "quality": 0.65,
+          "title": "Khazanah retains 16.3 percent stake in TNB after share disposal",
+          "uncertainty": 0.0
+        },
         {
           "day": null,
           "doc_id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GU0dsYmxFNGNFOGJiNkQ4S2lRWDB5cVVpZDJwV0EwcXdBa3lEbWdwY01PSG5ZVW1ObG1zbkw5bjZUdmlQeWNqNm5kRFVIZTZWVlB2ZTNITHhnTE9BajVSeENDSkxsd1l3M3dQTEEtMzN2dllaMWZBZA?oc=5",
@@ -307,6 +410,59 @@
           "published_at": "2026-12-24T12:11:15+00:00",
           "quality": 0.65,
           "title": "Tenaga Nasional Bhd Market Cap \u2013 MYX:TENAGA",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc001Tkc1cjkzYmx4dEk4Ul9YeUsyRDVpZWZNd1NtTjF6UnJPZGJGZy16NXFVQzgyTkYxeWlmVERiSzZ0YjVDekk5ZWV2NEhEMnhxTWNRYXlNQjFRSThNUU5VV2x1bjFnWTRlNnhMUWFUckllMmdwNTZsSTkyRlExbl9BTmhEc1pYN3ZYRHhaQlNBZkp0VWhzOVJkMA?oc=5",
+          "domain": "www.klsescreener.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 0.0,
+          "published_at": "2026-12-24T23:01:00+00:00",
+          "quality": 0.65,
+          "title": "MN Holdings bags RM161mil TNB substation jobs",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 3,
+        "polarity_mean": 0.0,
+        "sources": 3,
+        "uncertainty_mean": 0.0
+      },
+      "upcoming": []
+    },
+    {
+      "earnings": [],
+      "escalated": 0,
+      "events": [],
+      "instrument_id": "MYX:5183",
+      "label": "Petronas Chemicals",
+      "snapshot": [
+        {
+          "concept": "finbert_sentiment",
+          "known_at": "2026-12-25",
+          "label": "FinBERT headline tone",
+          "period_end": "2026-12-25",
+          "source": "finbert_tone",
+          "value": "0.05"
+        }
+      ],
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10cUpDVnRSSTkwME95cDU0dnp6R1FEVUtyVlZRdXh3bURWZjBBU3NQUmF5Zko5M2I2aTFqTWRoYTFYMEpjNHV5S21xVmZpb2RUajZhWEF5YmV1WnFxX0g5RFZMcndlVmxEZHBGb2l6azNkamZUNFln?oc=5",
+          "domain": "www.tradingview.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-25T12:50:50+00:00",
+          "quality": 0.65,
+          "title": "PETRONAS Chemicals Group Bhd. Market Cap \u2013 MYX:PCHEM",
           "uncertainty": 0.0
         }
       ],
@@ -323,32 +479,12 @@
       "earnings": [],
       "escalated": 0,
       "events": [],
-      "instrument_id": "MYX:5183",
-      "label": "Petronas Chemicals",
-      "snapshot": [
-        {
-          "concept": "finbert_sentiment",
-          "known_at": "2026-12-22",
-          "label": "FinBERT headline tone",
-          "period_end": "2026-12-21",
-          "source": "finbert_tone",
-          "value": "0.10"
-        }
-      ],
-      "stories": [],
-      "tone": {},
-      "upcoming": []
-    },
-    {
-      "earnings": [],
-      "escalated": 0,
-      "events": [],
       "instrument_id": "MYX:5225",
       "label": "IHH",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-24",
+          "known_at": "2026-12-25",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-24",
           "source": "finbert_tone",
@@ -368,11 +504,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-24",
+          "known_at": "2026-12-25",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-24",
           "source": "finbert_tone",
-          "value": "0.66"
+          "value": "0.65"
         }
       ],
       "stories": [],

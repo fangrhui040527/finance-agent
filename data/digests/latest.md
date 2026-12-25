@@ -1,6 +1,6 @@
 # Digest 2026-12-25
 
-Generated 2026-12-25 01:21 UTC · slot `all` · 63043 articles in the corpus, 11121 observations, 4575 events in the fact book.
+Generated 2026-12-25 16:37 UTC · slot `all` · 63178 articles in the corpus, 11133 observations, 4575 events in the fact book.
 
 ## The book
 
@@ -8,15 +8,19 @@ Generated 2026-12-25 01:21 UTC · slot `all` · 63043 articles in the corpus, 11
 - tone: 2 stories from 2 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
 - 2026-12-24 www.freemalaysiatoday.com — RHB, Maybank report digital banking disruptions amid heightened cyber threat [q 0.80, tone +0.0]
 - 2026-12-24 theedgemalaysia.com — Yinson, Maybank, RHB Bank, ETA Group, MN Holdings, YTL Power, PRG, Capital A, Warisan TC, Handal Energy, Aquawalk, PTT Synergy, MClean [q 0.80, tone +0.0]
-- snapshot: FinBERT headline tone -0.10 (finbert_tone, 2026-12-24)
+- snapshot: FinBERT headline tone -0.10 (finbert_tone, 2026-12-25)
 
 ### Tenaga (MYX:5347)
-- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- tone: 3 stories from 3 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-24 thesun.my — Khazanah retains 16.3 percent stake in TNB after share disposal [q 0.65, tone +0.0]
 - 2026-12-24 www.tradingview.com — Tenaga Nasional Bhd Market Cap – MYX:TENAGA [q 0.65, tone +0.0]
-- snapshot: FinBERT headline tone 0.54 (finbert_tone, 2026-12-24)
+- 2026-12-24 www.klsescreener.com — MN Holdings bags RM161mil TNB substation jobs [q 0.65, tone +0.0] [mention]
+- snapshot: FinBERT headline tone 0.44 (finbert_tone, 2026-12-25)
 
 ### Petronas Chemicals (MYX:5183)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-25 www.tradingview.com — PETRONAS Chemicals Group Bhd. Market Cap – MYX:PCHEM [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.05 (finbert_tone, 2026-12-25)
 
 ### IHH (MYX:5225)
 - quiet: nothing collected for this name in the window
@@ -88,6 +92,16 @@ Generated 2026-12-25 01:21 UTC · slot `all` · 63043 articles in the corpus, 11
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 16:37 | finbert_tone | ok | 10 | 0 | 0 | facts 7; scored 22 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized. |
+| 16:37 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 16:37 | twse_openapi | ok | 8 | 0 | 0 | facts 5;  |
+| 16:37 | jin10_flash | degraded | 17 | 16 | 15 | facts 0; window not covered back to 2026-12-25 01:20Z; the oldest item read is 2 |
+| 16:37 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 16:37 | nst_business | degraded | 89 | 82 | 76 | page 2 starts 6.1h before page 1 ends (2026-12-25 02:18Z under 2026-12-25 08:27Z |
+| 16:36 | fmt_business | ok | 39 | 39 | 38 |  |
+| 16:36 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Genting, Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal |
+| 16:36 | google_news | ok | 6 | 6 | 6 | read but empty: Genting, IHH, Press Metal; named the company: 3 of 6 (lowest: Ma |
+| 16:36 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 | 01:20 | finbert_tone | ok | 8 | 0 | 0 | facts 8; scored 173 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
 | 01:20 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
 | 01:20 | jin10_flash | degraded | 14 | 14 | 11 | facts 0; window not covered back to 2026-12-24 19:09Z; the oldest item read is 2 |
