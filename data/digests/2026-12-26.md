@@ -1,6 +1,6 @@
 # Digest 2026-12-26
 
-Generated 2026-12-26 01:12 UTC · slot `all` · 63369 articles in the corpus, 11198 observations, 4575 events in the fact book.
+Generated 2026-12-26 15:43 UTC · slot `all` · 63525 articles in the corpus, 11201 observations, 4575 events in the fact book.
 
 ## The book
 
@@ -13,7 +13,7 @@ Generated 2026-12-26 01:12 UTC · slot `all` · 63369 articles in the corpus, 11
 ### Petronas Chemicals (MYX:5183)
 - tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
 - 2026-12-25 www.tradingview.com — PETRONAS Chemicals Group Bhd. Market Cap – MYX:PCHEM [q 0.65, tone +0.0]
-- snapshot: FinBERT headline tone 0.05 (finbert_tone, 2026-12-25)
+- snapshot: FinBERT headline tone 0.04 (finbert_tone, 2026-12-26)
 
 ### IHH (MYX:5225)
 - quiet: nothing collected for this name in the window
@@ -22,10 +22,12 @@ Generated 2026-12-26 01:12 UTC · slot `all` · 63369 articles in the corpus, 11
 - quiet: nothing collected for this name in the window
 
 ### Genting (MYX:3182)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-26 www.tradingview.com — Ho Wah Genting Bhd. Market Cap – MYX:HWGB [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.05 (finbert_tone, 2026-12-26)
 
 ### NVIDIA (XNAS:NVDA)
-- tone: 28 stories from 15 sources, polarity -0.07, peak intensity 0.00, uncertainty 0.23 · 11 escalated
+- tone: 29 stories from 16 sources, polarity -0.07, peak intensity 0.00, uncertainty 0.22 · 11 escalated
 - 2026-12-25 www.tikr.com — Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia’s Tax Answers by Jan [q 0.85, tone -1.0] ★
 - 2026-12-25 www.tikr.com — Opinion: AI’s Capex Boom Will Probably “Crest” by End of 2027, per Gary Gensler. That’s a Warning for Nvidia Holders [q 0.85, tone -1.0] ★
 - 2026-12-25 Yahoo — ‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA [q 0.85, tone +1.0] ★
@@ -85,6 +87,16 @@ Generated 2026-12-26 01:12 UTC · slot `all` · 63369 articles in the corpus, 11
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 15:43 | finbert_tone | ok | 4 | 0 | 0 | facts 3; scored 2 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.o |
+| 15:43 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 15:43 | twse_openapi | ok | 8 | 0 | 0 | facts 0;  |
+| 15:43 | jin10_flash | degraded | 18 | 18 | 17 | facts 0; window not covered back to 2026-12-26 01:10Z; the oldest item read is 2 |
+| 15:43 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 15:43 | nst_business | degraded | 104 | 104 | 98 | page 2 starts 3.8h before page 1 ends (2026-12-26 05:12Z under 2026-12-26 09:00Z |
+| 15:43 | fmt_business | ok | 38 | 38 | 38 |  |
+| 15:43 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal, Genting |
+| 15:43 | google_news | ok | 3 | 3 | 3 | read but empty: Tenaga, Petronas Chemicals, Press Metal; named the company: 1 of |
+| 15:43 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 | 01:11 | finbert_tone | ok | 8 | 0 | 0 | facts 8; scored 97 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized. |
 | 01:11 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
 | 01:10 | jin10_flash | degraded | 19 | 19 | 18 | facts 0; window not covered back to 2026-12-25 18:56Z; the oldest item read is 2 |

@@ -1,6 +1,96 @@
 {
   "collection": [
     {
+      "at": "2026-12-26T15:43:15.986879+00:00",
+      "detail": "facts 3; scored 2 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 4,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-26T15:43:15.555364+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-26T15:43:15.553617+00:00",
+      "detail": "facts 0; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-26T15:43:11.285024+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-26 01:10Z; the oldest item read is 2026-12-26 13:41Z, so 12.5h of the window was never served",
+      "fetched": 18,
+      "kept": 18,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 17
+    },
+    {
+      "at": "2026-12-26T15:43:09.928608+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-26T15:43:08.391813+00:00",
+      "detail": "page 2 starts 3.8h before page 1 ends (2026-12-26 05:12Z under 2026-12-26 09:00Z): the items between were served by neither",
+      "fetched": 104,
+      "kept": 104,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 98
+    },
+    {
+      "at": "2026-12-26T15:43:04.056815+00:00",
+      "detail": "",
+      "fetched": 38,
+      "kept": 38,
+      "source": "fmt_business",
+      "status": "ok",
+      "stored": 38
+    },
+    {
+      "at": "2026-12-26T15:43:03.197056+00:00",
+      "detail": "read but empty: Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal, Genting",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-26T15:43:02.123964+00:00",
+      "detail": "read but empty: Tenaga, Petronas Chemicals, Press Metal; named the company: 1 of 3 (lowest: IHH 0/1, Maybank 0/1, Genting 1/1)",
+      "fetched": 3,
+      "kept": 3,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 3
+    },
+    {
+      "at": "2026-12-26T15:43:00.458137+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: Tenaga, Petronas Chemicals, IHH",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    },
+    {
       "at": "2026-12-26T01:11:01.491677+00:00",
       "detail": "facts 8; scored 97 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 8,
@@ -83,18 +173,18 @@
     }
   ],
   "counts": {
-    "articles": 63369,
+    "articles": 63525,
     "documents": 0,
     "escalated": 8265,
     "events": 4575,
     "failed_sweeps": 121,
-    "linked": 29698,
-    "observations": 11198,
+    "linked": 29700,
+    "observations": 11201,
     "series": 31,
-    "sweeps": 2552
+    "sweeps": 2562
   },
   "day": "2026-12-26",
-  "generated_at": "2026-12-26 01:12 UTC",
+  "generated_at": "2026-12-26 15:43 UTC",
   "macro": [
     {
       "change": "-0.03",
@@ -275,11 +365,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-25",
+          "known_at": "2026-12-26",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-25",
           "source": "finbert_tone",
-          "value": "0.05"
+          "value": "0.04"
         }
       ],
       "stories": [
@@ -355,15 +445,35 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-24",
+          "known_at": "2026-12-26",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-23",
+          "period_end": "2026-12-26",
           "source": "finbert_tone",
           "value": "0.05"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wdEZsN0d4czdKdTdLdVd5RVJOZWI3YjNBVlZkWEQtS3pnbU1iZTVBNTVjdk54S2RCRTVZM2ZiLVpSNFNrZ3d6azFyd3AyeldNbmtOOHQxVUhpWVZNdHdXYUh5ODZYTVBXUnBnbXUwbWNSTW42cHc?oc=5",
+          "domain": "www.tradingview.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-26T01:45:36+00:00",
+          "quality": 0.65,
+          "title": "Ho Wah Genting Bhd. Market Cap \u2013 MYX:HWGB",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 1,
+        "polarity_mean": 0.0,
+        "sources": 1,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -618,10 +728,10 @@
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 28,
-        "polarity_mean": -0.071,
-        "sources": 15,
-        "uncertainty_mean": 0.23
+        "n": 29,
+        "polarity_mean": -0.069,
+        "sources": 16,
+        "uncertainty_mean": 0.222
       },
       "upcoming": []
     },
