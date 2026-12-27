@@ -1,6 +1,96 @@
 {
   "collection": [
     {
+      "at": "2026-12-27T16:13:05.971463+00:00",
+      "detail": "facts 7; scored 4 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 8,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-27T16:13:05.364476+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-27T16:13:05.362484+00:00",
+      "detail": "facts 0; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-27T16:13:00.443398+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-27 00:46Z; the oldest item read is 2026-12-27 14:33Z, so 13.8h of the window was never served",
+      "fetched": 17,
+      "kept": 16,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 14
+    },
+    {
+      "at": "2026-12-27T16:12:59.030435+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-27T16:12:56.694334+00:00",
+      "detail": "page 2 starts 4.0h before page 1 ends (2026-12-27 04:22Z under 2026-12-27 08:23Z): the items between were served by neither; page 3 starts 5.3h before page 2 ends (2026-12-26 17:04Z under 2026-12-26 22:23Z): the items between were served by neither",
+      "fetched": 109,
+      "kept": 102,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 98
+    },
+    {
+      "at": "2026-12-27T16:12:51.533886+00:00",
+      "detail": "",
+      "fetched": 37,
+      "kept": 37,
+      "source": "fmt_business",
+      "status": "ok",
+      "stored": 36
+    },
+    {
+      "at": "2026-12-27T16:12:50.615730+00:00",
+      "detail": "read but empty: Tenaga, Petronas Chemicals, IHH, Press Metal, Genting, Maybank",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-27T16:12:49.878691+00:00",
+      "detail": "read but empty: Petronas Chemicals; named the company: 3 of 14 (lowest: IHH 0/1, Press Metal 0/1, Tenaga 0/3)",
+      "fetched": 14,
+      "kept": 14,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 11
+    },
+    {
+      "at": "2026-12-27T16:12:48.124248+00:00",
+      "detail": "grouped 3 names per request; 2 requests (HTTP 429 on request 2: the rest of the slot is deferred, not asked); read but empty: Petronas Chemicals, IHH; failed: GDELT fetch failed: HTTP Error 429: Too Many Requests (Press Metal, Genting, Maybank); named the company: 1 of 13 (lowest: Tenaga + Petronas Chemicals + IHH 1/13)",
+      "fetched": 13,
+      "kept": 13,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 1
+    },
+    {
       "at": "2026-12-27T08:33:29.894977+00:00",
       "detail": "facts 0; ",
       "fetched": 4455,
@@ -137,18 +227,18 @@
     }
   ],
   "counts": {
-    "articles": 63701,
+    "articles": 63861,
     "documents": 0,
-    "escalated": 8294,
+    "escalated": 8295,
     "events": 4575,
     "failed_sweeps": 121,
-    "linked": 29800,
-    "observations": 11278,
+    "linked": 29804,
+    "observations": 11285,
     "series": 31,
-    "sweeps": 2577
+    "sweeps": 2587
   },
   "day": "2026-12-27",
-  "generated_at": "2026-12-27 08:33 UTC",
+  "generated_at": "2026-12-27 16:13 UTC",
   "macro": [
     {
       "change": "-0.03",
@@ -289,15 +379,48 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-25",
+          "known_at": "2026-12-27",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-24",
+          "period_end": "2026-12-27",
           "source": "finbert_tone",
-          "value": "-0.10"
+          "value": "-0.92"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN1BlTWp5ZDB5ZHRSc2UxSWpWc1hPTUctLWxobnFWdlZXeEVjd3FMUWwtRnhyaFhIdWdPdUFIbFc2ZGxtTUoxek9XQ0JLTkh5MkVmRDZOY1B0eG95cGRkQ0N6VG1VM2UwVlJleTJDdUZBNmtYeGd0ME1xV0xFd1JDSnY4N21xZFh2QUt5Q3Znb0U2aXFFdXJ5TXJ5ei1JRjB5dHlXSmlERlJzWkZ5X0I3RUN3QmNVRmU3VWk4WG1UMkdpd2VYNVUwcHVlcHlwSVZGem9JeU5hWlJjUQ?oc=5",
+          "domain": "www.businesstimes.com.sg",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-27T14:49:00+00:00",
+          "quality": 0.8,
+          "title": "Maybank Singapore hit by cyberattack; unauthorised fund transfers total S$227,000",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVVR3cVI1c2pURUdrTlNBRml0M0xZMnctTjFzaDdUWkdHQnVUM19Wc0hMVjdKSV9YMVd4c0N0NmhDQXI5dnBfQ21xYndEZzhkZzZKcnhBS25lYkw3VHZseXE1M1haYW92bGhrSVVwcHM0TXQzWUR6UDMwd2Q4aGJTYkRncXVyUjc5ZGVQU25USTU4TGhWUzJBN1k1Ni1LaGRZWS1wa1pUeWxkbEVIQkxv?oc=5",
+          "domain": "www.rancakmedia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-26T22:07:31+00:00",
+          "quality": 0.65,
+          "title": "2026 Stock Market Recap: Maybank Leads Capital, Stockbit Tops Trades",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 2,
+        "polarity_mean": 0.0,
+        "sources": 2,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -389,20 +512,40 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-26",
+          "known_at": "2026-12-27",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-26",
+          "period_end": "2026-12-27",
           "source": "finbert_tone",
-          "value": "0.05"
+          "value": "0.53"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbU9kaVZkQVlsd0dFZVZVcHdyQUtpNkFobzVMSk1BbndhLWR1Skxic3FwZmMwVXVkSHZNemNVYXQ0OVFRRmZTdkx6ejFhM0p4VUpjbXZkc3lVLTAyYnUxTzRIUFFFNTN4U2s2ZUFoYUNrOXNjMEZZZWRnc0dBLWNPMEQ0Zmh6TU9sNmNCYjZwUGlPaTFjbVhMa1Zzbw?oc=5",
+          "domain": "cruiseindustrynews.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-27T14:35:59+00:00",
+          "quality": 0.65,
+          "title": "Genting Dream Completes 10 Years of Service",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 1,
+        "polarity_mean": 0.0,
+        "sources": 1,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 8,
+      "escalated": 9,
       "events": [],
       "instrument_id": "XNAS:NVDA",
       "label": "NVIDIA",
@@ -547,6 +690,19 @@
       "stories": [
         {
           "day": null,
+          "doc_id": "https://www.nst.com.my/business/corporate/2026/12/1607044/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry",
+          "domain": "www.nst.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-27T01:45:03+00:00",
+          "quality": 1.0,
+          "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
           "doc_id": "marketaux:https://www.thehindubusinessline.com/portfolio/personal-finance/rk-his-nvidia-shares-and-the-tax-bill-he-nearly-missed/article71855534.ece",
           "domain": "thehindubusinessline.com",
           "escalated": true,
@@ -635,27 +791,14 @@
           "quality": 0.65,
           "title": "Nvidia director sold $1.39 billion in stock before shares plunged 40%: How did Mark Stevens get the timing",
           "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcGxVbHkyM3laYWZ0RkpwVW1FUjNBQ25GcURSdDZGOEk0aWhjc0dSTWZRSl9CU2I3TEV1NGpvMmZfRlZwTXFrR1k2Y3VwVmpITkoyY2FmdTVXdm45Qmp1N0ItbF85NTZXVV9DRFJGT2p0R2tVcWRFaEd3Mm5QeVRFTG9HeGE3NVpOUmZ4VjlKSkloNVFOcVJQX25IVHRtUzhnbktnd1RWOFNmcldMWXc?oc=5",
-          "domain": "www.nasdaq.com",
-          "escalated": true,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-12-26T17:21:00+00:00",
-          "quality": 0.65,
-          "title": "Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now",
-          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.333,
-        "n": 30,
-        "polarity_mean": 0.033,
-        "sources": 16,
-        "uncertainty_mean": 0.221
+        "n": 31,
+        "polarity_mean": 0.032,
+        "sources": 17,
+        "uncertainty_mean": 0.214
       },
       "upcoming": []
     },

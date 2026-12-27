@@ -1,11 +1,14 @@
 # Digest 2026-12-27
 
-Generated 2026-12-27 08:33 UTC · slot `all` · 63701 articles in the corpus, 11278 observations, 4575 events in the fact book.
+Generated 2026-12-27 16:13 UTC · slot `all` · 63861 articles in the corpus, 11285 observations, 4575 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- quiet: nothing collected for this name in the window
+- tone: 2 stories from 2 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-27 www.businesstimes.com.sg — Maybank Singapore hit by cyberattack; unauthorised fund transfers total S$227,000 [q 0.80, tone +0.0]
+- 2026-12-26 www.rancakmedia.com — 2026 Stock Market Recap: Maybank Leads Capital, Stockbit Tops Trades [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone -0.92 (finbert_tone, 2026-12-27)
 
 ### Tenaga (MYX:5347)
 - quiet: nothing collected for this name in the window
@@ -20,10 +23,13 @@ Generated 2026-12-27 08:33 UTC · slot `all` · 63701 articles in the corpus, 11
 - quiet: nothing collected for this name in the window
 
 ### Genting (MYX:3182)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-27 cruiseindustrynews.com — Genting Dream Completes 10 Years of Service [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.53 (finbert_tone, 2026-12-27)
 
 ### NVIDIA (XNAS:NVDA)
-- tone: 30 stories from 16 sources, polarity +0.03, peak intensity 0.33, uncertainty 0.22 · 8 escalated
+- tone: 31 stories from 17 sources, polarity +0.03, peak intensity 0.33, uncertainty 0.21 · 9 escalated
+- 2026-12-27 www.nst.com.my — SK Hynix starts HBM4E chip production as Samsung rivalry intensifies [q 1.00, tone +0.0] ★
 - 2026-12-26 thehindubusinessline.com — RK, his Nvidia shares and the tax bill he nearly missed [q 0.85, tone -1.0] ★
 - 2026-12-26 Yahoo — SpaceX Will Be “Building More Than Amazon” in 2027, per SemiAnalysis. Can Amazon’s Capex Keep Up? [q 0.85, tone +0.0] ★
 - 2026-12-26 Yahoo — Caterpillar (CAT) Deepens Its AI Machinery Push [q 0.85, tone +0.0] ★
@@ -31,7 +37,6 @@ Generated 2026-12-27 08:33 UTC · slot `all` · 63701 articles in the corpus, 11
 - 2026-12-26 www.marketwatch.com — The S&P 500’s earnings growth runs through Nvidia and Micron — for now [q 0.80, tone +1.0] ★
 - 2026-12-26 primexbt.com — Nvidia Price Targets of $151 and $350 Show a Wide Split Between Two Analysts [q 0.65, tone +0.0] ★
 - 2026-12-26 m.economictimes.com — Nvidia director sold $1.39 billion in stock before shares plunged 40%: How did Mark Stevens get the timing [q 0.65, tone +0.0] ★
-- 2026-12-26 www.nasdaq.com — Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now [q 0.65, tone +0.0] ★
 - snapshot: P/E (ttm) 15.04 (finnhub, 2026-12-27) · P/B 28.81 (finnhub, 2026-12-27) · EPS (ttm) 9.31 (finnhub, 2026-12-27) · dividend yield 0.03 (finnhub, 2026-12-27) · beta 2.37 (finnhub, 2026-12-27) · 52w high 243.37 (finnhub, 2026-12-27) · 52w low 118.25 (finnhub, 2026-12-27) · target (consensus) 234.34 (fmp, 2026-12-27) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.09 (marketaux_news, 2026-12-27) · FinBERT headline tone 0.72 (finbert_tone, 2026-12-27) · revenue (last quarter) 115.84bn (sec_xbrl, 2026-12-09) · net income (last quarter) 65.29bn (sec_xbrl, 2026-12-09) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
 
 ### Apple (XNAS:AAPL)
@@ -84,6 +89,16 @@ Generated 2026-12-27 08:33 UTC · slot `all` · 63701 articles in the corpus, 11
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 16:13 | finbert_tone | ok | 8 | 0 | 0 | facts 7; scored 4 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.o |
+| 16:13 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 16:13 | twse_openapi | ok | 8 | 0 | 0 | facts 0;  |
+| 16:13 | jin10_flash | degraded | 17 | 16 | 14 | facts 0; window not covered back to 2026-12-27 00:46Z; the oldest item read is 2 |
+| 16:12 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 16:12 | nst_business | degraded | 109 | 102 | 98 | page 2 starts 4.0h before page 1 ends (2026-12-27 04:22Z under 2026-12-27 08:23Z |
+| 16:12 | fmt_business | ok | 37 | 37 | 36 |  |
+| 16:12 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Tenaga, Petronas Chemicals, IHH, Press Metal, Genting, Maybank |
+| 16:12 | google_news | ok | 14 | 14 | 11 | read but empty: Petronas Chemicals; named the company: 3 of 14 (lowest: IHH 0/1, |
+| 16:12 | gdelt | throttled | 13 | 13 | 1 | grouped 3 names per request; 2 requests (HTTP 429 on request 2: the rest of the  |
 | 08:33 | sec_xbrl | ok | 4455 | 0 | 0 | facts 0;  |
 | 08:33 | finmind | ok | 76 | 0 | 0 | facts 4;  |
 | 08:33 | twse_openapi | ok | 8 | 0 | 0 | facts 0;  |
