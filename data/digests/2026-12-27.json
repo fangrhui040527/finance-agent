@@ -1,6 +1,60 @@
 {
   "collection": [
     {
+      "at": "2026-12-27T08:33:29.894977+00:00",
+      "detail": "facts 0; ",
+      "fetched": 4455,
+      "kept": 0,
+      "source": "sec_xbrl",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-27T08:33:29.189443+00:00",
+      "detail": "facts 4; ",
+      "fetched": 76,
+      "kept": 0,
+      "source": "finmind",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-27T08:33:27.413612+00:00",
+      "detail": "facts 0; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-27T08:33:22.336918+00:00",
+      "detail": "facts 0; ",
+      "fetched": 450,
+      "kept": 0,
+      "source": "dbnomics",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-27T08:33:20.875329+00:00",
+      "detail": "facts 22; fmp /earnings is outside the plan (HTTP 402); not collected for NVDA, AAPL, MSFT; fmp /income-statement is outside the plan (HTTP 402); not collected for NVDA, AAPL, MSFT; fmp /cash-flow-statement is outside the plan (HTTP 402); not collected for NVDA, AAPL, MSFT; fmp /balance-sheet-statement is outside the plan (HTTP 402); not collected for NVDA, AAPL, MSFT",
+      "fetched": 4097,
+      "kept": 0,
+      "source": "fmp",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-27T08:33:19.504041+00:00",
+      "detail": "facts 0; ",
+      "fetched": 36,
+      "kept": 0,
+      "source": "dosm_cpi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
       "at": "2026-12-27T00:46:58.011855+00:00",
       "detail": "facts 8; scored 103 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 8,
@@ -89,12 +143,12 @@
     "events": 4575,
     "failed_sweeps": 121,
     "linked": 29800,
-    "observations": 11252,
+    "observations": 11278,
     "series": 31,
-    "sweeps": 2571
+    "sweeps": 2577
   },
   "day": "2026-12-27",
-  "generated_at": "2026-12-27 00:48 UTC",
+  "generated_at": "2026-12-27 08:33 UTC",
   "macro": [
     {
       "change": "-0.03",
@@ -411,7 +465,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-25",
+          "known_at": "2026-12-27",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",
@@ -670,7 +724,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-25",
+          "known_at": "2026-12-27",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",
@@ -931,7 +985,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-25",
+          "known_at": "2026-12-27",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",
