@@ -1,16 +1,30 @@
 # Digest 2026-12-28
 
-Generated 2026-12-28 01:06 UTC · slot `all` · 64163 articles in the corpus, 11342 observations, 4576 events in the fact book.
+Generated 2026-12-28 20:04 UTC · slot `all` · 64394 articles in the corpus, 11352 observations, 4576 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
-- 2026-12-27 www.businesstimes.com.sg — Maybank Singapore hit by cyberattack; unauthorised fund transfers total S$227,000 [q 0.80, tone +0.0]
-- snapshot: FinBERT headline tone -0.92 (finbert_tone, 2026-12-27)
+- tone: 25 stories from 21 sources, polarity -0.24, peak intensity 0.00, uncertainty 0.00 · 6 escalated
+- 2026-12-28 www.nst.com.my — Maybank Singapore hit by cyber breach, RM727k transferred [q 0.80, tone -1.0] ★
+- 2026-12-28 coincodex.com — Malaysia's Maybank Singapore Cyberattack Hits 1,160 Customers, Triggers S$227K Losses [q 0.65, tone -1.0] ★
+- 2026-12-28 www.aastocks.com — Maybank Singapore Hit by Cyberattack With Total Losses of SGD227,000; MAS Urges All Financial Institutions to Strengthen Cybersecurity [q 0.65, tone -1.0] ★
+- 2026-12-28 shattered.io — Maybank Singapore Breach: 138 Customers Lose S$227,000 [q 0.65, tone -1.0] ★
+- 2026-12-28 www.klsescreener.com — Singapore cyber breach led to unauthorised transfers, says Maybank [q 0.65, tone -1.0] ★
+- 2026-12-28 finance.biggo.com — Maybank Singapore Freezes Online Banking After Cyber Breach Hits 1,160 Accounts [q 0.65, tone -1.0] ★
+- 2026-12-28 www.straitstimes.com — Anxious customers visit Maybank branches to check accounts after cyberattack [q 0.80, tone +0.0]
+- 2026-12-28 www.thestar.com.my — Maybank Singapore cyberattack: What customers need to know [q 0.80, tone +0.0]
+- snapshot: FinBERT headline tone -0.41 (finbert_tone, 2026-12-28)
 
 ### Tenaga (MYX:5347)
-- quiet: nothing collected for this name in the window
+- tone: 6 stories from 6 sources, polarity +0.67, peak intensity 0.00, uncertainty 0.00 · 1 escalated
+- 2026-12-28 newswav.com — Your TNB Bill Protection Ends 31 Dec. Will January’s Bill Jump? [q 0.65, tone +0.0] ★
+- 2026-12-28 www.nst.com.my — BIMB sees segment-based AFA from 2027 mildly positive for TNB [q 0.80, tone +0.0]
+- 2026-12-28 theedgemalaysia.com — MN Holdings wins RM77m contract from TNB to power Johor data centre [q 0.80, tone +1.0] [mention]
+- 2026-12-28 www.thestar.com.my — MN Holdings bags RM77.33mil power supply contract from TNB [q 0.80, tone +1.0] [mention]
+- 2026-12-28 www.klsescreener.com — MN Holdings bags RM77.33mil TNB contract for data centre switching station [q 0.65, tone +1.0] [mention]
+- 2026-12-28 www.marketscreener.com — MN Unit Secures MYR77 Million Tenaga Nasional Contract [q 0.65, tone +1.0] [mention]
+- snapshot: FinBERT headline tone 0.41 (finbert_tone, 2026-12-28)
 
 ### Petronas Chemicals (MYX:5183)
 - quiet: nothing collected for this name in the window
@@ -22,12 +36,15 @@ Generated 2026-12-28 01:06 UTC · slot `all` · 64163 articles in the corpus, 11
 - quiet: nothing collected for this name in the window
 
 ### Genting (MYX:3182)
-- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- tone: 3 stories from 3 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-28 theedgemalaysia.com — Genting’s RM1.25 bil cash call sparks jitters [q 0.80, tone +0.0]
+- 2026-12-27 www.travelandtourworld.com — Genting Dream Marks Ten Years Since Delivery With Cruises Across Southeast Asia [q 0.65, tone +0.0]
 - 2026-12-27 cruiseindustrynews.com — Genting Dream Completes 10 Years of Service [q 0.65, tone +0.0]
-- snapshot: FinBERT headline tone 0.53 (finbert_tone, 2026-12-27)
+- snapshot: FinBERT headline tone -0.46 (finbert_tone, 2026-12-28)
 
 ### NVIDIA (XNAS:NVDA)
-- tone: 42 stories from 23 sources, polarity +0.07, peak intensity 0.33, uncertainty 0.22 · 19 escalated
+- tone: 43 stories from 24 sources, polarity +0.05, peak intensity 0.33, uncertainty 0.21 · 20 escalated
+- 2026-12-28 www.nst.com.my — [UPDATED] Singapore charges Megaspeed with financial crimes [q 1.00, tone -1.0] ★
 - 2026-12-27 finance.yahoo.com — Anthony Scaramucci Says US Government Could ‘Keep Pounding’ Nvidia’s Jensen Huang Until He Quits If China Chip Allegations Prove True [q 1.00, tone -1.0] ★
 - 2026-12-27 www.tikr.com — “It’s Time to Move On” From the Magnificent 7, per Steve Sosnick. So Where Does That Leave Nvidia? [q 0.85, tone +1.0] ★
 - 2026-12-27 Yahoo — Nvidia Will “Retain Ownership” of Chips Wherever There Are Questions. Bad News for IREN, Which Sells It GPU Time [q 0.85, tone +0.0] ★
@@ -35,7 +52,6 @@ Generated 2026-12-28 01:06 UTC · slot `all` · 64163 articles in the corpus, 11
 - 2026-12-27 Yahoo — SK Hynix (NasdaqGS:SKHY) Unveils $10 Billion AI And Semiconductor Fund [q 0.85, tone +0.0] ★
 - 2026-12-27 asia.nikkei.com — China DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance [q 0.80, tone -1.0] ★
 - 2026-12-27 finance.yahoo.com — Prediction: Nvidia’s Next Growth Chapter Could Be Bigger Than Its First AI Boom [q 0.80, tone +1.0] ★
-- 2026-12-28 www.fxempire.com — AI Stocks 2027 Outlook: Nvidia, Microsoft and Alphabet Face New Test [q 0.65, tone +0.0] ★
 - snapshot: P/E (ttm) 15.04 (finnhub, 2026-12-28) · P/B 28.81 (finnhub, 2026-12-28) · EPS (ttm) 9.31 (finnhub, 2026-12-28) · dividend yield 0.03 (finnhub, 2026-12-28) · beta 2.37 (finnhub, 2026-12-28) · 52w high 243.37 (finnhub, 2026-12-28) · 52w low 118.25 (finnhub, 2026-12-28) · target (consensus) 234.34 (fmp, 2026-12-27) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.31 (marketaux_news, 2026-12-28) · FinBERT headline tone 0.31 (finbert_tone, 2026-12-28) · revenue (last quarter) 115.84bn (sec_xbrl, 2026-12-09) · net income (last quarter) 65.29bn (sec_xbrl, 2026-12-09) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
 
 ### Apple (XNAS:AAPL)
@@ -91,6 +107,16 @@ Generated 2026-12-28 01:06 UTC · slot `all` · 64163 articles in the corpus, 11
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 20:03 | finbert_tone | ok | 10 | 0 | 0 | facts 10; scored 34 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
+| 20:03 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 20:03 | twse_openapi | ok | 8 | 0 | 0 | facts 0;  |
+| 20:03 | jin10_flash | degraded | 18 | 18 | 18 | facts 0; window not covered back to 2026-12-28 01:05Z; the oldest item read is 2 |
+| 20:03 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 20:03 | nst_business | degraded | 148 | 140 | 126 | page 2 starts 4.1h before page 1 ends (2026-12-28 06:07Z under 2026-12-28 10:11Z |
+| 20:03 | fmt_business | ok | 45 | 45 | 44 |  |
+| 20:03 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Press Metal, Genting, Maybank, Tenaga, Petronas Chemicals, IHH |
+| 20:03 | google_news | ok | 48 | 46 | 43 | read but empty: Press Metal, Petronas Chemicals; named the company: 32 of 46 (lo |
+| 20:03 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 | 01:05 | finbert_tone | ok | 12 | 0 | 0 | facts 12; scored 109 titles with Xenova/finbert@8f269abebfdd onnx/model_quantize |
 | 01:05 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
 | 01:05 | jin10_flash | degraded | 14 | 14 | 12 | facts 0; window not covered back to 2026-12-27 16:13Z; the oldest item read is 2 |

@@ -1,6 +1,96 @@
 {
   "collection": [
     {
+      "at": "2026-12-28T20:03:29.887159+00:00",
+      "detail": "facts 10; scored 34 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 10,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-28T20:03:28.485289+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-28T20:03:28.483327+00:00",
+      "detail": "facts 0; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-28T20:03:23.002764+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-28 01:05Z; the oldest item read is 2026-12-28 18:32Z, so 17.5h of the window was never served",
+      "fetched": 18,
+      "kept": 18,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 18
+    },
+    {
+      "at": "2026-12-28T20:03:21.627843+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-28T20:03:18.989737+00:00",
+      "detail": "page 2 starts 4.1h before page 1 ends (2026-12-28 06:07Z under 2026-12-28 10:11Z): the items between were served by neither",
+      "fetched": 148,
+      "kept": 140,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 126
+    },
+    {
+      "at": "2026-12-28T20:03:13.568329+00:00",
+      "detail": "",
+      "fetched": 45,
+      "kept": 45,
+      "source": "fmt_business",
+      "status": "ok",
+      "stored": 44
+    },
+    {
+      "at": "2026-12-28T20:03:12.546914+00:00",
+      "detail": "read but empty: Press Metal, Genting, Maybank, Tenaga, Petronas Chemicals, IHH",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-28T20:03:11.752609+00:00",
+      "detail": "read but empty: Press Metal, Petronas Chemicals; named the company: 32 of 46 (lowest: IHH 0/3, Genting 2/5, Maybank 24/31)",
+      "fetched": 48,
+      "kept": 46,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 43
+    },
+    {
+      "at": "2026-12-28T20:03:09.399307+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: Tenaga, Petronas Chemicals, IHH",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    },
+    {
       "at": "2026-12-28T01:05:20.908330+00:00",
       "detail": "facts 12; scored 109 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 12,
@@ -83,18 +173,18 @@
     }
   ],
   "counts": {
-    "articles": 64163,
+    "articles": 64394,
     "documents": 0,
-    "escalated": 8331,
+    "escalated": 8339,
     "events": 4576,
     "failed_sweeps": 121,
-    "linked": 29918,
-    "observations": 11342,
+    "linked": 29951,
+    "observations": 11352,
     "series": 31,
-    "sweeps": 2596
+    "sweeps": 2606
   },
   "day": "2026-12-28",
-  "generated_at": "2026-12-28 01:06 UTC",
+  "generated_at": "2026-12-28 20:04 UTC",
   "macro": [
     {
       "change": "-0.03",
@@ -228,62 +318,238 @@
   "names": [
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 6,
       "events": [],
       "instrument_id": "MYX:1155",
       "label": "Maybank",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-27",
+          "known_at": "2026-12-28",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-27",
+          "period_end": "2026-12-28",
           "source": "finbert_tone",
-          "value": "-0.92"
+          "value": "-0.41"
         }
       ],
       "stories": [
         {
           "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN1BlTWp5ZDB5ZHRSc2UxSWpWc1hPTUctLWxobnFWdlZXeEVjd3FMUWwtRnhyaFhIdWdPdUFIbFc2ZGxtTUoxek9XQ0JLTkh5MkVmRDZOY1B0eG95cGRkQ0N6VG1VM2UwVlJleTJDdUZBNmtYeGd0ME1xV0xFd1JDSnY4N21xZFh2QUt5Q3Znb0U2aXFFdXJ5TXJ5ei1JRjB5dHlXSmlERlJzWkZ5X0I3RUN3QmNVRmU3VWk4WG1UMkdpd2VYNVUwcHVlcHlwSVZGem9JeU5hWlJjUQ?oc=5",
-          "domain": "www.businesstimes.com.sg",
+          "doc_id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM3ducWt0QTJYd2p0TC1QMXloSnNNYTZ6akNhc211RF9PWWluQTdQc2dQbU50VmxCWDF0Zk5YanE1M2lzQ2paaWprSGcwRFRoOU9SVnZpSDhpTnpnX21iRF91MnJmdVZqOThLckM3LWRKV05EVkh5VzA2eDVCZlMzczYwSFprLTFJRnhuN3hNbGZMc1NoZmp5aXFmVVRvWTVUamtvYVU3QVlDRDdmRUFHNXFoSEtGRUF2MmVN?oc=5",
+          "domain": "www.nst.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-28T01:16:49+00:00",
+          "quality": 0.8,
+          "title": "Maybank Singapore hit by cyber breach, RM727k transferred",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNekI0MHFfbUVHalhZN3dlRG5xVnN5dk9IWEtMdm5zMVF0clBicklnaWkzcVZORVgtcFhqSW5HYkRLekkzQkR1bEE1M0F1M1dFM01EOVUwWTltVUQya1pKNmxieGNfNXd1RVl6R05rX2FlckZSQmlUdjBQdElGNklGWEpCTUtoQ005TF9ITTFVNlh6c0gxYmdFRGJ4TktuUG16aDlka3Q3eGx1WjFSYUE4NVEtUUhsTlkwWHc?oc=5",
+          "domain": "coincodex.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-28T14:58:00+00:00",
+          "quality": 0.65,
+          "title": "Malaysia's Maybank Singapore Cyberattack Hits 1,160 Customers, Triggers S$227K Losses",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EblZySGMySUROUDZ0bUxKcTB2dTI4anpwYzhJZXRnczVDa0h4dEROZFJRclZad1ZYVGNiVzktY2Y1WkxKNkFYRjZQQlM3QnpUc0V0dlJVa1kwTlpfQUV2cHZGZGJZLURqRjVCdXZVQzc?oc=5",
+          "domain": "www.aastocks.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-28T04:30:00+00:00",
+          "quality": 0.65,
+          "title": "Maybank Singapore Hit by Cyberattack With Total Losses of SGD227,000; MAS Urges All Financial Institutions to Strengthen Cybersecurity",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYWJHU0Vfa2o4ZktINC1Rcmh4LUh4Rm5RekZ0R0V2bmhIdENkSVlxeUk3MUtrYjhKV2xkRHJSRkRtZVFIUUstZzdHZzlmQlRTTENoeGhFZ0p4SVNZUzBnRmM2N3hSOUtuTU85Z25SeXgyanEwdU9IN3JQRjl1dmhsT2oySU92NVhhRHowMkZxaFpJdmdWbTNFLTNSRmdObTAzSmpqR3Zn?oc=5",
+          "domain": "shattered.io",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-28T03:03:53+00:00",
+          "quality": 0.65,
+          "title": "Maybank Singapore Breach: 138 Customers Lose S$227,000",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaDZnMzY1bTNWVnJCUzZzWTRtdkZyQ3RVcm8zalI3Ni1PTEdUdEVEZ1ZLb0VobzAydy1TNGw0UndHWXF1SGpIUkx0NWIzSXl5bDV3RkFnVzNObk9BTEZ5TGxXUnJ1RWlqQklOdWw0NllWRUpMQW12ZWZUUk5ZWC01allyMTBHQU1DSXFUQXE0M1hKUTVSUkxoNWM4UUVUMWZ4TlhHdVppLUFtSDR2eGMwSVFvX0NxQQ?oc=5",
+          "domain": "www.klsescreener.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-28T02:54:29+00:00",
+          "quality": 0.65,
+          "title": "Singapore cyber breach led to unauthorised transfers, says Maybank",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nakpqU1pCdWJuUHFFbFlVQzM1ZUd1QjVvaGFxTmxZM0F3RGh1VVMzc3pFWjJhZkZqZm5DYy15MHJSUHNoWU1GT0J6cWY5ajBsU1NaUmlDdzNzSWhLdU1UX25nUl9rNGRpd1oyTWNpajNzLXRYQmc?oc=5",
+          "domain": "finance.biggo.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-28T01:45:00+00:00",
+          "quality": 0.65,
+          "title": "Maybank Singapore Freezes Online Banking After Cyber Breach Hits 1,160 Accounts",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQek9DZElteml3SUxqbmtGWmprTUQwN21HMzNYV2hhbHhfWVl3RmJjMkVxSUpnbk9WQmFYMUl6OVlVR0dWSDRwaXUyWVRKcDFWZnJQS3RpM2tYV1MxR19uNHhIOU52VVZ6OFo2SlRzQjJpaXcxY1dtc3ZUOUpGMV9lTEFQU01BdDk0amlSWUNrWjMwZy1nSWVSeW93ZXl5V3k2azNyZEd3UjlqSTVFc0Q1VmhXZ0xmTWJJODY0WEpFN054OFU?oc=5",
+          "domain": "www.straitstimes.com",
           "escalated": false,
           "intensity": 0.0,
           "kind": "",
           "polarity": 0.0,
-          "published_at": "2026-12-27T14:49:00+00:00",
+          "published_at": "2026-12-28T05:41:00+00:00",
           "quality": 0.8,
-          "title": "Maybank Singapore hit by cyberattack; unauthorised fund transfers total S$227,000",
+          "title": "Anxious customers visit Maybank branches to check accounts after cyberattack",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMkE4X1FxWER3RVR3cGpCVHZSZEloc2pNakZlVElCMERKQnRNX0tQQzBQbFZnNEExQlNlUllFWXVMQ3FrQWxHYXRCWDhBS1BMNG1KYVBpdzJuLUhTeUdUVWVleldEaUEyaVhaenVHMGtQWk01dGVVTjFqeDEyUFFDbmdnUEJOZ1hTQU50VzIzTGg3b25fbm1LVFpvcVBOQy1QUE8waVcwRnRzN2VZRlNPcHlkWWNZWGczTGFfVw?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-28T01:28:00+00:00",
+          "quality": 0.8,
+          "title": "Maybank Singapore cyberattack: What customers need to know",
           "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 1,
-        "polarity_mean": 0.0,
-        "sources": 1,
+        "n": 25,
+        "polarity_mean": -0.24,
+        "sources": 21,
         "uncertainty_mean": 0.0
       },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 1,
       "events": [],
       "instrument_id": "MYX:5347",
       "label": "Tenaga",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-25",
+          "known_at": "2026-12-28",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-24",
+          "period_end": "2026-12-28",
           "source": "finbert_tone",
-          "value": "0.44"
+          "value": "0.41"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeU5iNk5UY3FGSnFjcDd2S2RzeHVUd3dwd2VoRUVtT09rd3hkNUl0dDdFYjhtTHprWHVFc2xOVlZhYXIyM0hnQllxTmJvdkNrLUZPY09oREU3VVdnQUloSkNXMl9iZGJYa3NRanlmSmVWRWRLT1VOcTVJU3piZThKNW1HSUE1UXQ5T1VqTXdZUFJJb3BqU3JUNUhoc1k0X1FtNXd4bw?oc=5",
+          "domain": "newswav.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-28T01:52:30+00:00",
+          "quality": 0.65,
+          "title": "Your TNB Bill Protection Ends 31 Dec. Will January\u2019s Bill Jump?",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc2VxNDAzVHFDYzNMaTNwTnhjRXYxR3M2UjhhWkYwZGQ0dlh5RjMtUE94b09YTXpEdVZGWks3ZWpQZXZ3RG5HdEh3WWNjdWhMdERRU3N2WDZleGFhZU9UQjM5VHE0WXZtUl9UcVdSOVE5UzNFVzF4My16UlVpdm41cDEyWk9TVFVOZGExWHY2U1FLbjRhTHVGS25va3M0aXJIak1rUXdkejl3d0lYVzdnaUVYbldWellyYmdOMXRZVDV4QdIBtAFBVV95cUxPSHZydGFSVE9BMlRYWGRsM2U1bVNNRzdBUXdxSzRxcU92dU9jVHY1NTdHTV9hQV9hUTZYSUVMN1FrZWN1clREbE1mWHpZSTE5bXRITzJnTU5fTTdkN3hhUXpvcVJOQVJ3c2JyNEx0Z21BaEoxaFhWc0tjNzhabGFGYXJUTnVfZDBtSEhzWUJBdnlQRXFBNFd1aTBEMmdBN2h0eHZvR0I5cXozS1pGaW1McVdRWm0?oc=5",
+          "domain": "www.nst.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-28T09:47:59+00:00",
+          "quality": 0.8,
+          "title": "BIMB sees segment-based AFA from 2027 mildly positive for TNB",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAydmhyVzNpUDhTSDJFTTU1UUJBSlVSX0d1QUhtSGJRbGZzckhVVmlDbXh6UVd0NkRlUjdqZ3h3ZGdkZlVfSlhLY05SRVdJNmZS?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 1.0,
+          "published_at": "2026-12-28T06:23:13+00:00",
+          "quality": 0.8,
+          "title": "MN Holdings wins RM77m contract from TNB to power Johor data centre",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa1VQZEw5Y0tocEVvQkUzdkpLNVhKQkdYSllwZEE3VkxmbDZ5TWF0Um1SZHFhZUFXcHpUaVNWX2ljSlBmekExX3A1WklKLVJSUm5sQmVuSVA0WFVRaGVjeXg2WF91aVluelJFdkxOT2hWT1ZkNFdSWndUTFlrSFFVMmJ1UW1iN2RISDhOaVJodkswMFptTFQ4VGRnVW5PU3lhYlkxRDlGVnphVE1qRWhIM1ZwdzZXZGtm?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 1.0,
+          "published_at": "2026-12-28T05:32:00+00:00",
+          "quality": 0.8,
+          "title": "MN Holdings bags RM77.33mil power supply contract from TNB",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdFJuRktvRUlHZzVNajVjdndHSkM4SlI4S2VlTHFRQU5sS1IySWltbGhuUnZVWXlqOU5WeVpNUlNrOVp0RHgyWXJRd21reGNJd0ZFbXZTMnMxNlVpRVNTRUQzTXEtNVBpdU9VWHZkc050aGpkYWdWQ0RINkNHMmNya0k5d00yaERkSHU5aGVMWkpfSjFhbmdaODZoTU12OFBZQkRTVUk4QzJqY0VIOXNlTmVMRHd2THFlVkdEMTJRT08xdw?oc=5",
+          "domain": "www.klsescreener.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 1.0,
+          "published_at": "2026-12-28T07:02:40+00:00",
+          "quality": 0.65,
+          "title": "MN Holdings bags RM77.33mil TNB contract for data centre switching station",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV3RDam10TEdROFhyQTNqdWN5S2ZyWlBoQnMtMHlxTTNKVTNDdDhXWW9QWmR6OXVQTzdYb0FtM3BrN2pDOEFvdnlnOFFCb1BfakpwV2lHUS1ZVTRjdGRyRUNOU29vb0dhQko2alA2N0ZOMU5zbW84V20tTzctZVRneno4OFNTRWNxV2FBXzdrSndzLWxIX0h1LS1idHVHaE0xbGdQZGp0aWhCZGs?oc=5",
+          "domain": "www.marketscreener.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 1.0,
+          "published_at": "2026-12-28T06:01:14+00:00",
+          "quality": 0.65,
+          "title": "MN Unit Secures MYR77 Million Tenaga Nasional Contract",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 6,
+        "polarity_mean": 0.667,
+        "sources": 6,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -355,14 +621,40 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-27",
+          "known_at": "2026-12-28",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-27",
+          "period_end": "2026-12-28",
           "source": "finbert_tone",
-          "value": "0.53"
+          "value": "-0.46"
         }
       ],
       "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hNTlFZHV0d05kc2tGTkVCb0lHdW41MW5pYjBuamp2b0VXMTJ6OTFzVzBqX0hYZzhnM1JPbkU1U1Azc1hrR0Vjd0M3NW9odDhqa05WSzduRFQ3VVQtSnhnU3NWUDUzRXVx?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-28T10:35:56+00:00",
+          "quality": 0.8,
+          "title": "Genting\u2019s RM1.25 bil cash call sparks jitters",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSEZaMm1tMUJUbDNodmt1UVByMExkZThaQThxNFl1THlheWRsUF9VLWoyVWtNYzFMOUxpN1RwZldnWDFoUDF6MXpNSzIzNl9relBvSHhpNEZhYUUtOVh2a3VaM0tNa2JweFo3ZEVaa29aYVJuQ1BZcm1SS281eW9lc3dtU3d1bWlDbk9DMEEyUGhWd3dNdzFDbEYybl9wVXJ3S2EyclpGMUlBUmF3Zm5KbXRBTlQ2Z2VETVM0eko5ZHQ3di1MLXFR?oc=5",
+          "domain": "www.travelandtourworld.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-27T20:34:01+00:00",
+          "quality": 0.65,
+          "title": "Genting Dream Marks Ten Years Since Delivery With Cruises Across Southeast Asia",
+          "uncertainty": 0.0
+        },
         {
           "day": null,
           "doc_id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbU9kaVZkQVlsd0dFZVZVcHdyQUtpNkFobzVMSk1BbndhLWR1Skxic3FwZmMwVXVkSHZNemNVYXQ0OVFRRmZTdkx6ejFhM0p4VUpjbXZkc3lVLTAyYnUxTzRIUFFFNTN4U2s2ZUFoYUNrOXNjMEZZZWRnc0dBLWNPMEQ0Zmh6TU9sNmNCYjZwUGlPaTFjbVhMa1Zzbw?oc=5",
@@ -379,16 +671,16 @@
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 1,
+        "n": 3,
         "polarity_mean": 0.0,
-        "sources": 1,
+        "sources": 3,
         "uncertainty_mean": 0.0
       },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 19,
+      "escalated": 20,
       "events": [],
       "instrument_id": "XNAS:NVDA",
       "label": "NVIDIA",
@@ -533,6 +825,19 @@
       "stories": [
         {
           "day": null,
+          "doc_id": "https://www.nst.com.my/world/region/2026/12/1607547/updated-singapore-charges-megaspeed-financial-crimes",
+          "domain": "www.nst.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-28T02:30:11+00:00",
+          "quality": 1.0,
+          "title": "[UPDATED] Singapore charges Megaspeed with financial crimes",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
           "doc_id": "https://finance.yahoo.com/technology/articles/anthony-scaramucci-says-us-government-213004653.html?.tsrc=rss",
           "domain": "finance.yahoo.com",
           "escalated": true,
@@ -621,27 +926,14 @@
           "quality": 0.8,
           "title": "Prediction: Nvidia\u2019s Next Growth Chapter Could Be Bigger Than Its First AI Boom",
           "uncertainty": 0.8928571428571428
-        },
-        {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUk1HLVN6elNhRWY2SS1PZS00NF95dUowcHJhWVI5NkhsdGMwNDNSb0NybnYxQzBsQzN1aTNQRWI2NFBmTUpYZUdKMnRFLUFLdzZRN1NERV8tLVJDaG0zdVNwWTZQU2hlNmpGcEZnOTFIWllmTFRacFJVQmxUVkZEdVN1YjVLel9xR1ZIR29RTXg1dnZLSDRNel9CNDZLazY5ZjZaRzQ0eU96cXVUdDk3RUcyN3JwT3Ay?oc=5",
-          "domain": "www.fxempire.com",
-          "escalated": true,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-12-28T00:40:39+00:00",
-          "quality": 0.65,
-          "title": "AI Stocks 2027 Outlook: Nvidia, Microsoft and Alphabet Face New Test",
-          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.333,
-        "n": 42,
-        "polarity_mean": 0.071,
-        "sources": 23,
-        "uncertainty_mean": 0.216
+        "n": 43,
+        "polarity_mean": 0.047,
+        "sources": 24,
+        "uncertainty_mean": 0.211
       },
       "upcoming": []
     },
