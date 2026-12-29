@@ -1,29 +1,56 @@
 # Digest 2026-12-29
 
-Generated 2026-12-29 03:43 UTC · slot `all` · 64773 articles in the corpus, 11419 observations, 4583 events in the fact book.
+Generated 2026-12-29 17:18 UTC · slot `all` · 64995 articles in the corpus, 11439 observations, 4583 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- tone: 5 stories from 4 sources, polarity -0.20, peak intensity 0.00, uncertainty 0.00 · 1 escalated
+- tone: 14 stories from 12 sources, polarity -0.14, peak intensity 0.00, uncertainty 0.00 · 2 escalated
+- 2026-12-29 www.varindia.com — Maybank Cyber Breach Affects 1,160 Customers in Singapore, S$227,000 Siphoned Off [q 0.65, tone -1.0] ★
 - 2026-12-28 coincodex.com — Malaysia's Maybank Singapore Cyberattack Hits 1,160 Customers, Triggers S$227K Losses [q 0.65, tone -1.0] ★
-- 2026-12-28 www.klsescreener.com — Maybank, Hektar REIT, SD Guthrie, SkyGate, Datasonic, Dialog, Yong Tai, Nexgram, Techna-X, PLB Engineering, OGX, MN Holdings & LAC Med [q 0.65, tone +0.0]
-- 2026-12-28 www.gizmotimes.com — Maybank Singapore reports S$227,000 in unauthorised transfers after cyber incident [q 0.65, tone +0.0]
-- 2026-12-28 www.klsescreener.com — Maybank Singapore says 1,160 customers affected and RM726,400 lost in unauthorised transfers [q 0.65, tone +0.0]
-- 2026-12-28 mlq.ai — Maybank news [q 0.55, tone +0.0]
-- snapshot: FinBERT headline tone -0.41 (finbert_tone, 2026-12-28)
+- 2026-12-29 www.businesstoday.com.my — PNB Raises Stake In Maybank With 5 Million Share Purchase, Stock Rises 2% [q 0.80, tone +0.0]
+- 2026-12-29 www.businesstimes.com.sg — A three-hour wait at Maybank raises uncomfortable questions about Singapore's banking fortress [q 0.80, tone +0.0]
+- 2026-12-29 www.businesstoday.com.my — Stock Today: Maybank Gains Four Sen In Early Trading [q 0.80, tone +0.0]
+- 2026-12-29 www.thestar.com.my — Trading ideas: SD Guthrie, SP Setia, Tan Chong, Hektar REIT, Nexgram, Maybank, Yong Tai, Skygate, MN, LAC Med, Dialog, Datasonic, PLB, OGX, EGH, Tangerine, Iconic, Techna-X [q 0.80, tone +0.0]
+- 2026-12-29 finance.biggo.com — Maybank Singapore Hacked, Rp3.22 Billion in Customer Funds Stolen [q 0.65, tone +0.0]
+- 2026-12-29 www.tipranks.com — Maybank Securities Reports SPC Global Holdings Stake at 0.063%, Down From 5.74% [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone -0.22 (finbert_tone, 2026-12-29)
 
 ### Tenaga (MYX:5347)
-- quiet: nothing collected for this name in the window
+- tone: 8 stories from 5 sources, polarity +0.62, peak intensity 0.00, uncertainty 0.00 · 2 escalated
+- 2026-12-29 theedgemalaysia.com — Lianson Fleet gets 15-year coal shipping contract from TNB [q 0.80, tone +1.0] ★
+- 2026-12-29 www.businesstoday.com.my — Stock Today: MN Holdings Gains 0.85% After Securing RM77.33 Million TNB Contract [q 0.80, tone +1.0] ★
+- 2026-12-29 theedgemalaysia.com — Brokers Digest: Local Equities - Oil and gas, Tenaga Nasional Bhd, Press Metal Aluminium Holdings Bhd, ITMAX System Bhd [q 0.80, tone +0.0]
+- 2026-12-28 www.thestar.com.my — New AFA ‘mildly’ positive for TNB [q 0.80, tone +0.0]
+- 2026-12-29 www.businesstoday.com.my — LFG Secures 15-Year Coal Shipping Contract From TNB [q 0.80, tone +1.0] [mention]
+- 2026-12-29 www.nst.com.my — Lianson Fleet secures coal transport contract from TNB Fuel Services [q 0.80, tone +1.0] [mention]
+- 2026-12-29 themalaysianreserve.com — Lianson Fleet bags 15-year coal transportation contract from TNB Fuel Services [q 0.80, tone +1.0] [mention]
+- 2026-12-29 www.nst.com.my — MN Holdings bags RM77.33m TNB deal [q 0.80, tone +0.0] [mention]
+- snapshot: FinBERT headline tone 0.37 (finbert_tone, 2026-12-29)
 
 ### Petronas Chemicals (MYX:5183)
-- quiet: nothing collected for this name in the window
+- tone: 4 stories from 4 sources, polarity +0.25, peak intensity 0.00, uncertainty 0.00 · 1 escalated
+- 2026-12-29 tradersunion.com — PETRONAS Chemicals plastic recycling project stalled amid contract dispute [q 0.65, tone +1.0] ★
+- 2026-12-29 themalaysianreserve.com — Petronas Chemicals’ Johor plastics recycling project stalls amid legal dispute – Reuters [q 0.80, tone +0.0]
+- 2026-12-29 www.nst.com.my — Petronas Chemicals' plan for plastics recycling plant stalls, documents show [q 0.80, tone +0.0]
+- 2026-12-29 www.klsescreener.com — Gamuda, PETRONAS Chemicals, Crescendo, Ekovest, Hektar REIT, Nexgram, MUI Properties & Lianson Fleet [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone -0.22 (finbert_tone, 2026-12-29)
 
 ### IHH (MYX:5225)
-- quiet: nothing collected for this name in the window
+- tone: 6 stories from 6 sources, polarity -0.17, peak intensity 0.33, uncertainty 0.00 · 3 escalated
+- 2026-12-29 pressinsider.com — IHH restricts access to four Singapore hospital websites after cyber breach [q 0.65, tone -1.0] ★
+- 2026-12-29 the420.in — IHH Healthcare Restricts Online Access at Four Singapore Hospitals Amid Cyberattack Surge [q 0.65, tone +1.0] ★
+- 2026-12-29 aroundprague.cz — IHH Healthcare Digital Platforms Breach: What It Means for Hospital Patients [q 0.65, tone -1.0] ★
+- 2026-12-29 www.straitstimes.com — IHH sites breached: Websites of Mount Elizabeth and sister hospitals taken offline as precaution [q 0.80, tone +0.0]
+- 2026-12-29 www.tipranks.com — EPF Board Acquires 50,000 IHH Healthcare Shares on Dec. 23, 2026; Direct Interest Stands at 12.272% [q 0.65, tone +0.0]
+- 2026-12-29 malaysia.news.yahoo.com — IHH Healthcare restricts access to four Singapore hospital websites as cybersecurity precaution [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone -0.35 (finbert_tone, 2026-12-29)
 
 ### Press Metal (MYX:8869)
-- quiet: nothing collected for this name in the window
+- tone: 2 stories from 2 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-29 theedgemalaysia.com — Brokers Digest: Local Equities - Oil and gas, Tenaga Nasional Bhd, Press Metal Aluminium Holdings Bhd, ITMAX System Bhd [q 0.80, tone +0.0]
+- 2026-12-29 www.businesstoday.com.my — Stock Picks: SP Setia And Press Metal [q 0.80, tone +0.0]
+- snapshot: FinBERT headline tone 0.06 (finbert_tone, 2026-12-29)
 
 ### Genting (MYX:3182)
 - quiet: nothing collected for this name in the window
@@ -95,6 +122,16 @@ Generated 2026-12-29 03:43 UTC · slot `all` · 64773 articles in the corpus, 11
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 17:17 | finbert_tone | ok | 16 | 0 | 0 | facts 15; scored 59 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
+| 17:17 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 17:17 | twse_openapi | ok | 8 | 0 | 0 | facts 5;  |
+| 17:17 | jin10_flash | degraded | 18 | 18 | 17 | facts 0; window not covered back to 2026-12-29 03:42Z; the oldest item read is 2 |
+| 17:17 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 17:17 | nst_business | degraded | 140 | 129 | 117 | page 2 starts 3.6h before page 1 ends (2026-12-29 05:48Z under 2026-12-29 09:23Z |
+| 17:17 | fmt_business | ok | 41 | 41 | 41 |  |
+| 17:17 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Tenaga, Petronas Chemicals, IHH, Press Metal, Genting, Maybank |
+| 17:17 | google_news | ok | 55 | 53 | 47 | named the company: 29 of 53 (lowest: Genting 0/2, Tenaga 8/16, Maybank 9/17) |
+| 17:17 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 | 03:42 | finbert_tone | ok | 12 | 0 | 0 | facts 12; scored 227 titles with Xenova/finbert@8f269abebfdd onnx/model_quantize |
 | 03:42 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
 | 03:42 | jin10_flash | degraded | 17 | 17 | 15 | facts 0; window not covered back to 2026-12-28 22:54Z; the oldest item read is 2 |

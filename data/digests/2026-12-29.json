@@ -1,6 +1,96 @@
 {
   "collection": [
     {
+      "at": "2026-12-29T17:17:53.562376+00:00",
+      "detail": "facts 15; scored 59 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 16,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-29T17:17:52.240509+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-29T17:17:52.238557+00:00",
+      "detail": "facts 5; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-29T17:17:47.109614+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-29 03:42Z; the oldest item read is 2026-12-29 16:37Z, so 12.9h of the window was never served",
+      "fetched": 18,
+      "kept": 18,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 17
+    },
+    {
+      "at": "2026-12-29T17:17:45.813573+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-29T17:17:43.198240+00:00",
+      "detail": "page 2 starts 3.6h before page 1 ends (2026-12-29 05:48Z under 2026-12-29 09:23Z): the items between were served by neither",
+      "fetched": 140,
+      "kept": 129,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 117
+    },
+    {
+      "at": "2026-12-29T17:17:38.223941+00:00",
+      "detail": "",
+      "fetched": 41,
+      "kept": 41,
+      "source": "fmt_business",
+      "status": "ok",
+      "stored": 41
+    },
+    {
+      "at": "2026-12-29T17:17:37.476973+00:00",
+      "detail": "read but empty: Tenaga, Petronas Chemicals, IHH, Press Metal, Genting, Maybank",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-29T17:17:36.705113+00:00",
+      "detail": "named the company: 29 of 53 (lowest: Genting 0/2, Tenaga 8/16, Maybank 9/17)",
+      "fetched": 55,
+      "kept": 53,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 47
+    },
+    {
+      "at": "2026-12-29T17:17:33.967625+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: Press Metal, Genting, Maybank",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    },
+    {
       "at": "2026-12-29T03:42:34.363359+00:00",
       "detail": "facts 12; scored 227 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 12,
@@ -83,18 +173,18 @@
     }
   ],
   "counts": {
-    "articles": 64773,
+    "articles": 64995,
     "documents": 0,
-    "escalated": 8407,
+    "escalated": 8414,
     "events": 4583,
     "failed_sweeps": 121,
-    "linked": 30173,
-    "observations": 11419,
+    "linked": 30204,
+    "observations": 11439,
     "series": 31,
-    "sweeps": 2619
+    "sweeps": 2629
   },
   "day": "2026-12-29",
-  "generated_at": "2026-12-29 03:43 UTC",
+  "generated_at": "2026-12-29 17:18 UTC",
   "macro": [
     {
       "change": "-0.02",
@@ -228,21 +318,34 @@
   "names": [
     {
       "earnings": [],
-      "escalated": 1,
+      "escalated": 2,
       "events": [],
       "instrument_id": "MYX:1155",
       "label": "Maybank",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-28",
+          "known_at": "2026-12-29",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-28",
+          "period_end": "2026-12-29",
           "source": "finbert_tone",
-          "value": "-0.41"
+          "value": "-0.22"
         }
       ],
       "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdXRkQ19wa05nRnR3RjRpbXNncGxmTjNXc281NkplSTMwVGlfc05RUmIwZFFwZTV0QU9aWE5rWDBiWjBUR1NsQUVJeGc3d2kyMGE3ZzFqS1RIVkx4ek9iWkhHLVQzQUdLekJKckxiamd2OVFMbS01QzZMai1EaWxfc2xkT1d2Y09PTTFWZjM4Y1QwVVprcjdnMXJUV0VnRHNvTWtJdFdST01zcUxodThr?oc=5",
+          "domain": "www.varindia.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-29T10:23:07+00:00",
+          "quality": 0.65,
+          "title": "Maybank Cyber Breach Affects 1,160 Customers in Singapore, S$227,000 Siphoned Off",
+          "uncertainty": 0.0
+        },
         {
           "day": null,
           "doc_id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNekI0MHFfbUVHalhZN3dlRG5xVnN5dk9IWEtMdm5zMVF0clBicklnaWkzcVZORVgtcFhqSW5HYkRLekkzQkR1bEE1M0F1M1dFM01EOVUwWTltVUQya1pKNmxieGNfNXd1RVl6R05rX2FlckZSQmlUdjBQdElGNklGWEpCTUtoQ005TF9ITTFVNlh6c0gxYmdFRGJ4TktuUG16aDlka3Q3eGx1WjFSYUE4NVEtUUhsTlkwWHc?oc=5",
@@ -258,61 +361,297 @@
         },
         {
           "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSno1NDFVY29vY1l2TFR1X1VPLWxsdE5TbFhoTXcwTDlhQVZELUZPdFBKWGR0VFlsYUhaNFhTSjdhb0V1ZWMtckR0OHhqOHFrU0dHd1lvaC1vbDZpSGZDdnBqQllWN3pSNmo4MDR3aGg2NWxPX19MLVFZNmRiQmxDbFBpdW1zMVZ2d1NaR0JwQV9kWVFOTEl6NW9RMHFaMVE1b2QwOFk0ZEFLS2JNRGJKa09JV0VXYVI2WEVRVW1fTDlUVkd4dHZfdHRabFFuZncwOEM1M0tJOFdfYzZRVm1PS3Z3NXpPcWlONEtDRV9OMjhnSkVGWjY5d3VLbEc3MzlI?oc=5",
-          "domain": "www.klsescreener.com",
+          "doc_id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONUw0bzE0eGZ0ajNSX0l4UXFjOTdnN0doWjAwZWxoa1RZcHVGdmJnNUdub0dYWGd3alFCSm5ER2ZVR1Y3UVpCWERqbVF5OFFLZGtab3Z4VzFoSXl2ZldvcW5DX2V0d0RYaG1PakMyRTRPbXFwX1RzZ0t1RU15NDZxelNIekZYVzJiVUdRNlQwZWY2Y0F5SnNYVTl5eTN0ZnQxU2R2ZFpvZHp2ZDVrMk8tZU5JYlR5aWs?oc=5",
+          "domain": "www.businesstoday.com.my",
           "escalated": false,
           "intensity": 0.0,
           "kind": "",
           "polarity": 0.0,
-          "published_at": "2026-12-28T14:39:04+00:00",
-          "quality": 0.65,
-          "title": "Maybank, Hektar REIT, SD Guthrie, SkyGate, Datasonic, Dialog, Yong Tai, Nexgram, Techna-X, PLB Engineering, OGX, MN Holdings & LAC Med",
+          "published_at": "2026-12-29T09:24:12+00:00",
+          "quality": 0.8,
+          "title": "PNB Raises Stake In Maybank With 5 Million Share Purchase, Stock Rises 2%",
           "uncertainty": 0.0
         },
         {
           "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUU0tLXNzdkdWcEU5SXA3OXFUNnpvcl9UeEhhanZEYUdsbmgtNUU0Y0E1emVRcjItbXRHVU5pbmxvYmh5U29YY2U0eEJ2OVBYLTRjdURuSmwxcDhyWnVRNkdSTlN4TTVRcGNqdy1OdlpOcExfaWFRTWNUQ1hCYmpiRmpRWXNmcWVtOEVtUWdTTFpTLXplQWJYUWtjRllZNG41aDlKSVFQQXgzUUE?oc=5",
-          "domain": "www.gizmotimes.com",
+          "doc_id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMUQtTE4zZ05FYmpyUW5PYXROSlFpeUR6MS16ZnBVS1BCU2lDSHdETncxNEtTTFZYdGZkODBVdmYzRjB6aWhMS2lWQ2VTV0x4eVZXbDlfckhULUpleUJ5Q2liU1JGay1xbkFEUFBaRFAxa1pkQmRwR0F6ZXRFXzE3UFprLUVCUkl0LVl2bTVYWWJCNVFBckpXS0pZRVlKYlhzZFlkS21RcS0ycnh4OXk2TE91ZlRFZk9KVzdNUHBXeXl4ZFpZbjdqMm43NWQxTmFmY29Rcw?oc=5",
+          "domain": "www.businesstimes.com.sg",
           "escalated": false,
           "intensity": 0.0,
           "kind": "",
           "polarity": 0.0,
-          "published_at": "2026-12-28T14:30:54+00:00",
-          "quality": 0.65,
-          "title": "Maybank Singapore reports S$227,000 in unauthorised transfers after cyber incident",
+          "published_at": "2026-12-29T09:00:00+00:00",
+          "quality": 0.8,
+          "title": "A three-hour wait at Maybank raises uncomfortable questions about Singapore's banking fortress",
           "uncertainty": 0.0
         },
         {
           "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZVJRWTBqOUhIa0pjZXVybUdvVF9vdTFqYWFrMmMzdjZTSDdBM0hKelhxblNvVzljY1JiVXVmQ0dTUkEwTmVsekZTYTVudWhhY2JaOXBVZGNfY2VLRDhpZ09ROVQ0MjlESGNaMVROakhqSVBVNWlJaXRzeEFNekJLbWUwc2JsVXNNdGtIX1NsUmtHOHBTVVJEaEdwWlVpdUpmR212R2hvV25kckRmWVNnNG9ia0pXeldDanFwUG14NVRHeGZfN0JqYkRMTm5CZ19aSm1qWm9sTUVtUQ?oc=5",
-          "domain": "www.klsescreener.com",
+          "doc_id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNk9UZWVvc0RFSTB1ZExfQzEtbmhGaXg3NnRuS21BZzIzd2hYYk82ajVVYkZCS0dDbFdKbExRWkFrSE5XaE5GNjl5dG9SVFNIOGtnaEtaaDBpZ2NqZS0zTGJBQ0hGTklDVnRhbk5OU1o0M1MycC1vZE1yN0hGdHY3QkE2YzNKaF9RSk9sazAzWS05YmtpbEExNW1TcjU?oc=5",
+          "domain": "www.businesstoday.com.my",
           "escalated": false,
           "intensity": 0.0,
           "kind": "",
           "polarity": 0.0,
-          "published_at": "2026-12-28T12:42:24+00:00",
-          "quality": 0.65,
-          "title": "Maybank Singapore says 1,160 customers affected and RM726,400 lost in unauthorised transfers",
+          "published_at": "2026-12-29T02:58:30+00:00",
+          "quality": 0.8,
+          "title": "Stock Today: Maybank Gains Four Sen In Early Trading",
           "uncertainty": 0.0
         },
         {
           "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ZSzNVX0F5SURaQ2l2ZHBJM2lNWW9BLXY1MDdZMkczV3I4eTRUYzNXT3Q0UDQzam5nVHpwYWM2c2szR1FneGNN?oc=5",
-          "domain": "mlq.ai",
+          "doc_id": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOekhlMWlFQkc1OUdrMmlUcWd6bnVaMEkyRGluNW1lUTBNV3RTNXdVNGRWME0zZWZCbGNWbWpwa2RlcjNKdUVZSkozMHZSbDdXQ2FrWm5CTno1MVl2WFdEUnFmMXdyNjdsZU9CSjhEXzFkd2Z3dHVjSGFoVEF0MWwzekNyVkVIN3FWRmFkemVxU1B0ZlFZdzRPci1jYmNJLTFkNGtGTjhuUDR4SEIydl95cjcxbWNmVW43eDM0czZBMjBVRE1ETEpnZnR6VFB6UTkwQWtGU3JXSHhJWDRtZEEwZzAtZGRRalo4TlhHTUs5RTlPSjRrTnQ2NkVpMFpIcXZLTGtlcW13SjRVUGpyOGJpMDRJeDBSQm03RHFaeS11QlNFWGgyUVJ5amtKX3pkUUE5MGw5UVpxdEo0UXM?oc=5",
+          "domain": "www.thestar.com.my",
           "escalated": false,
           "intensity": 0.0,
           "kind": "",
           "polarity": 0.0,
-          "published_at": "2026-12-28T12:43:35+00:00",
-          "quality": 0.55,
-          "title": "Maybank news",
+          "published_at": "2026-12-29T00:14:00+00:00",
+          "quality": 0.8,
+          "title": "Trading ideas: SD Guthrie, SP Setia, Tan Chong, Hektar REIT, Nexgram, Maybank, Yong Tai, Skygate, MN, LAC Med, Dialog, Datasonic, PLB, OGX, EGH, Tangerine, Iconic, Techna-X",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fSnJrWlc0T1FickRQbE54ZGhQWHFjY3ZyZ1BiMnQ4VDl2aDFCTEVEU0RJMzNmYUF0R3FOV2VHVkdZQTcwR0xndHgyQ2k2bC1ROVoxZ2tCSGRHZGtGWmt1RldtOE1hTC1mSlZ0TmdzS1pNMjQtanc?oc=5",
+          "domain": "finance.biggo.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-29T06:55:00+00:00",
+          "quality": 0.65,
+          "title": "Maybank Singapore Hacked, Rp3.22 Billion in Customer Funds Stolen",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY09kbTgtN0ZaSTFmYzA3M2UtRDc2RkJXSWxlOUpFMllKaWFTTHJkVUF6aU1tczF6b2VUdTNjM1JTU0h3N1JvZEQ0U3lmZzRlcG1lOUNYZ3BBMUZ5NzZZYWtrVlVLWmIxdTgtTWdodlVMMEs5X3hDbGNJQ1R3WGpPQmJrTEdCbjJYemg5cWJRa0Z5cG9JaWx3NHVrNk9TdXE5b3NGa3FLeXVub1Nsel9iby1vSThDclVhc0wtV1MtQUg5eEJ2dF9Z?oc=5",
+          "domain": "www.tipranks.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-29T03:03:08+00:00",
+          "quality": 0.65,
+          "title": "Maybank Securities Reports SPC Global Holdings Stake at 0.063%, Down From 5.74%",
           "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 5,
-        "polarity_mean": -0.2,
+        "n": 14,
+        "polarity_mean": -0.143,
+        "sources": 12,
+        "uncertainty_mean": 0.0
+      },
+      "upcoming": []
+    },
+    {
+      "earnings": [],
+      "escalated": 2,
+      "events": [],
+      "instrument_id": "MYX:5347",
+      "label": "Tenaga",
+      "snapshot": [
+        {
+          "concept": "finbert_sentiment",
+          "known_at": "2026-12-29",
+          "label": "FinBERT headline tone",
+          "period_end": "2026-12-29",
+          "source": "finbert_tone",
+          "value": "0.37"
+        }
+      ],
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tblBMMEVpMWY0WlREektyRDhucEhFWWJqaFpTMFhwdkZwYUxYZmd2ZlpTT0QwOHlTNExqb3c3aFBPcmtZQXhfWVc4aExkOXdF?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-29T13:13:08+00:00",
+          "quality": 0.8,
+          "title": "Lianson Fleet gets 15-year coal shipping contract from TNB",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNXg3eGhuTjlybUI2NVg5SXVUTEJ5ZzVTdElBeEdHZlU0TG45Q0lhai1rTXhCNjhabHRGTG5zNVd0WlplcE9RTHZnVklaNzJ3M1lyMHpyV096eUxpeklXZEFWTjRFek13SUZob0ZnSWlXb3NmNF81RXI0VlVabVR4RmVfdXEyeUw0ZUlwbk1hcThTQnVOVzREcFFZSVVaMmZQcl95OUh4YTNpOTg1SU9GOHNxd2ZWU1Y2VWQxVXhCc2Y?oc=5",
+          "domain": "www.businesstoday.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-29T04:24:19+00:00",
+          "quality": 0.8,
+          "title": "Stock Today: MN Holdings Gains 0.85% After Securing RM77.33 Million TNB Contract",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4MGh6cTRKenNiRG9yU2tOVHltZ21RUHE0MGZuNHMxVFcxSnhMYktsVkJXaHhpTHdjU19QbU1CcVhZVUJLaU5WbkZEQlhEOC04?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-29T06:30:00+00:00",
+          "quality": 0.8,
+          "title": "Brokers Digest: Local Equities - Oil and gas, Tenaga Nasional Bhd, Press Metal Aluminium Holdings Bhd, ITMAX System Bhd",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONHc5VXVkazV2am9IZkpGalA5emNwVGZnYkVqaEdtQUh3Z3A3bkU2cC1Wb3NIeGxreC1JYTZDVmhlREVBNXdWeTJickN0OHVqd0MtU0hVQW80dDZxazBMQWlKXzU5Wjg0RW44ekxkS1dPZDFnYU1qU1hTOVRTcjAtRXhrRDh2SWVkRjJ5d3dhd192dUxHaVNF?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-28T23:42:42+00:00",
+          "quality": 0.8,
+          "title": "New AFA \u2018mildly\u2019 positive for TNB",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZk12R0hvVm5TY2pra2tVUUYxUzZHT2Eya29TNDZoUFh1V0llZVpISkZuV1BQTEJNREJfMnNDbUptN29GLWdFa29pbmVHc1BGbVdOVEZFcWpQZFgwQk1qeWhZNGtSOC1ISHhzQlRITGFGbnhyNzVXeFBOcG4wWVpvQTdBYzA1QXhZd29tNGJzRGhCZ0lQZ3JCcXc1dGY?oc=5",
+          "domain": "www.businesstoday.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 1.0,
+          "published_at": "2026-12-29T14:22:54+00:00",
+          "quality": 0.8,
+          "title": "LFG Secures 15-Year Coal Shipping Contract From TNB",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMFlWaHlWTTZLdlRrVmljMVRSa19LbUstaG5aRHA3LUlMa0FzVWJkeVAwbmotNk5OOG1IaG5fVzdNM2M0ZlNHc1RaNDF5SnJ1NVVKREd1WGV4U1p6d19ZTEhVbzJYajlKVkN1QjA2SUtQZmpVWlp4T3ZGMXZ5N2NHUVo5Y2MyVEZfM2U1TXFxcmVvWlU1NHc3OWRrZ3Zqa2xwMWlYZ3Ixd3c5MFFfakNzdUxnal9WN1R3S1BZQmR30gHDAUFVX3lxTFBsY1ZYZVNKbThobFB5OTVYb282b3ZMMVI3N2dqQ21EeUtnRFY5Ul9ERTNQSE9TSGZNYlMtNUhRbElzTGpBSDVxVjhzS1FZdy1zdXhSblNyWEFvQzk3eW1yQmUwN0IwQi1GM3IwX3RLNXFCT2RoVkJjaFVTZ0tZNmc2bm1tOEhCbGZ6SlJnZHd6Nl9waTdRNEhHX2RLUm51NDM2QWdzQ2VzZUE2VFJNM2s1WUVrOW9FVFpBT3RaVWJ2OFFzYw?oc=5",
+          "domain": "www.nst.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 1.0,
+          "published_at": "2026-12-29T12:54:12+00:00",
+          "quality": 0.8,
+          "title": "Lianson Fleet secures coal transport contract from TNB Fuel Services",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbEo4UDlFX3Y4NkFpWDI0UWZ1ZzFCcjlyZ0pHenphWkJvRDN1c2dmMUdWMVpSbEhPLU9xdzRFMXdDLWluOG8zN2pTMkxzX09XeVZFWnBXcVlHRkdzdlR6cVBrXzBLbDYzSEtvWEM3Vk9hYjRTY1RDVzduOXlWZVo0c3ZzaDh0Yk9pSk01THYyTk5WY0VIVk03cVREdzltOHBDN2Z2MVlrdGxxSDNEZEJtbWk0bTBRQ0ROelpFOTQyMA?oc=5",
+          "domain": "themalaysianreserve.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 1.0,
+          "published_at": "2026-12-29T12:01:10+00:00",
+          "quality": 0.8,
+          "title": "Lianson Fleet bags 15-year coal transportation contract from TNB Fuel Services",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOakttREt3UlFwZXVyMkdRdURrbWwtZGQ1cy1QbVBYVkEyMDFEMlVlRTZ1bFM1VE5XalFXU0ZHSjlKNlVBU051VnczN0x6QzdneTNGU2RhU3BqNGQ0TVNhQzZObnQyaGtNc3R6Y0RoSzBlRHFMWGZuQkh5MXRlMUdSZmxNbk9YT3pVYWtMUjRHZldIajdqd2fSAZsBQVVfeXFMTUhTMXI5ci1VNC1FSHFxZTRIQTI2OFVsSTJud0h1cURBTmVleWdwdVg4c0dxQmhvVGtYbUswaklGaEhCTGc3U2hnNHJjMWlPU1U2Q2prUVplZ29rbFk4SXdLbzJBMnVNUm53VU04NFJoYzB5WTZuYk94MldzUkEwc2cxUEhPOEF0T3BqVXp4dTY4WnFVdklDMTNSa0U?oc=5",
+          "domain": "www.nst.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 0.0,
+          "published_at": "2026-12-29T10:30:13+00:00",
+          "quality": 0.8,
+          "title": "MN Holdings bags RM77.33m TNB deal",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 8,
+        "polarity_mean": 0.625,
+        "sources": 5,
+        "uncertainty_mean": 0.0
+      },
+      "upcoming": []
+    },
+    {
+      "earnings": [],
+      "escalated": 1,
+      "events": [],
+      "instrument_id": "MYX:5183",
+      "label": "Petronas Chemicals",
+      "snapshot": [
+        {
+          "concept": "finbert_sentiment",
+          "known_at": "2026-12-29",
+          "label": "FinBERT headline tone",
+          "period_end": "2026-12-29",
+          "source": "finbert_tone",
+          "value": "-0.22"
+        }
+      ],
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbVA3cXJfV3ZlWlVWMmgtODZJMkdXa2NZalZVLVg4SmRKcGthVmhwaDFDSV93U3VORUszVEcyRlZJUklLaFliNDRKd3Qta0p4aXloN29ZTHdxYnhtMFJWLWgzMTRfREdSMGhMMkFjcUhvclFjV3lzbW03M1JNbzlGLXV4b0dWZEFTZ1dJNHFhMUhxNnM2UEhXTFp1MlRoYTlTVFNGTFZoakhnRkE?oc=5",
+          "domain": "tradersunion.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-29T09:55:47+00:00",
+          "quality": 0.65,
+          "title": "PETRONAS Chemicals plastic recycling project stalled amid contract dispute",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX0tKblBmV2d0bktZaVZMMTB0QkpFUkFLbmkzZ0hlRUNXLTlEcGw4WWpIQmdaTVJJTkVfcjNxd2FfSWZLMkgybmNvU0lVTHJhTnpmeU1yUVJUWU9JQmkzV3g2emxlczNJaXM3ZWRWSmRScXZLNXo2UTNHTTZQbFotRjd6UE96YnU0Y2xfbG5lRXBWRjNNSlY1emtCRUZLOElBbDJGOF9rbzBOOVh6Z2djZHNESUVuUVRaanRJYUVxTllmOElaQXo4Qw?oc=5",
+          "domain": "themalaysianreserve.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-29T10:33:22+00:00",
+          "quality": 0.8,
+          "title": "Petronas Chemicals\u2019 Johor plastics recycling project stalls amid legal dispute \u2013 Reuters",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcDZZLTZrY0tVMER6dXlZdUxqelczVGxLeC0zdnF6UTdxbFlLRmJzMzlEX294RHVTeURBMHYtRTdTU2pJbHQxLThxSkdQZWItenRfNmpwcHAtMUczaHRDcTFjUVpzU1hkSElSRHZHV1VlVTB1ZkNuRHVfQ3MzdE5idUFOZ1BFX2FQdklONmo5VjVxOEtOMXNLanA5TVhBbnFXZG5ZOXBRZGMyNUpJcTBBOXJaYXBjU2F5N1dkY25DS21rYWxsZlHSAbgBQVVfeXFMT3hFMllVa0ExbE9jTUFkdVR2QnAzTnBPWkJmOFdMMmtEVGJMamNxZnd2N1cyc2hXQXNSVWpwSEhvWXhURm5uYVRPdEs1NHItcjh5UEc4emFTM3M0WUlVTktsa0ZTU1pOcUtlLUgwcm1mdGs2VDFJSnNxTVFJYzNGeERPdFNSUEItd2VqZ1RzZzNOMUNKSHBvakpsQ1RwdnZXLVVmck9jc3dEemZpREtoOElCM29DeFpwMA?oc=5",
+          "domain": "www.nst.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-29T10:12:06+00:00",
+          "quality": 0.8,
+          "title": "Petronas Chemicals' plan for plastics recycling plant stalls, documents show",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObHRDRnRybVNKNy13QTVVVlplUE5MR1N2TW5TSk50N3BUTVk1dGExbW12VlM4M3ZJSUh6M0VSdzgtVGVkZzdVQ3JPb010aHBhdFRJd0phQncxNHBZT0JaSW1kZndTYlFhUHZkZ2o0Z0Y0N2o1b3VWeFVHN3VvS1F4bWJWQzRwX3hqc0hySWhvUkFFbXdjOS1xNFFudHFZYVF6RmdIY1NmSjZJd0QwTXR1NTJBM2tRenRmYnRRUVhXZXByZVNRQ0dNR0Z0SUVQT0M5WndxVzJwM2o0dw?oc=5",
+          "domain": "www.klsescreener.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-29T14:22:56+00:00",
+          "quality": 0.65,
+          "title": "Gamuda, PETRONAS Chemicals, Crescendo, Ekovest, Hektar REIT, Nexgram, MUI Properties & Lianson Fleet",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 4,
+        "polarity_mean": 0.25,
         "sources": 4,
         "uncertainty_mean": 0.0
       },
@@ -320,62 +659,107 @@
     },
     {
       "earnings": [],
-      "escalated": 0,
-      "events": [],
-      "instrument_id": "MYX:5347",
-      "label": "Tenaga",
-      "snapshot": [
-        {
-          "concept": "finbert_sentiment",
-          "known_at": "2026-12-28",
-          "label": "FinBERT headline tone",
-          "period_end": "2026-12-28",
-          "source": "finbert_tone",
-          "value": "0.41"
-        }
-      ],
-      "stories": [],
-      "tone": {},
-      "upcoming": []
-    },
-    {
-      "earnings": [],
-      "escalated": 0,
-      "events": [],
-      "instrument_id": "MYX:5183",
-      "label": "Petronas Chemicals",
-      "snapshot": [
-        {
-          "concept": "finbert_sentiment",
-          "known_at": "2026-12-26",
-          "label": "FinBERT headline tone",
-          "period_end": "2026-12-25",
-          "source": "finbert_tone",
-          "value": "0.04"
-        }
-      ],
-      "stories": [],
-      "tone": {},
-      "upcoming": []
-    },
-    {
-      "earnings": [],
-      "escalated": 0,
+      "escalated": 3,
       "events": [],
       "instrument_id": "MYX:5225",
       "label": "IHH",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-25",
+          "known_at": "2026-12-29",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-24",
+          "period_end": "2026-12-29",
           "source": "finbert_tone",
-          "value": "0.21"
+          "value": "-0.35"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaEpyNnVVRmZKTEg3ZFlzNmJsRHd1R2JtMmFXYUNQRW1YbGlVdVd1Ry1fT3Q5a0lGTDdTREJZRm10dUhFcU5NbExXSl9XZWJPRWxkUm44QlhlRTVKR2EteUlUS0tOLUE0eF83c1ZuZ1FKcnR2QnpOSG5WLWEwTkFvc05KUVRUTXlJNnRYdk9HTQ?oc=5",
+          "domain": "pressinsider.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-29T13:40:00+00:00",
+          "quality": 0.65,
+          "title": "IHH restricts access to four Singapore hospital websites after cyber breach",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU1FORUp6aGdtazNlWGlFUXREam1DY2t5eTB2bDBOdU9nM1gwYnFyQi1tY0RTemItOVR0NzIxOHFkQlMwdUdGRG5md3hPLXRzb05rcWpxSVhqQ2RIcmpMUExfVkp3TmVFQlNVYzBsamxiRFl5RE5OSWNwejFSLVc3bVNTb252QlU3RFZNbGpfc1h6dk9rcWdGeTczS2VZTWEydWYxQkR0a0FvUWxL?oc=5",
+          "domain": "the420.in",
+          "escalated": true,
+          "intensity": 0.3333333333333333,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-29T11:41:37+00:00",
+          "quality": 0.65,
+          "title": "IHH Healthcare Restricts Online Access at Four Singapore Hospitals Amid Cyberattack Surge",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbFVMaGlEY3V0MzcxbHpvVmZIWUZtcXRmeTJicDBGRlAtNTJzaWI5akY4SEpIeHRhVG5EMkxDOTR5MjFoRG8wYk5zeVhITGttaDF3eXVOYWczcWpXYlNpMUU2ZkltY0JaUXg4QS0zbTFqQkx1bTRSeGY2YjE1WU1JQ1dFeGRBZldlemFCTmUwU2dFZVZXdUlrajJBYlZsZU02T3M3dEhUeTEtdEV1dUloVjNLSUJqdFBKYkE?oc=5",
+          "domain": "aroundprague.cz",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-29T08:03:26+00:00",
+          "quality": 0.65,
+          "title": "IHH Healthcare Digital Platforms Breach: What It Means for Hospital Patients",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQY0g1eko3bEROQ0M5Q3cwSFBKUzJtNDN0OERiNWRzdmJtYmg2Nm9ja0o5aC1lb1ZVamZWbWN4SWRvdm9OZkZJdnpjSkQ5bWNIck5oNVBsZ2psdGVPdnB0SEZtbzNycGpOUDlobzE2M0puZTZOMF9zMlZzUUliaUwyV2U4VmNoTkZ4UUpYZ2FVT2JEVVhrbVpacnNxQ3JyT1NoSWdtNWVpLWxvaUxYOXFhMHBKN2QwWWFYRUVHaWVZYWNwQzhOWk1ia1ZzNnZlMmlSVENZNzdR?oc=5",
+          "domain": "www.straitstimes.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-29T05:06:00+00:00",
+          "quality": 0.8,
+          "title": "IHH sites breached: Websites of Mount Elizabeth and sister hospitals taken offline as precaution",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSjBIaFFfNUoxalhhZEc1UXhMbURPUWxCOW5HUnNZZWotaVBIWlNEOVljZk9ZVVZDdmsyMENqekFXcXJVaUNOUTlTWDhLdDBJTFhqV2ZiaEFlRDBaSnUyWnhTRU1WUW10c0xZbkotX1RjekNDbGhQU1N5Nk55WHFmMER2X3c2VGxVUVR3YVFCeTVXZ0pjUWdSdE5TZjA3bzBYRi1mSVlVY09DMWZ0SnpnaWt6ZkdzeFdCMUxfc213bmhUSng5ZGotVzZrOGZGX0ZPZ1pLQklJMHhuUUZ2Uko0?oc=5",
+          "domain": "www.tipranks.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-29T11:48:42+00:00",
+          "quality": 0.65,
+          "title": "EPF Board Acquires 50,000 IHH Healthcare Shares on Dec. 23, 2026; Direct Interest Stands at 12.272%",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYjNUQjY0d1Fsc1FRdzZySFVEeHREc2F3WHZZX2hiRmQyUThielBMTEFXY0ZHYkFNRFI2NDBQRF9fcmJhbFI4a0xMaElVYmdUSWVnSFR6ZTNCYmw2cElWS21SNkFrSFJFSzlSQm1Tai1rZ093eVp6WWQtN3JQMFdUNll5SHpSOWF3c2ZZ?oc=5",
+          "domain": "malaysia.news.yahoo.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-29T06:19:00+00:00",
+          "quality": 0.65,
+          "title": "IHH Healthcare restricts access to four Singapore hospital websites as cybersecurity precaution",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.333,
+        "n": 6,
+        "polarity_mean": -0.167,
+        "sources": 6,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -387,15 +771,48 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-25",
+          "known_at": "2026-12-29",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-24",
+          "period_end": "2026-12-29",
           "source": "finbert_tone",
-          "value": "0.65"
+          "value": "0.06"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4MGh6cTRKenNiRG9yU2tOVHltZ21RUHE0MGZuNHMxVFcxSnhMYktsVkJXaHhpTHdjU19QbU1CcVhZVUJLaU5WbkZEQlhEOC04?oc=5",
+          "domain": "theedgemalaysia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-29T06:30:00+00:00",
+          "quality": 0.8,
+          "title": "Brokers Digest: Local Equities - Oil and gas, Tenaga Nasional Bhd, Press Metal Aluminium Holdings Bhd, ITMAX System Bhd",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSEgzVHZEZ0NySHV3Y1ZISFlmdVhBdkViQmVkYXJJQTdYLVZDNXAtVk02RnhLVnJWZ0N6b0FwYzk2a2RzVjlTanpzemFBRWl3M0FsOXZiMFVIVVdFak9LWTNNRzhaQU5XUF8yLUJwd3ZONWxBd0JaWDBCOFEtaTZsb3JEUG44dUZN?oc=5",
+          "domain": "www.businesstoday.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-29T00:28:51+00:00",
+          "quality": 0.8,
+          "title": "Stock Picks: SP Setia And Press Metal",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 2,
+        "polarity_mean": 0.0,
+        "sources": 2,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -407,11 +824,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-28",
+          "known_at": "2026-12-29",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-28",
           "source": "finbert_tone",
-          "value": "-0.46"
+          "value": "-0.38"
         }
       ],
       "stories": [],
