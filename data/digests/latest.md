@@ -1,35 +1,50 @@
 # Digest 2026-12-30
 
-Generated 2026-12-30 01:54 UTC · slot `all` · 65357 articles in the corpus, 11504 observations, 4587 events in the fact book.
+Generated 2026-12-30 17:03 UTC · slot `all` · 65588 articles in the corpus, 11524 observations, 4587 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- quiet: nothing collected for this name in the window
+- tone: 7 stories from 6 sources, polarity -0.14, peak intensity 0.00, uncertainty 0.00 · 1 escalated
+- 2026-12-30 finance.biggo.com — Singapore Banks Pledge Compensation for Cyber Breach Losses as Maybank Reimburses S$227,000 [q 0.65, tone -1.0] ★
+- 2026-12-30 www.nst.com.my — Maybank Singapore cyber incident due to authentication weaknesses [q 1.00, tone +0.0]
+- 2026-12-30 www.reuters.com — Maybank Singapore cyberattack caused by authentication flaws, central bank says [q 0.80, tone +0.0]
+- 2026-12-30 tradersunion.com — Maybank Islamic combines financing and digital trade to expand the halal market [q 0.65, tone +0.0]
+- 2026-12-30 www.marketscreener.com — Malayan Banking: Customers Can Continue To Bank With Confidence As Banking Industry Reaffirms Safety of Customers' Savings and Continued Access to Banking and Payment Services [q 0.65, tone +0.0]
+- 2026-12-30 finance.biggo.com — Singapore Hit by Wave of Cyberattacks: Maybank, Singapore Pools, NHG Health Among Latest Victims [q 0.65, tone +0.0]
+- 2026-12-29 journalarta.com — Maybank cyber incident: S$227,000 transferred [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone 0.04 (finbert_tone, 2026-12-30)
 
 ### Tenaga (MYX:5347)
-- tone: 4 stories from 4 sources, polarity +1.00, peak intensity 0.00, uncertainty 0.00 · 1 escalated
+- tone: 5 stories from 5 sources, polarity +1.00, peak intensity 0.00, uncertainty 0.00 · 1 escalated
 - 2026-12-29 theedgemalaysia.com — Lianson Fleet gets 15-year coal shipping contract from TNB [q 0.80, tone +1.0] ★
+- 2026-12-29 www.thestar.com.my — Lianson Fleet wins 15-year TNB contract [q 0.80, tone +1.0] [mention]
 - 2026-12-29 www.businesstoday.com.my — LFG Secures 15-Year Coal Shipping Contract From TNB [q 0.80, tone +1.0] [mention]
 - 2026-12-29 www.nst.com.my — Lianson Fleet secures coal transport contract from TNB Fuel Services [q 0.80, tone +1.0] [mention]
 - 2026-12-29 themalaysianreserve.com — Lianson Fleet bags 15-year coal transportation contract from TNB Fuel Services [q 0.80, tone +1.0] [mention]
-- snapshot: FinBERT headline tone 0.37 (finbert_tone, 2026-12-29)
+- snapshot: FinBERT headline tone 0.54 (finbert_tone, 2026-12-30)
 
 ### Petronas Chemicals (MYX:5183)
-- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- tone: 2 stories from 2 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-30 www.businesstoday.com.my — Stock Today: Petronas Chemicals Falls 2.68% After Plastics Recycling Project Stalls [q 0.80, tone +0.0]
 - 2026-12-29 www.klsescreener.com — Gamuda, PETRONAS Chemicals, Crescendo, Ekovest, Hektar REIT, Nexgram, MUI Properties & Lianson Fleet [q 0.65, tone +0.0]
-- snapshot: FinBERT headline tone -0.22 (finbert_tone, 2026-12-29)
+- snapshot: FinBERT headline tone -0.89 (finbert_tone, 2026-12-30)
 
 ### IHH (MYX:5225)
-- tone: 1 stories from 1 sources, polarity -1.00, peak intensity 0.00, uncertainty 0.00 · 1 escalated
+- tone: 4 stories from 4 sources, polarity -0.50, peak intensity 0.00, uncertainty 0.00 · 2 escalated
+- 2026-12-30 www.remio.ai — IHH Healthcare Breach Prompts Website Restrictions [q 0.65, tone -1.0] ★
 - 2026-12-29 pressinsider.com — IHH restricts access to four Singapore hospital websites after cyber breach [q 0.65, tone -1.0] ★
-- snapshot: FinBERT headline tone -0.35 (finbert_tone, 2026-12-29)
+- 2026-12-30 www.gizmotimes.com — IHH Healthcare restricts online services after discovering unauthorised website access [q 0.65, tone +0.0]
+- 2026-12-30 www.ad-hoc-news.de — IHH Healthcare stock drops Asia OneHealthcare pursuit on December 23 [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone -0.26 (finbert_tone, 2026-12-30)
 
 ### Press Metal (MYX:8869)
 - quiet: nothing collected for this name in the window
 
 ### Genting (MYX:3182)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-30 www.casino.org — Resorts World Dumps Genting Rewards for Resorts World Rewards [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone -0.25 (finbert_tone, 2026-12-30)
 
 ### NVIDIA (XNAS:NVDA)
 - tone: 83 stories from 26 sources, polarity +0.06, peak intensity 0.33, uncertainty 0.16 · 32 escalated
@@ -96,6 +111,16 @@ Generated 2026-12-30 01:54 UTC · slot `all` · 65357 articles in the corpus, 11
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 17:02 | finbert_tone | ok | 18 | 0 | 0 | facts 15; scored 40 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
+| 17:02 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 17:02 | twse_openapi | ok | 8 | 0 | 0 | facts 5;  |
+| 17:02 | jin10_flash | degraded | 19 | 19 | 18 | facts 0; window not covered back to 2026-12-30 01:52Z; the oldest item read is 2 |
+| 17:02 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 17:02 | nst_business | degraded | 150 | 147 | 140 | window overflow: all 150 dated items are newer than the window's start (2026-12- |
+| 17:02 | fmt_business | ok | 38 | 38 | 38 |  |
+| 17:02 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Genting, Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal |
+| 17:02 | google_news | ok | 44 | 43 | 35 | named the company: 13 of 43 (lowest: Press Metal 0/5, Genting 1/8, Tenaga 1/4) |
+| 17:02 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 | 01:52 | finbert_tone | ok | 8 | 0 | 0 | facts 8; scored 213 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
 | 01:52 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
 | 01:52 | jin10_flash | degraded | 17 | 17 | 17 | facts 0; window not covered back to 2026-12-29 20:21Z; the oldest item read is 2 |

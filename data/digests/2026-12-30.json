@@ -1,6 +1,96 @@
 {
   "collection": [
     {
+      "at": "2026-12-30T17:02:24.561015+00:00",
+      "detail": "facts 15; scored 40 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 18,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-30T17:02:23.456051+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-30T17:02:23.454106+00:00",
+      "detail": "facts 5; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-30T17:02:19.393007+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-30 01:52Z; the oldest item read is 2026-12-30 16:37Z, so 14.7h of the window was never served",
+      "fetched": 19,
+      "kept": 19,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 18
+    },
+    {
+      "at": "2026-12-30T17:02:18.260858+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-30T17:02:16.085390+00:00",
+      "detail": "window overflow: all 150 dated items are newer than the window's start (2026-12-29 17:17Z); the oldest is 2026-12-30 00:28Z, so 7.2h scrolled off unseen; read 3 pages, the most this feed may; page 2 starts 3.5h before page 1 ends (2026-12-30 07:30Z under 2026-12-30 10:59Z): the items between were served by neither",
+      "fetched": 150,
+      "kept": 147,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 140
+    },
+    {
+      "at": "2026-12-30T17:02:10.762190+00:00",
+      "detail": "",
+      "fetched": 38,
+      "kept": 38,
+      "source": "fmt_business",
+      "status": "ok",
+      "stored": 38
+    },
+    {
+      "at": "2026-12-30T17:02:09.287415+00:00",
+      "detail": "read but empty: Genting, Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-30T17:02:08.273647+00:00",
+      "detail": "named the company: 13 of 43 (lowest: Press Metal 0/5, Genting 1/8, Tenaga 1/4)",
+      "fetched": 44,
+      "kept": 43,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 35
+    },
+    {
+      "at": "2026-12-30T17:02:01.749526+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: Maybank, Tenaga, Petronas Chemicals",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    },
+    {
       "at": "2026-12-30T01:52:58.515730+00:00",
       "detail": "facts 8; scored 213 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 8,
@@ -83,18 +173,18 @@
     }
   ],
   "counts": {
-    "articles": 65357,
+    "articles": 65588,
     "documents": 0,
-    "escalated": 8477,
+    "escalated": 8479,
     "events": 4587,
     "failed_sweeps": 121,
-    "linked": 30412,
-    "observations": 11504,
+    "linked": 30427,
+    "observations": 11524,
     "series": 31,
-    "sweeps": 2642
+    "sweeps": 2652
   },
   "day": "2026-12-30",
-  "generated_at": "2026-12-30 01:54 UTC",
+  "generated_at": "2026-12-30 17:03 UTC",
   "macro": [
     {
       "change": "-0.01",
@@ -228,22 +318,120 @@
   "names": [
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 1,
       "events": [],
       "instrument_id": "MYX:1155",
       "label": "Maybank",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-29",
+          "known_at": "2026-12-30",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-29",
+          "period_end": "2026-12-30",
           "source": "finbert_tone",
-          "value": "-0.22"
+          "value": "0.04"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pMENKa0xEd1NQOVNzeG1DNHB1MmRVSmh5Z0tGdzF6VlBVQ21zQjNGeGkwUTNIVWtCZHFsTFM4Q1R3MERGc1pFWlR0akF1RlNwbWp4X19yZXBJWEFHNk9UTWRnak0zczhteTRaRTRacmhYbVVXbVE?oc=5",
+          "domain": "finance.biggo.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-30T10:35:00+00:00",
+          "quality": 0.65,
+          "title": "Singapore Banks Pledge Compensation for Cyber Breach Losses as Maybank Reimburses S$227,000",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://www.nst.com.my/world/region/2026/12/1609395/maybank-singapore-cyber-incident-due-authentication-weaknesses",
+          "domain": "www.nst.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-30T16:32:51+00:00",
+          "quality": 1.0,
+          "title": "Maybank Singapore cyber incident due to authentication weaknesses",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc0VYZENWNjNZRWUtalZIQXFyRHh1VGItZ0lhaDUyY2gxenE2QTJtOEV0UTYzOWVFc0swUGJOZmV2MEVSSDhlQldyVzdEdDRPWVlDRG9iY2dHaEp0OW54bWhmcVhaQm5WYS1SS21xWTlYQXczSTg3Y3BwSlpDZXBMay14dW1JRS1DdzN1S3RvVXo0UldmanE5TWgtZ1EydnZhc29RVVFFb21CSV9NSWdjLTNETkh4U0lIMVBWZ2c4SUl2T2Z2NWhfbmNtTQ?oc=5",
+          "domain": "www.reuters.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-30T16:01:34+00:00",
+          "quality": 0.8,
+          "title": "Maybank Singapore cyberattack caused by authentication flaws, central bank says",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaXhNc09yeXlWUWZzUGJ0NzhGTWlsOE42N2RnSkctVVFNUlpBMmFERENrbGZsc0lLZjFGQTlZVHV1WFM3a0lFOE1RUDB3VHdnWTZ1VUxpeV9SS2h1SVZtaWs0a3p5NERQOWVzaEZQU2czWmM5SWxJazhOLVZkclFaUThSMnI5ME1qcUxwWEdyRXJxX045azNDR0VR?oc=5",
+          "domain": "tradersunion.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-30T16:11:14+00:00",
+          "quality": 0.65,
+          "title": "Maybank Islamic combines financing and digital trade to expand the halal market",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPSDBmOWhicUhWaVJiOEM0OGM0d0dJeG92MU1WVldja29lRUVSU3QwVk5GYU1oZFQ1OG1oU3pZRVd5V1JkVUZXSTBQOERBNWExRUQ5cmdURmZXTVdhZ2ppQ1ZUWmFqaXlSR3FGRFV3N0ZJX0g4SFMyQ3lsd1JnVk5ONDJtTUdyXzhGMFFtd1JxeFNQa04xZ3o5LXRtLTBIc0I1UklLWnFFdTh2dFlMRndtZTVodzhDQTMtUXZKYXJQeml3UHEtb3FVLWxKWlNJRnRKc2QyczZFMlhnZjcyVTFOU2M2ZzlnY2tuZnF3cWEzQ05KbWxKaEZNNlZZYUxfRmw3ZG9PeWd6U0ItWl90VlhTS1N1MURldXhjSEJRbXFwMlVLQjdLQzFYcUpHTFE2NVlkN0wtY2V6VHlIMUwtYXdnblFCS1A2VkZxaERlZzVUT3RNWHBIS1J5aGpB?oc=5",
+          "domain": "www.marketscreener.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-30T03:14:03+00:00",
+          "quality": 0.65,
+          "title": "Malayan Banking: Customers Can Continue To Bank With Confidence As Banking Industry Reaffirms Safety of Customers' Savings and Continued Access to Banking and Payment Services",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SYTgyWVNDMk5weU9Xd0pacFB1RzRsRmMyaVd2SE9UbTZLdjdKQ0RBakF5OUxQTDgtbEgtVFZTZzFPcXhXUzV5Yl9HZE5yaFRIRk5CNjVFSTE2LTljSmFHaTN2RzFrbkI3emJna21DUm1QOG91SHc?oc=5",
+          "domain": "finance.biggo.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-30T03:05:00+00:00",
+          "quality": 0.65,
+          "title": "Singapore Hit by Wave of Cyberattacks: Maybank, Singapore Pools, NHG Health Among Latest Victims",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT2pBSGRZSFgtS24tVnN1a2k3QWVPYzl2RDdUWl9uamZ0NWhHSHNKRHVPcy1kcW90enQ5QVJKaklSVndJMHY1cGFRYVBCZWZIc1VvMGZkQXVTYXZyV2RESW1YVlZTTjd1bXgxaEFiZzhucDRuSDItSG1CWURBbVd2WUwtNmJVMVhlNXZ2eHF4djJJRzdZU1JjQzdFY2pUSjk0clc4dlAzWmRubHdYejFGQWtaQ083VzFfUkVDWEx2eU1nTzZwS3JBTTNMNjVSYldrcTdENktFQktMcTlxemlrZk1YY0dVX0VQWUw0MldMRQ?oc=5",
+          "domain": "journalarta.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-29T19:56:55+00:00",
+          "quality": 0.65,
+          "title": "Maybank cyber incident: S$227,000 transferred",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 7,
+        "polarity_mean": -0.143,
+        "sources": 6,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -255,11 +443,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-29",
+          "known_at": "2026-12-30",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-29",
           "source": "finbert_tone",
-          "value": "0.37"
+          "value": "0.54"
         }
       ],
       "stories": [
@@ -274,6 +462,19 @@
           "published_at": "2026-12-29T13:13:08+00:00",
           "quality": 0.8,
           "title": "Lianson Fleet gets 15-year coal shipping contract from TNB",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT1dIUFk5c2xZb29mUUxRMWlCVFRBRUxFcmVCSnF0QTQ5TGJsd1RkeXNsd1RudnV5eFR1aS1tUjU1U0QxazlaWEczalBfZ3NGVlIzX09XdDJ1eW9mWHZ6YmVQZTFEa0VUSFJ6ZUdFc19rTDhXLWZXcE5ObXpLLW9xYTBVeGtuZE5QWHZPOXNIeU9STzFJU1VsT0hqMTVCak5fOUE?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 1.0,
+          "published_at": "2026-12-29T20:21:42+00:00",
+          "quality": 0.8,
+          "title": "Lianson Fleet wins 15-year TNB contract",
           "uncertainty": 0.0
         },
         {
@@ -318,9 +519,9 @@
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 4,
+        "n": 5,
         "polarity_mean": 1.0,
-        "sources": 4,
+        "sources": 5,
         "uncertainty_mean": 0.0
       },
       "upcoming": []
@@ -334,14 +535,27 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-29",
+          "known_at": "2026-12-30",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-29",
+          "period_end": "2026-12-30",
           "source": "finbert_tone",
-          "value": "-0.22"
+          "value": "-0.89"
         }
       ],
       "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWU01U3pGNXY0aGFiV05fdk1DN2NzVHRhSk50U3NfYkRwdHY1a3lFeTgwTnVvMlpudnp5UmdhU3ExdVdtM2hZZHpJTEo0T19PbVE0WElkcWp3YUJ6cmVuM1hDNGF1UlBwQnFmS0NkZ0RGTFNwTVFGbERvWlpKWmpPVHNRTm1wWTFHdV9tSWdHdGROTWpYSXZ3Tld0aGp3ZWJHMG81eGpnX0dzNW1fWEd5blo3U3hLUWozNXVpN0JyMklxMThB?oc=5",
+          "domain": "www.businesstoday.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-30T03:32:22+00:00",
+          "quality": 0.8,
+          "title": "Stock Today: Petronas Chemicals Falls 2.68% After Plastics Recycling Project Stalls",
+          "uncertainty": 0.0
+        },
         {
           "day": null,
           "doc_id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObHRDRnRybVNKNy13QTVVVlplUE5MR1N2TW5TSk50N3BUTVk1dGExbW12VlM4M3ZJSUh6M0VSdzgtVGVkZzdVQ3JPb010aHBhdFRJd0phQncxNHBZT0JaSW1kZndTYlFhUHZkZ2o0Z0Y0N2o1b3VWeFVHN3VvS1F4bWJWQzRwX3hqc0hySWhvUkFFbXdjOS1xNFFudHFZYVF6RmdIY1NmSjZJd0QwTXR1NTJBM2tRenRmYnRRUVhXZXByZVNRQ0dNR0Z0SUVQT0M5WndxVzJwM2o0dw?oc=5",
@@ -358,30 +572,43 @@
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 1,
+        "n": 2,
         "polarity_mean": 0.0,
-        "sources": 1,
+        "sources": 2,
         "uncertainty_mean": 0.0
       },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 1,
+      "escalated": 2,
       "events": [],
       "instrument_id": "MYX:5225",
       "label": "IHH",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-29",
+          "known_at": "2026-12-30",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-29",
+          "period_end": "2026-12-30",
           "source": "finbert_tone",
-          "value": "-0.35"
+          "value": "-0.26"
         }
       ],
       "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWmNfS2xVRXFfZWxEQU9fMUFHQmI1eEFILWtxX1RrR3Z0b0xHcFRTeGNBWE1rVlRYYUYwdGp0QmNqY2ZTLVo4NFhwTkVjWWVta0tBeUU3UWhjVjBCUC1KSXJOME52TTV5V1NIZnhZU3JDUk15a2xiSnNpR056RjFZNDB2TF9INUE?oc=5",
+          "domain": "www.remio.ai",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2026-12-30T03:34:35+00:00",
+          "quality": 0.65,
+          "title": "IHH Healthcare Breach Prompts Website Restrictions",
+          "uncertainty": 0.0
+        },
         {
           "day": null,
           "doc_id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaEpyNnVVRmZKTEg3ZFlzNmJsRHd1R2JtMmFXYUNQRW1YbGlVdVd1Ry1fT3Q5a0lGTDdTREJZRm10dUhFcU5NbExXSl9XZWJPRWxkUm44QlhlRTVKR2EteUlUS0tOLUE0eF83c1ZuZ1FKcnR2QnpOSG5WLWEwTkFvc05KUVRUTXlJNnRYdk9HTQ?oc=5",
@@ -394,13 +621,39 @@
           "quality": 0.65,
           "title": "IHH restricts access to four Singapore hospital websites after cyber breach",
           "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOREk1MTIxdzZQWVFqUjVhNTZ3UDNmWFVSMF9ibE0tdU5nZ3JKa2U3ckJuUUUza3dOSHpkblB0WEItTlR5eXVHWXViS3R1VUtQTXlVM0Q3SDRrTUdiTF84UzB5VWxyVXJ2YXFGLUZZcE9teU9XV05NWFhJdV9ZSUVRNXNTX09BMHNhV1BYYTJQQTZMQQ?oc=5",
+          "domain": "www.gizmotimes.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-30T02:33:31+00:00",
+          "quality": 0.65,
+          "title": "IHH Healthcare restricts online services after discovering unauthorised website access",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMUN6bkFOQVg3ZDVHcmZ0bGxSU1JwZlNGMDZBWlR4Z1lLRlhiM05UTjlraXR6S1c0QmRrMElhZ0xkWlVQbG5xYTdMOXJaSVRFR0hsVXZNS2VuMVpORGxQUzhDNWM2bDgzVGNHUGt6czk3V19MbTdDTjZpUzlOaXdWNkdrVTMzM2xHSHo0YzNFWnJzdWpzRDhZUmRWZWFtX21sWWIxLUxBZk5wUDNyWjRHNkRaQ0xjYlZnZEhIdF85NXJYMFNubHc?oc=5",
+          "domain": "www.ad-hoc-news.de",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-30T00:19:41+00:00",
+          "quality": 0.65,
+          "title": "IHH Healthcare stock drops Asia OneHealthcare pursuit on December 23",
+          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 1,
-        "polarity_mean": -1.0,
-        "sources": 1,
+        "n": 4,
+        "polarity_mean": -0.5,
+        "sources": 4,
         "uncertainty_mean": 0.0
       },
       "upcoming": []
@@ -414,7 +667,7 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-29",
+          "known_at": "2026-12-30",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-29",
           "source": "finbert_tone",
@@ -434,15 +687,35 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-29",
+          "known_at": "2026-12-30",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-28",
+          "period_end": "2026-12-30",
           "source": "finbert_tone",
-          "value": "-0.38"
+          "value": "-0.25"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbkZkblp6RExBYjZ5QUdrQ1hyWVdXOEt4ZWVubk9YY2VNMUpRLU9sdVloSm91eE93NVgtdjJqZHFxdUJSdHBMUURuSlVnSHNQYnE3MXIzX3VCLVF2eHJtQlBqWnBJeEZXZmRkOWpmRU5BYXdmXzNpcFhROFJvS3VZbEVWbFJacjZzZHlDZmFDSW5jUkdzbVl4SkF3amM?oc=5",
+          "domain": "www.casino.org",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-30T15:05:40+00:00",
+          "quality": 0.65,
+          "title": "Resorts World Dumps Genting Rewards for Resorts World Rewards",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 1,
+        "polarity_mean": 0.0,
+        "sources": 1,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
