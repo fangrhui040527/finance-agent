@@ -1,18 +1,26 @@
 # Digest 2026-12-31
 
-Generated 2026-12-31 01:44 UTC · slot `all` · 65953 articles in the corpus, 11593 observations, 4589 events in the fact book.
+Generated 2026-12-31 17:15 UTC · slot `all` · 66170 articles in the corpus, 11606 observations, 4589 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- tone: 3 stories from 3 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- tone: 10 stories from 9 sources, polarity +0.00, peak intensity 0.33, uncertainty 0.00 · 1 escalated
+- 2026-12-31 ffnews.com — Maybank Security Breach Triggers Surge in Demand for Advanced Cybersecurity Solutions [q 0.65, tone +0.0] ★
 - 2026-12-30 www.nst.com.my — Maybank Singapore cyber incident due to authentication weaknesses [q 1.00, tone +0.0]
+- 2026-12-31 www.thestar.com.my — Maybank Singapore reimburses customers whose funds were transferred without authorisation in cyberattack [q 0.80, tone +0.0]
+- 2026-12-31 www.thestar.com.my — Maybank Singapore hacker exploited online authentication flaws [q 0.80, tone +0.0]
 - 2026-12-30 www.reuters.com — Maybank Singapore cyberattack caused by authentication flaws, central bank says [q 0.80, tone +0.0]
-- 2026-12-30 tradersunion.com — Maybank Islamic combines financing and digital trade to expand the halal market [q 0.65, tone +0.0]
-- snapshot: FinBERT headline tone 0.04 (finbert_tone, 2026-12-30)
+- 2026-12-31 www.briefs.co — Maybank Singapore Hack on Dec. 24 Hit 1,160 Customers; 138 Lost S$227,000 [q 0.65, tone +0.0]
+- 2026-12-31 www.tekedia.com — Maybank Singapore Cyberattack Exposes Banking Authentication Weaknesses, Affects 1,160 Customers [q 0.65, tone +0.0]
+- 2026-12-31 www.remio.ai — Maybank Authentication Flaws Prompt Further Testing [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone -0.21 (finbert_tone, 2026-12-31)
 
 ### Tenaga (MYX:5347)
-- quiet: nothing collected for this name in the window
+- tone: 2 stories from 2 sources, polarity +1.00, peak intensity 0.00, uncertainty 0.00 · 1 escalated
+- 2026-12-31 www.nst.com.my — MTT Shipping secures TNB Fuel Services' 15-year coal transport contract [q 0.80, tone +1.0] ★
+- 2026-12-31 www.businesstoday.com.my — MTT Shipping Clinches 15-Year Coal Transporting Contract From TNB [q 0.80, tone +1.0] [mention]
+- snapshot: FinBERT headline tone 0.68 (finbert_tone, 2026-12-31)
 
 ### Petronas Chemicals (MYX:5183)
 - quiet: nothing collected for this name in the window
@@ -26,7 +34,7 @@ Generated 2026-12-31 01:44 UTC · slot `all` · 65953 articles in the corpus, 11
 ### Genting (MYX:3182)
 - tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
 - 2026-12-30 www.casino.org — Resorts World Dumps Genting Rewards for Resorts World Rewards [q 0.65, tone +0.0]
-- snapshot: FinBERT headline tone -0.25 (finbert_tone, 2026-12-30)
+- snapshot: FinBERT headline tone -0.43 (finbert_tone, 2026-12-31)
 
 ### NVIDIA (XNAS:NVDA)
 - tone: 75 stories from 18 sources, polarity +0.01, peak intensity 0.67, uncertainty 0.13 · 33 escalated
@@ -94,6 +102,16 @@ Generated 2026-12-31 01:44 UTC · slot `all` · 65953 articles in the corpus, 11
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 17:14 | finbert_tone | ok | 12 | 0 | 0 | facts 8; scored 20 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized. |
+| 17:14 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 17:14 | twse_openapi | ok | 8 | 0 | 0 | facts 5;  |
+| 17:14 | jin10_flash | degraded | 15 | 15 | 15 | facts 0; window not covered back to 2026-12-31 01:43Z; the oldest item read is 2 |
+| 17:14 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
+| 17:14 | nst_business | degraded | 150 | 146 | 131 | window overflow: all 150 dated items are newer than the window's start (2026-12- |
+| 17:14 | fmt_business | degraded | 50 | 50 | 48 | window overflow: all 50 dated items are newer than the window's start (2026-12-3 |
+| 17:14 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Genting, Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal |
+| 17:14 | google_news | ok | 34 | 32 | 23 | read but empty: Petronas Chemicals; named the company: 11 of 32 (lowest: Genting |
+| 17:14 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 | 01:43 | finbert_tone | ok | 12 | 0 | 0 | facts 12; scored 217 titles with Xenova/finbert@8f269abebfdd onnx/model_quantize |
 | 01:43 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
 | 01:43 | jin10_flash | degraded | 16 | 13 | 11 | facts 0; window not covered back to 2026-12-30 19:51Z; the oldest item read is 2 |

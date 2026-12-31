@@ -1,6 +1,96 @@
 {
   "collection": [
     {
+      "at": "2026-12-31T17:14:36.434157+00:00",
+      "detail": "facts 8; scored 20 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 12,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-31T17:14:35.468569+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-31T17:14:35.464590+00:00",
+      "detail": "facts 5; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-31T17:14:31.521088+00:00",
+      "detail": "facts 0; window not covered back to 2026-12-31 01:43Z; the oldest item read is 2026-12-31 16:32Z, so 14.8h of the window was never served",
+      "fetched": 15,
+      "kept": 15,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 15
+    },
+    {
+      "at": "2026-12-31T17:14:30.270442+00:00",
+      "detail": "facts 0; ",
+      "fetched": 12,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-31T17:14:28.181340+00:00",
+      "detail": "window overflow: all 150 dated items are newer than the window's start (2026-12-30 17:02Z); the oldest is 2026-12-30 22:47Z, so 5.8h scrolled off unseen; read 3 pages, the most this feed may; page 2 starts 3.1h before page 1 ends (2026-12-31 06:52Z under 2026-12-31 09:59Z): the items between were served by neither",
+      "fetched": 150,
+      "kept": 146,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 131
+    },
+    {
+      "at": "2026-12-31T17:14:22.275518+00:00",
+      "detail": "window overflow: all 50 dated items are newer than the window's start (2026-12-30 17:02Z); the oldest is 2026-12-30 21:37Z, so 4.6h scrolled off unseen",
+      "fetched": 50,
+      "kept": 50,
+      "source": "fmt_business",
+      "status": "degraded",
+      "stored": 48
+    },
+    {
+      "at": "2026-12-31T17:14:21.058040+00:00",
+      "detail": "read but empty: Genting, Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2026-12-31T17:14:19.850690+00:00",
+      "detail": "read but empty: Petronas Chemicals; named the company: 11 of 32 (lowest: Genting 0/5, IHH 0/5, Press Metal 0/1)",
+      "fetched": 34,
+      "kept": 32,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 23
+    },
+    {
+      "at": "2026-12-31T17:14:17.413038+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: Petronas Chemicals, IHH, Press Metal",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    },
+    {
       "at": "2026-12-31T01:43:19.103394+00:00",
       "detail": "facts 12; scored 217 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 12,
@@ -83,18 +173,18 @@
     }
   ],
   "counts": {
-    "articles": 65953,
+    "articles": 66170,
     "documents": 0,
-    "escalated": 8551,
+    "escalated": 8553,
     "events": 4589,
     "failed_sweeps": 121,
-    "linked": 30649,
-    "observations": 11593,
+    "linked": 30658,
+    "observations": 11606,
     "series": 31,
-    "sweeps": 2665
+    "sweeps": 2675
   },
   "day": "2026-12-31",
-  "generated_at": "2026-12-31 01:44 UTC",
+  "generated_at": "2026-12-31 17:15 UTC",
   "macro": [
     {
       "change": "-0.01",
@@ -228,21 +318,34 @@
   "names": [
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 1,
       "events": [],
       "instrument_id": "MYX:1155",
       "label": "Maybank",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-30",
+          "known_at": "2026-12-31",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-30",
+          "period_end": "2026-12-31",
           "source": "finbert_tone",
-          "value": "0.04"
+          "value": "-0.21"
         }
       ],
       "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PY1A0R1FxQXo2LS1QR0xnUTNvRFlQWnlyZEk2ZXlfNS11MTByYnlHN2xfajFZMmdjWEx6TVV0MFpTRnhyWndWWW5OR0xxS1hucXFJVGFZTk9KVWFSYy1PT2xYQ3pCVkFmXzJhWWo3eGt6RlRETmpjYlJB?oc=5",
+          "domain": "ffnews.com",
+          "escalated": true,
+          "intensity": 0.3333333333333333,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-31T03:58:43+00:00",
+          "quality": 0.65,
+          "title": "Maybank Security Breach Triggers Surge in Demand for Advanced Cybersecurity Solutions",
+          "uncertainty": 0.0
+        },
         {
           "day": null,
           "doc_id": "https://www.nst.com.my/world/region/2026/12/1609395/maybank-singapore-cyber-incident-due-authentication-weaknesses",
@@ -254,6 +357,32 @@
           "published_at": "2026-12-30T16:32:51+00:00",
           "quality": 1.0,
           "title": "Maybank Singapore cyber incident due to authentication weaknesses",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOeVJBekZ1ZnVvaG5ITEdVVWZfU1A0TEZadlladUNsM2NxRDdTN2MwNkctWnhoUlNjUUNQTEthTk44d1hyTzNaSlVEajZXb3U4MU05Wm9qbXRjXzlYSjY0Z1J1WHllTkg3OW9NUjVjbVZDU21PU2t0b1JiMkNiclpMWVRWZWZiZ3ZtMVlLTzF2bzdUZnZUeTVQdVJwWkw3ckVKb2RyTXpkSXc0Nk5aUWtKSUt4MWlmYXp3eU52alZZOExjdlZCYzZyYnNQTjlTTWVwODhwRlNfYzZDZFpBeUdRYkQxWHZOakNuZ05FM2sxS2gwMmZya3pjWDJQcw?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-31T03:28:00+00:00",
+          "quality": 0.8,
+          "title": "Maybank Singapore reimburses customers whose funds were transferred without authorisation in cyberattack",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUzdGejNZd3JIdVh3V0FSWWpFT3Q2Vk40RjRsRXhrQjBpbzhnZ0xyOEk5Sk9KVktpejZqbmpORTkxUFVhSzQ4eGVHSDlCdFE0UEdOM1NiWjlIWXdITGw2WFljVGxlOTdsUlpvTDVvSVlNR2MyZmhNUDFhLVhpNG5XVFlFUnprd0FJcTBveFZfWEVqSldwMS1ZTHlLdU56MkpUVjBHSUx0bnNXS3RQX2VTakZjak1QUQ?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-31T02:00:00+00:00",
+          "quality": 0.8,
+          "title": "Maybank Singapore hacker exploited online authentication flaws",
           "uncertainty": 0.0
         },
         {
@@ -271,45 +400,104 @@
         },
         {
           "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaXhNc09yeXlWUWZzUGJ0NzhGTWlsOE42N2RnSkctVVFNUlpBMmFERENrbGZsc0lLZjFGQTlZVHV1WFM3a0lFOE1RUDB3VHdnWTZ1VUxpeV9SS2h1SVZtaWs0a3p5NERQOWVzaEZQU2czWmM5SWxJazhOLVZkclFaUThSMnI5ME1qcUxwWEdyRXJxX045azNDR0VR?oc=5",
-          "domain": "tradersunion.com",
+          "doc_id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdUo1cTVNMENGWXJldVh3a3BsanVuNVczSFRiY0t4YmpobHgwdGpZVXFWV2VCM1NNOWxGVjA0SWE3Y2lVMWpzY2ZWNjktaXEwZS16c2RXbU5RWnZyLS1PY3VBTjhyZzl5NDRDVDhmVFRiYUNrNEZsV1hNN1c2WTNpUEROV2J2QzA1LWlKc1kxN05RZw?oc=5",
+          "domain": "www.briefs.co",
           "escalated": false,
           "intensity": 0.0,
           "kind": "",
           "polarity": 0.0,
-          "published_at": "2026-12-30T16:11:14+00:00",
+          "published_at": "2026-12-31T12:15:00+00:00",
           "quality": 0.65,
-          "title": "Maybank Islamic combines financing and digital trade to expand the halal market",
+          "title": "Maybank Singapore Hack on Dec. 24 Hit 1,160 Customers; 138 Lost S$227,000",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQmZmYzBCU3pPZ082dHFkQks4MUdSTXBLdkQwWXdIRVBuN2NQZjNGR2Z2SDdiZkpSTWxoc2lPd0hKR2ViZmFpNnhjZExCcE5pNWl3V1FwaTVoYTR0T3hkVkdWaVhESUFEb0NFZHFGRGROeWRtTHQ3WUVXV0VxRHR2TUdwZkxzdGppYldvNk81eU1JZlpHNWoxVzBwZC02OGp1U1hNdWJzN0lCQWphVGlWRUNzRm5ib0toRVBB?oc=5",
+          "domain": "www.tekedia.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-31T11:42:20+00:00",
+          "quality": 0.65,
+          "title": "Maybank Singapore Cyberattack Exposes Banking Authentication Weaknesses, Affects 1,160 Customers",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcEV6Qldrc0h4WUZ5ZmlYYV9iUFpleUJLWEEzTXV0b2NoZ09ZdHFLbVhobExkSVgwOXlJYUtuS3R5MVdQeVFEbi1yN3JVMk55SFJVQVBDYlI1cFNzVmVCb1hLck90cmdrWXhyZHNibmUxNGUwWGU5Tm1zc0FhUTJRUHFCY05aVlBC?oc=5",
+          "domain": "www.remio.ai",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2026-12-31T05:54:23+00:00",
+          "quality": 0.65,
+          "title": "Maybank Authentication Flaws Prompt Further Testing",
           "uncertainty": 0.0
         }
       ],
       "tone": {
-        "intensity_max": 0.0,
-        "n": 3,
+        "intensity_max": 0.333,
+        "n": 10,
         "polarity_mean": 0.0,
-        "sources": 3,
+        "sources": 9,
         "uncertainty_mean": 0.0
       },
       "upcoming": []
     },
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 1,
       "events": [],
       "instrument_id": "MYX:5347",
       "label": "Tenaga",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-30",
+          "known_at": "2026-12-31",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-29",
+          "period_end": "2026-12-31",
           "source": "finbert_tone",
-          "value": "0.54"
+          "value": "0.68"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTk96bzRlM3dnZENLNldOblNBbjhMNDJTWG1fdXh3WjZobnpPVnc2QUtETlA1N0pQdXVHRno0MGVLVDRmZEVQbWR4US1jakFMcFFpWVVia1E1T0hrS1NfSmRQYk0tZVh0Wks4eVJWWmZuejJsYW16am9HcmVEaGxTbG1xaG9FZWpUd05RWXdzUlBsMXl2MTYzYkJlZW9HbTBVMFladFU0U3NMUlZMaDdhX2xzcXE1QWtGeUI00gHAAUFVX3lxTE9TcHJ0bHRzTThoZEJsUDh4TUZteFpCa2RYc1dzZkRRWFl1VzRWMmZXeHpEQjdsWHVGdjVxVThnY1lUenZlSm5wUkE0WDBrZlgzdG5oNlE3NmY0Qk9qYUNBWWxhc2ZOanFQNDMyS0dHT1A1X0hTMkFUb2owMUMwMlhpbzlTc0R4cFVQN3lTYXNtaU4tTWFTU0pSbnJtWUNQTmNNX0xXMTZscnlIRHlWeHIzX2I3bk1tTm5ZV1cxWVVwTg?oc=5",
+          "domain": "www.nst.com.my",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2026-12-31T05:20:01+00:00",
+          "quality": 0.8,
+          "title": "MTT Shipping secures TNB Fuel Services' 15-year coal transport contract",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTk1Gbi1rbi01UnpQYXBoU0ZhRDFaOHdSSTdfdG93LTZWQ0d6aklMeTRCRV91VzJoTEhHZTNuem5PakhSVktPUUNMN0xOMWF1cWpKWVJ0LTA2ZFNKY01sTkt3Z2JPaGZQZUs5X25Kb0wzY185Vzd6cEx2NVVBSjVIdlY3MExDWmZzOGJ4OE93QUtRSHd0R25OeVBCWGdSMmp4VlZ5LVFxNTVwVXZBVlA0?oc=5",
+          "domain": "www.businesstoday.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 1.0,
+          "published_at": "2026-12-31T04:47:51+00:00",
+          "quality": 0.8,
+          "title": "MTT Shipping Clinches 15-Year Coal Transporting Contract From TNB",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 2,
+        "polarity_mean": 1.0,
+        "sources": 2,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -321,11 +509,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-30",
+          "known_at": "2026-12-31",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-30",
           "source": "finbert_tone",
-          "value": "-0.89"
+          "value": "-0.92"
         }
       ],
       "stories": [],
@@ -341,11 +529,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-30",
+          "known_at": "2026-12-31",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-30",
           "source": "finbert_tone",
-          "value": "-0.26"
+          "value": "-0.42"
         }
       ],
       "stories": [],
@@ -381,11 +569,11 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-30",
+          "known_at": "2026-12-31",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-30",
           "source": "finbert_tone",
-          "value": "-0.25"
+          "value": "-0.43"
         }
       ],
       "stories": [
