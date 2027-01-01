@@ -1,0 +1,483 @@
+{
+  "day": "2027-01-01",
+  "written_at": "2027-01-01T22:39:00Z",
+  "phase": "full",
+  "week": 17,
+  "equity_usd": 1000.0,
+  "cash_usd": 1000.0,
+  "control_equity_usd": 824.05,
+  "control_return_to_date": -0.176,
+  "drawdown": 0.0,
+  "control_drawdown": 0.176,
+  "halted": false,
+  "marks": 84,
+  "positions": [],
+  "changes": [],
+  "control_changes": [],
+  "control_mark": {
+    "marked_on": "2026-12-31",
+    "equity_usd": 824.05,
+    "cash_usd": 197.45,
+    "positions_usd": 626.6,
+    "day_return": 0.0041,
+    "halted": true,
+    "note": "halted reads yes though docs/22 gives the control no halt"
+  },
+  "index_book": {
+    "mark": {
+      "marked_on": "2026-12-31",
+      "equity_usd": 944061.11,
+      "cash_usd": 194458.08,
+      "positions_usd": 749603.03,
+      "day_return": 0.0015,
+      "drawdown": 0.0566,
+      "held": 102,
+      "pending": 0
+    },
+    "cost_to_date_share_of_notional": 0.0119,
+    "since_2026_09_30": {
+      "index": -0.0559,
+      "decided": 0.0,
+      "control": -0.1591
+    },
+    "dividends": [],
+    "changes": {},
+    "note": "status reads '102 of 94 names held'"
+  },
+  "caps": [
+    {
+      "cap": "largest name",
+      "value": "0.00%",
+      "limit": "25%",
+      "breached": false
+    },
+    {
+      "cap": "invested",
+      "value": "0.00%",
+      "limit": "80%",
+      "breached": false
+    },
+    {
+      "cap": "cash floor",
+      "value": "100.00%",
+      "limit": "20%",
+      "breached": false
+    },
+    {
+      "cap": "names held",
+      "value": "0",
+      "limit": "0",
+      "breached": false
+    },
+    {
+      "cap": "drawdown from peak",
+      "value": "0.00%",
+      "limit": "8% halts entries",
+      "breached": false
+    },
+    {
+      "cap": "turnover, 5 weekdays",
+      "value": "USD 0.00",
+      "limit": "USD 500.00",
+      "breached": false
+    }
+  ],
+  "prices": {
+    "bursa": "Thursday 2026-12-31 closes",
+    "us": "Thursday 2026-12-31 closes",
+    "fx": "MYR 4.179 per USD (bnm, 2026-12-31)"
+  },
+  "fundable": [
+    {
+      "instrument_id": "MYX:5183",
+      "lot_usd": 88.54,
+      "share": 0.089,
+      "round_trip": 0.0242,
+      "lots": 2
+    },
+    {
+      "instrument_id": "MYX:5225",
+      "lot_usd": 179.47,
+      "share": 0.179,
+      "round_trip": 0.0126,
+      "lots": 1
+    },
+    {
+      "instrument_id": "MYX:8869",
+      "lot_usd": 160.09,
+      "share": 0.16,
+      "round_trip": 0.014,
+      "lots": 1
+    },
+    {
+      "instrument_id": "MYX:3182",
+      "lot_usd": 31.83,
+      "share": 0.032,
+      "round_trip": 0.0651,
+      "lots": 7
+    },
+    {
+      "instrument_id": "XNAS:NVDA",
+      "lot_usd": 134.85,
+      "share": 0.135,
+      "round_trip": 0.0176,
+      "lots": 1
+    }
+  ],
+  "over_cap": {
+    "MYX:1155": 0.25,
+    "MYX:5347": 0.31,
+    "XNAS:AAPL": 0.337,
+    "XNAS:MSFT": 0.457
+  },
+  "ledger": {
+    "mark_days": 39,
+    "gap": "no routine ran 2026-10-02..10-06; no paper page and no decision for those days; no decision is backdated"
+  },
+  "attribution": null,
+  "decision": {
+    "recorded": true,
+    "weights": {},
+    "thesis": "All cash, the eighty-second all-cash row, recorded after a 24-day gap in which no pages or decisions were written (12-08 to 12-31). The 12-31 session moved IHH 1.83 sigma with nothing collected for it, and no other book name past 1.5 sigma. No fundable name has a measured, sourced reason to beat cash over 21 sessions; the control book is down 17.60% to date.",
+    "prediction_id": "paper-2027-01-01-allcash-21d-80fc",
+    "grades_on": "2027-02-02",
+    "confidence": 0.55,
+    "horizon": 21
+  },
+  "stores": {
+    "decided_targets": 82,
+    "predictions": 82,
+    "outcomes": 75,
+    "index_targets": 512,
+    "control_targets": 21,
+    "index_pending": 0,
+    "made_at": "2027-01-01T22:39:04Z"
+  },
+  "evidence": {
+    "feedback_pages": "knowledge/feedback/2026-12-31.md (bf1033d)",
+    "session_2026_12_31": "IHH +2.74% at 1.83 sigma, nothing collected",
+    "phase": "week 17, full caps; P16 review due"
+  },
+  "mistakes": [
+    "Graded correct during the gap: paper-2026-11-22-allcash-21d-88be on 2026-12-22 against the control's -1.23%.",
+    "Not checked: reasons of the 12-02 to 12-07 decisions; no feedback pages cover 12-08 to 12-30."
+  ],
+  "mistakes_checked": [
+    "paper-2026-11-22-allcash-21d-88be: graded correct 2026-12-22"
+  ],
+  "grades_due": [
+    {
+      "prediction_id": "paper-2026-12-02-allcash-21d-56e5",
+      "on": "next"
+    }
+  ],
+  "lessons": [
+    "The grades kept coming while the pages stopped: the gap removed the reasoning, not the record."
+  ],
+  "dividend_boundary": {
+    "decided": "2026-10-10T15:25:31Z",
+    "control": "2026-10-10T15:25:31Z",
+    "index": "2026-10-10T15:25:31Z",
+    "note": "marks before it are not restated; no credit to the decided or control book yet"
+  },
+  "graded": [
+    {
+      "prediction_id": "paper-2026-09-11-allcash-21d-8bf9",
+      "benchmark": -0.024,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-12-allcash-21d-1661",
+      "benchmark": -0.024,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-13-allcash-21d-5baf",
+      "benchmark": -0.0237,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-14-allcash-21d-9d7e",
+      "benchmark": -0.0441,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-15-allcash-21d-af55",
+      "benchmark": -0.0466,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-16-allcash-21d-3865",
+      "benchmark": -0.0616,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-17-allcash-21d-7667",
+      "benchmark": -0.0616,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-18-allcash-21d-667a",
+      "benchmark": -0.0616,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-19-allcash-21d-b7bd",
+      "benchmark": -0.0557,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-20-allcash-21d-dbaf",
+      "benchmark": -0.0557,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-21-allcash-21d-c04f",
+      "benchmark": -0.0533,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-22-allcash-21d-33c5",
+      "benchmark": -0.0533,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-23-allcash-21d-b999",
+      "benchmark": -0.0469,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-24-allcash-21d-e5b2",
+      "benchmark": -0.0446,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-25-allcash-21d-468d",
+      "benchmark": -0.0433,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-26-allcash-21d-cf74",
+      "benchmark": -0.0435,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-27-allcash-21d-9d18",
+      "benchmark": -0.0435,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-28-allcash-21d-111e",
+      "benchmark": -0.0418,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-29-allcash-21d-7831",
+      "benchmark": -0.0266,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-09-30-allcash-21d-ee21",
+      "benchmark": -0.0253,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-01-allcash-21d-5a1e",
+      "benchmark": -0.009,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-07-allcash-21d-2b2c",
+      "benchmark": -0.0466,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-08-allcash-21d-7bb6",
+      "benchmark": -0.0539,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-09-allcash-21d-81d7",
+      "benchmark": -0.0592,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-10-allcash-21d-f51e",
+      "benchmark": -0.0674,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-11-allcash-21d-071b",
+      "benchmark": -0.0674,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-12-allcash-21d-a3c9",
+      "benchmark": -0.0757,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-13-allcash-21d-8010",
+      "benchmark": -0.0499,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-14-allcash-21d-a9b4",
+      "benchmark": -0.0584,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-15-allcash-21d-8274",
+      "benchmark": -0.0583,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-16-allcash-21d-2b02",
+      "benchmark": -0.0509,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-17-allcash-21d-30d1",
+      "benchmark": -0.0509,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-18-allcash-21d-a632",
+      "benchmark": -0.0509,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-19-allcash-21d-1a60",
+      "benchmark": -0.0605,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-20-allcash-21d-ee1f",
+      "benchmark": -0.0825,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-21-allcash-21d-2c51",
+      "benchmark": -0.0901,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-22-allcash-21d-b718",
+      "benchmark": -0.1251,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-23-allcash-21d-ad68",
+      "benchmark": -0.0863,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-24-allcash-21d-e08b",
+      "benchmark": -0.0863,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-25-allcash-21d-46fb",
+      "benchmark": -0.0863,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-26-allcash-21d-67b8",
+      "benchmark": -0.0939,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-27-allcash-21d-076d",
+      "benchmark": -0.1046,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-28-allcash-21d-bc1b",
+      "benchmark": -0.106,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-29-allcash-21d-2ead",
+      "benchmark": -0.0972,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-30-allcash-21d-2d1d",
+      "benchmark": -0.0905,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-10-31-allcash-21d-2c78",
+      "benchmark": -0.0905,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-11-01-allcash-21d-2da8",
+      "benchmark": -0.0905,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-11-02-allcash-21d-245e",
+      "benchmark": -0.1149,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-11-03-allcash-21d-4d6c",
+      "benchmark": -0.1174,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-11-04-allcash-21d-db19",
+      "benchmark": -0.1228,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-11-05-allcash-21d-6e30",
+      "benchmark": -0.1128,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-11-27-allcash-21d-913f",
+      "benchmark": -0.0423,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-11-28-allcash-21d-969a",
+      "benchmark": -0.0423,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-11-29-allcash-21d-fd17",
+      "benchmark": -0.0423,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-11-30-allcash-21d-5795",
+      "benchmark": -0.0545,
+      "correct": true
+    },
+    {
+      "prediction_id": "paper-2026-12-01-allcash-21d-95ea",
+      "benchmark": -0.0457,
+      "correct": true
+    }
+  ],
+  "closes": {
+    "MYX:1155": 10.46,
+    "MYX:5347": 12.94,
+    "MYX:5183": 3.7,
+    "MYX:5225": 7.5,
+    "MYX:8869": 6.69,
+    "MYX:3182": 1.33,
+    "XNAS:NVDA": 134.85,
+    "XNAS:AAPL": 337.33,
+    "XNAS:MSFT": 457.31
+  },
+  "closes_note": "Bursa and US 2026-12-31 closes",
+  "p16_review_due": true,
+  "gap": {
+    "from": "2026-12-08",
+    "to": "2026-12-31",
+    "note": "no paper pages or decisions; predictions graded automatically"
+  }
+}
