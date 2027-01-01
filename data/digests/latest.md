@@ -1,6 +1,6 @@
 # Digest 2027-01-01
 
-Generated 2027-01-01 10:08 UTC · slot `all` · 66755 articles in the corpus, 11683 observations, 4593 events in the fact book.
+Generated 2027-01-01 20:19 UTC · slot `all` · 66770 articles in the corpus, 11695 observations, 4596 events in the fact book.
 
 ## The book
 
@@ -42,7 +42,7 @@ Generated 2027-01-01 10:08 UTC · slot `all` · 66755 articles in the corpus, 11
 - 2026-12-31 Yahoo — FTSE 100 beats Wall Street as Nvidia scandal roils tech sector [q 0.85, tone +1.0] ★
 - 2026-12-31 Yahoo — Dell Is Down 40% From Its September High. What Will It Take to Get Back to $590? [q 0.85, tone +0.0] ★
 - 2026-12-31 financefeeds.com — Nvidia Stock and the Chip Export Law: What Changes Friday [q 0.85, tone -1.0] ★
-- snapshot: P/E (ttm) 14.50 (finnhub, 2027-01-01) · P/B 28.81 (finnhub, 2027-01-01) · EPS (ttm) 9.31 (finnhub, 2027-01-01) · dividend yield 0.03 (finnhub, 2027-01-01) · beta 2.39 (finnhub, 2027-01-01) · 52w high 243.37 (finnhub, 2027-01-01) · 52w low 118.25 (finnhub, 2027-01-01) · target (consensus) 234.34 (fmp, 2026-12-31) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.14 (marketaux_news, 2027-01-01) · FinBERT headline tone 0.05 (finbert_tone, 2027-01-01) · revenue (last quarter) 115.84bn (sec_xbrl, 2026-12-09) · net income (last quarter) 65.29bn (sec_xbrl, 2026-12-09) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
+- snapshot: P/E (ttm) 14.50 (finnhub, 2027-01-01) · P/B 28.81 (finnhub, 2027-01-01) · EPS (ttm) 9.31 (finnhub, 2027-01-01) · dividend yield 0.03 (finnhub, 2027-01-01) · beta 2.39 (finnhub, 2027-01-01) · 52w high 243.37 (finnhub, 2027-01-01) · 52w low 118.25 (finnhub, 2027-01-01) · target (consensus) 234.34 (fmp, 2027-01-01) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.14 (marketaux_news, 2027-01-01) · FinBERT headline tone 0.05 (finbert_tone, 2027-01-01) · revenue (last quarter) 115.84bn (sec_xbrl, 2026-12-09) · net income (last quarter) 65.29bn (sec_xbrl, 2026-12-09) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
 
 ### Apple (XNAS:AAPL)
 - tone: 35 stories from 24 sources, polarity +0.09, peak intensity 0.33, uncertainty 0.17 · 10 escalated
@@ -56,7 +56,7 @@ Generated 2027-01-01 10:08 UTC · slot `all` · 66755 articles in the corpus, 11
 - 2026-12-31 tradersunion.com — Apple stock outlook: Range-bound trading likely with downside risk as sellers maintain control [q 0.65, tone +0.0] ★
 - upcoming 2027-01-27 earnings_result — Q1 2027 results (finnhub)
 - earnings date: 2027-01-27 (finnhub)
-- snapshot: P/E (ttm) 37.38 (finnhub, 2027-01-01) · P/B 44.06 (finnhub, 2027-01-01) · EPS (ttm) 8.97 (finnhub, 2027-01-01) · dividend yield 0.51 (finnhub, 2027-01-01) · beta 1.10 (finnhub, 2027-01-01) · 52w high 360.83 (finnhub, 2027-01-01) · 52w low 243.42 (finnhub, 2027-01-01) · target (consensus) 343.70 (fmp, 2026-12-31) · analysts: buy 21 (finnhub, 2026-12-02) · analysts: hold 13 (finnhub, 2026-12-02) · analysts: sell 3 (finnhub, 2026-12-02) · vendor sentiment -0.23 (alphavantage_news, 2026-10-06) · Marketaux sentiment -0.01 (marketaux_news, 2027-01-01) · FinBERT headline tone 0.14 (finbert_tone, 2027-01-01) · revenue (last quarter) 114.48bn (sec_xbrl, 2026-11-03) · net income (last quarter) 30.71bn (sec_xbrl, 2026-11-03) · last EPS surprise % 3.64 (finnhub, 2026-11-08)
+- snapshot: P/E (ttm) 37.38 (finnhub, 2027-01-01) · P/B 44.06 (finnhub, 2027-01-01) · EPS (ttm) 8.97 (finnhub, 2027-01-01) · dividend yield 0.51 (finnhub, 2027-01-01) · beta 1.10 (finnhub, 2027-01-01) · 52w high 360.83 (finnhub, 2027-01-01) · 52w low 243.42 (finnhub, 2027-01-01) · target (consensus) 343.70 (fmp, 2027-01-01) · analysts: buy 21 (finnhub, 2026-12-02) · analysts: hold 13 (finnhub, 2026-12-02) · analysts: sell 3 (finnhub, 2026-12-02) · vendor sentiment -0.23 (alphavantage_news, 2026-10-06) · Marketaux sentiment -0.01 (marketaux_news, 2027-01-01) · FinBERT headline tone 0.14 (finbert_tone, 2027-01-01) · revenue (last quarter) 114.48bn (sec_xbrl, 2026-11-03) · net income (last quarter) 30.71bn (sec_xbrl, 2026-11-03) · last EPS surprise % 3.64 (finnhub, 2026-11-08)
 
 ### Microsoft (XNAS:MSFT)
 - tone: 26 stories from 17 sources, polarity -0.03, peak intensity 0.00, uncertainty 0.07 · 7 escalated
@@ -70,7 +70,7 @@ Generated 2027-01-01 10:08 UTC · slot `all` · 66755 articles in the corpus, 11
 - 2026-12-31 finance.yahoo.com — NexusTek Earns Microsoft Secure AI Productivity Advanced Specialization [q 1.00, tone +0.0]
 - upcoming 2027-01-26 earnings_result — Q2 2027 results (finnhub)
 - earnings date: 2027-01-26 (finnhub)
-- snapshot: P/E (ttm) 24.06 (finnhub, 2027-01-01) · P/B 6.26 (finnhub, 2027-01-01) · EPS (ttm) 19.15 (finnhub, 2027-01-01) · dividend yield 0.79 (finnhub, 2027-01-01) · beta 1.07 (finnhub, 2027-01-01) · 52w high 559.15 (finnhub, 2027-01-01) · 52w low 349.20 (finnhub, 2027-01-01) · target (consensus) 617.97 (fmp, 2026-12-31) · analysts: buy 40 (finnhub, 2026-12-02) · analysts: hold 2 (finnhub, 2026-12-02) · analysts: sell 0 (finnhub, 2026-12-02) · vendor sentiment 0.29 (alphavantage_news, 2026-10-06) · Marketaux sentiment -0.10 (marketaux_news, 2027-01-01) · FinBERT headline tone 0.13 (finbert_tone, 2027-01-01) · revenue (last quarter) 92.28bn (sec_xbrl, 2026-10-28) · net income (last quarter) 36.63bn (sec_xbrl, 2026-10-28) · last EPS surprise % 1.53 (finnhub, 2026-10-28)
+- snapshot: P/E (ttm) 24.06 (finnhub, 2027-01-01) · P/B 6.26 (finnhub, 2027-01-01) · EPS (ttm) 19.15 (finnhub, 2027-01-01) · dividend yield 0.79 (finnhub, 2027-01-01) · beta 1.07 (finnhub, 2027-01-01) · 52w high 559.15 (finnhub, 2027-01-01) · 52w low 349.20 (finnhub, 2027-01-01) · target (consensus) 617.97 (fmp, 2027-01-01) · analysts: buy 40 (finnhub, 2026-12-02) · analysts: hold 2 (finnhub, 2026-12-02) · analysts: sell 0 (finnhub, 2026-12-02) · vendor sentiment 0.29 (alphavantage_news, 2026-10-06) · Marketaux sentiment -0.10 (marketaux_news, 2027-01-01) · FinBERT headline tone 0.13 (finbert_tone, 2027-01-01) · revenue (last quarter) 92.28bn (sec_xbrl, 2026-10-28) · net income (last quarter) 36.63bn (sec_xbrl, 2026-10-28) · last EPS surprise % 1.53 (finnhub, 2026-10-28)
 
 ## Macro
 
@@ -81,15 +81,15 @@ Generated 2027-01-01 10:08 UTC · slot `all` · 66755 articles in the corpus, 11
 | US CPI, all items, index 1982-84=100 | 337.20 | 2026-11-01 | -0.28 | fred |
 | Brent crude, USD per barrel (EIA, daily) | 88.09 | 2026-12-29 | -2.02 | fred |
 | Malaysian ringgit per US dollar | 4.16 | 2026-12-24 | -0.0096 | fred |
-| Federal funds effective rate, % | 4.14 | 2026-12-29 | +0 | fred |
-| 10-year Treasury yield, % | 5.07 | 2026-12-29 | +0.03 | fred |
-| 2-year Treasury yield, % | 4.85 | 2026-12-29 | +0 | fred |
+| Federal funds effective rate, % | 4.14 | 2026-12-30 | +0 | fred |
+| 10-year Treasury yield, % | 5.06 | 2026-12-30 | -0.01 | fred |
+| 2-year Treasury yield, % | 4.83 | 2026-12-30 | -0.02 | fred |
 | Malaysia CPI headline, index 2010=100 | 137.60 | 2026-11-01 | -0.1 | dosm_cpi |
 | Broad US dollar index | 125.37 | 2026-12-24 | -0.3334 | fred |
-| NASDAQ Composite, index level | 24,729.82 | 2026-12-30 | -206.51 | fred |
+| NASDAQ Composite, index level | 24,493.17 | 2026-12-31 | -236.65 | fred |
 | Aluminium, USD per tonne (IMF PCPS via FRED) | 3,091.64 | 2026-11-01 | +30.7629 | fred |
 | S&P 500, index level | 7,331.44 | 2026-12-30 | -61.96 | fred |
-| 10y minus 2y Treasury spread, % | 0.23 | 2026-12-30 | +0.01 | fred |
+| 10y minus 2y Treasury spread, % | 0.23 | 2026-12-31 | +0 | fred |
 | US unemployment rate, % | 4 | 2026-11-01 | -0.1 | fred |
 | CBOE VIX, index | 16.82 | 2026-12-30 | +1.27 | fred |
 
@@ -97,6 +97,10 @@ Generated 2027-01-01 10:08 UTC · slot `all` · 66755 articles in the corpus, 11
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 20:19 | dbnomics | ok | 450 | 0 | 0 | facts 0;  |
+| 20:19 | jin10_flash | degraded | 16 | 16 | 15 | facts 0; window not covered back to 2027-01-01 10:08Z; the oldest item read is 2 |
+| 20:19 | fred | ok | 470 | 0 | 0 | facts 6; release calendar: 'FOMC Press Release' listed on 15 days of the fortnig |
+| 20:19 | fmp | ok | 4076 | 0 | 0 | facts 14; fmp /earnings is outside the plan (HTTP 402); not collected for NVDA,  |
 | 10:08 | finbert_tone | ok | 8 | 0 | 0 | facts 7; scored 15 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized. |
 | 10:08 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
 | 10:08 | twse_openapi | ok | 8 | 0 | 0 | facts 5;  |

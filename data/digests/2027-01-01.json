@@ -1,6 +1,42 @@
 {
   "collection": [
     {
+      "at": "2027-01-01T20:19:27.839890+00:00",
+      "detail": "facts 0; ",
+      "fetched": 450,
+      "kept": 0,
+      "source": "dbnomics",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2027-01-01T20:19:25.346884+00:00",
+      "detail": "facts 0; window not covered back to 2027-01-01 10:08Z; the oldest item read is 2027-01-01 18:08Z, so 8.0h of the window was never served",
+      "fetched": 16,
+      "kept": 16,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 15
+    },
+    {
+      "at": "2027-01-01T20:19:24.212062+00:00",
+      "detail": "facts 6; release calendar: 'FOMC Press Release' listed on 15 days of the fortnight - a daily table, not a scheduled print; not stored as a release",
+      "fetched": 470,
+      "kept": 0,
+      "source": "fred",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2027-01-01T20:19:18.188679+00:00",
+      "detail": "facts 14; fmp /earnings is outside the plan (HTTP 402); not collected for NVDA, AAPL, MSFT",
+      "fetched": 4076,
+      "kept": 0,
+      "source": "fmp",
+      "status": "ok",
+      "stored": 0
+    },
+    {
       "at": "2027-01-01T10:08:37.857391+00:00",
       "detail": "facts 7; scored 15 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 8,
@@ -173,18 +209,18 @@
     }
   ],
   "counts": {
-    "articles": 66755,
+    "articles": 66770,
     "documents": 0,
     "escalated": 8611,
-    "events": 4593,
+    "events": 4596,
     "failed_sweeps": 121,
     "linked": 30837,
-    "observations": 11683,
+    "observations": 11695,
     "series": 31,
-    "sweeps": 2698
+    "sweeps": 2702
   },
   "day": "2027-01-01",
-  "generated_at": "2027-01-01 10:08 UTC",
+  "generated_at": "2027-01-01 20:19 UTC",
   "macro": [
     {
       "change": "0.05",
@@ -228,27 +264,27 @@
     },
     {
       "change": "0",
-      "obs_date": "2026-12-29",
+      "obs_date": "2026-12-30",
       "series_id": "DFF",
       "source": "fred",
       "title": "Federal funds effective rate, %",
       "value": "4.14"
     },
     {
-      "change": "0.03",
-      "obs_date": "2026-12-29",
+      "change": "-0.01",
+      "obs_date": "2026-12-30",
       "series_id": "DGS10",
       "source": "fred",
       "title": "10-year Treasury yield, %",
-      "value": "5.07"
+      "value": "5.06"
     },
     {
-      "change": "0",
-      "obs_date": "2026-12-29",
+      "change": "-0.02",
+      "obs_date": "2026-12-30",
       "series_id": "DGS2",
       "source": "fred",
       "title": "2-year Treasury yield, %",
-      "value": "4.85"
+      "value": "4.83"
     },
     {
       "change": "-0.1",
@@ -267,12 +303,12 @@
       "value": "125.37"
     },
     {
-      "change": "-206.51",
-      "obs_date": "2026-12-30",
+      "change": "-236.65",
+      "obs_date": "2026-12-31",
       "series_id": "NASDAQCOM",
       "source": "fred",
       "title": "NASDAQ Composite, index level",
-      "value": "24,729.82"
+      "value": "24,493.17"
     },
     {
       "change": "30.7629",
@@ -291,8 +327,8 @@
       "value": "7,331.44"
     },
     {
-      "change": "0.01",
-      "obs_date": "2026-12-30",
+      "change": "0",
+      "obs_date": "2026-12-31",
       "series_id": "T10Y2Y",
       "source": "fred",
       "title": "10y minus 2y Treasury spread, %",
@@ -613,7 +649,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-31",
+          "known_at": "2027-01-01",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",
@@ -874,7 +910,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-31",
+          "known_at": "2027-01-01",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",
@@ -1143,7 +1179,7 @@
         },
         {
           "concept": "price_target_consensus",
-          "known_at": "2026-12-31",
+          "known_at": "2027-01-01",
           "label": "target (consensus)",
           "period_end": null,
           "source": "fmp",
