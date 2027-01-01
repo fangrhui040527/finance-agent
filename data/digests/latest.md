@@ -1,26 +1,16 @@
-# Digest 2026-12-31
+# Digest 2027-01-01
 
-Generated 2026-12-31 20:06 UTC · slot `all` · 66187 articles in the corpus, 11618 observations, 4592 events in the fact book.
+Generated 2027-01-01 01:56 UTC · slot `all` · 66612 articles in the corpus, 11671 observations, 4593 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- tone: 10 stories from 9 sources, polarity +0.00, peak intensity 0.33, uncertainty 0.00 · 1 escalated
-- 2026-12-31 ffnews.com — Maybank Security Breach Triggers Surge in Demand for Advanced Cybersecurity Solutions [q 0.65, tone +0.0] ★
-- 2026-12-30 www.nst.com.my — Maybank Singapore cyber incident due to authentication weaknesses [q 1.00, tone +0.0]
-- 2026-12-31 www.thestar.com.my — Maybank Singapore reimburses customers whose funds were transferred without authorisation in cyberattack [q 0.80, tone +0.0]
-- 2026-12-31 www.thestar.com.my — Maybank Singapore hacker exploited online authentication flaws [q 0.80, tone +0.0]
-- 2026-12-30 www.reuters.com — Maybank Singapore cyberattack caused by authentication flaws, central bank says [q 0.80, tone +0.0]
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
 - 2026-12-31 www.briefs.co — Maybank Singapore Hack on Dec. 24 Hit 1,160 Customers; 138 Lost S$227,000 [q 0.65, tone +0.0]
-- 2026-12-31 www.tekedia.com — Maybank Singapore Cyberattack Exposes Banking Authentication Weaknesses, Affects 1,160 Customers [q 0.65, tone +0.0]
-- 2026-12-31 www.remio.ai — Maybank Authentication Flaws Prompt Further Testing [q 0.65, tone +0.0]
 - snapshot: FinBERT headline tone -0.21 (finbert_tone, 2026-12-31)
 
 ### Tenaga (MYX:5347)
-- tone: 2 stories from 2 sources, polarity +1.00, peak intensity 0.00, uncertainty 0.00 · 1 escalated
-- 2026-12-31 www.nst.com.my — MTT Shipping secures TNB Fuel Services' 15-year coal transport contract [q 0.80, tone +1.0] ★
-- 2026-12-31 www.businesstoday.com.my — MTT Shipping Clinches 15-Year Coal Transporting Contract From TNB [q 0.80, tone +1.0] [mention]
-- snapshot: FinBERT headline tone 0.68 (finbert_tone, 2026-12-31)
+- quiet: nothing collected for this name in the window
 
 ### Petronas Chemicals (MYX:5183)
 - quiet: nothing collected for this name in the window
@@ -32,50 +22,47 @@ Generated 2026-12-31 20:06 UTC · slot `all` · 66187 articles in the corpus, 11
 - quiet: nothing collected for this name in the window
 
 ### Genting (MYX:3182)
-- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
-- 2026-12-30 www.casino.org — Resorts World Dumps Genting Rewards for Resorts World Rewards [q 0.65, tone +0.0]
-- snapshot: FinBERT headline tone -0.43 (finbert_tone, 2026-12-31)
+- quiet: nothing collected for this name in the window
 
 ### NVIDIA (XNAS:NVDA)
-- tone: 75 stories from 18 sources, polarity +0.01, peak intensity 0.67, uncertainty 0.13 · 33 escalated
-- 2026-12-31 finance.yahoo.com — What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI? [q 1.00, tone +0.0] ★
-- 2026-12-31 www.thestreet.com — Nvidia-linked stock hits 52-week high despite declining revenue [q 0.85, tone +1.0] ★
-- 2026-12-30 Yahoo — US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry [q 0.85, tone -1.0] ★
-- 2026-12-30 Yahoo — Nvidia Just Hit a Reality Check: Backlog vs. Circular AI Funding in 2027 [q 0.85, tone +0.0] ★
-- 2026-12-30 247wallst.com — Where Investors Are Moving Their Money After Bitcoin Just Crashed From $120K to $48K [q 0.85, tone -1.0] ★
-- 2026-12-30 Yahoo — Nvidia’s AI dominance will be tested as Jensen Huang battles mounting political troubles [q 0.85, tone +0.0] ★
-- 2026-12-30 Yahoo — Did The Market Get Marvell Stock Right? [q 0.85, tone +1.0] ★
-- 2026-12-30 Yahoo — SpaceX Is Down 32% From Its June High. What Will It Take to Get Back to $220? [q 0.85, tone +0.0] ★
-- snapshot: P/E (ttm) 14.86 (finnhub, 2026-12-31) · P/B 28.81 (finnhub, 2026-12-31) · EPS (ttm) 9.31 (finnhub, 2026-12-31) · dividend yield 0.03 (finnhub, 2026-12-31) · beta 2.38 (finnhub, 2026-12-31) · 52w high 243.37 (finnhub, 2026-12-31) · 52w low 118.25 (finnhub, 2026-12-31) · target (consensus) 234.34 (fmp, 2026-12-31) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.41 (marketaux_news, 2026-12-31) · FinBERT headline tone 0.38 (finbert_tone, 2026-12-31) · revenue (last quarter) 115.84bn (sec_xbrl, 2026-12-09) · net income (last quarter) 65.29bn (sec_xbrl, 2026-12-09) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
+- tone: 57 stories from 21 sources, polarity -0.04, peak intensity 0.33, uncertainty 0.12 · 24 escalated
+- 2026-12-31 finance.yahoo.com — Nvidia closes 2026 down 28%, erases $1.3 trillion in value [q 1.00, tone -1.0] ★
+- 2026-12-31 finance.yahoo.com — Is T. Rowe Price Group (TROW) Below Fair Value On Weaker Momentum? [q 1.00, tone -0.3] ★
+- 2026-12-31 finance.yahoo.com — /C O R R E C T I O N - SimForge, Inc/ [q 1.00, tone +0.0] ★
+- 2026-12-31 Yahoo — Can the S&P 500 (SPX) Hit 8,800 in 2027? Here’s Why Evercore Sees Growth Stocks and NVDA Leading [q 0.85, tone +1.0] ★
+- 2026-12-31 Yahoo — Applied Optoelectronics Is Down 30% in a Month. What Will It Take to Get AAOI Stock Back to $42? [q 0.85, tone -1.0] ★
+- 2026-12-31 Yahoo — FTSE 100 beats Wall Street as Nvidia scandal roils tech sector [q 0.85, tone +1.0] ★
+- 2026-12-31 Yahoo — Dell Is Down 40% From Its September High. What Will It Take to Get Back to $590? [q 0.85, tone +0.0] ★
+- 2026-12-31 financefeeds.com — Nvidia Stock and the Chip Export Law: What Changes Friday [q 0.85, tone -1.0] ★
+- snapshot: P/E (ttm) 14.50 (finnhub, 2027-01-01) · P/B 28.81 (finnhub, 2027-01-01) · EPS (ttm) 9.31 (finnhub, 2027-01-01) · dividend yield 0.03 (finnhub, 2027-01-01) · beta 2.39 (finnhub, 2027-01-01) · 52w high 243.37 (finnhub, 2027-01-01) · 52w low 118.25 (finnhub, 2027-01-01) · target (consensus) 234.34 (fmp, 2026-12-31) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.14 (marketaux_news, 2027-01-01) · FinBERT headline tone 0.05 (finbert_tone, 2027-01-01) · revenue (last quarter) 115.84bn (sec_xbrl, 2026-12-09) · net income (last quarter) 65.29bn (sec_xbrl, 2026-12-09) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
 
 ### Apple (XNAS:AAPL)
-- tone: 42 stories from 28 sources, polarity +0.02, peak intensity 0.67, uncertainty 0.09 · 11 escalated
-- 2026-12-30 seekingalpha.com — Wall Street Breakfast Podcast: Google Says Hacker Stole Gemini Code [q 1.00, tone +1.0] ★
-- 2026-12-30 247wallst.com — Where Investors Are Moving Their Money After Bitcoin Just Crashed From $120K to $48K [q 0.85, tone -1.0] ★
-- 2026-12-30 financefeeds.com — Nasdaq Today: Early Gain Gone Before the Fed Minutes [q 0.85, tone -1.0] ★
-- 2026-12-30 finance.yahoo.com — Apple's memory costs are surging — why that's a warning for Micron and Samsung [q 0.80, tone -1.0] ★
-- 2026-12-30 finance.yahoo.com — Opinion: AI Will Create Companies “Bigger Than Apple, Bigger Than NVIDIA.” Today’s Giants Aren’t Guaranteed to Stay on Top [q 0.80, tone +0.0] ★
-- 2026-12-30 fourweekmba.com — Will Apple Split Its Stock Again? No Plan Named; Near $339 [q 0.65, tone +0.0] ★
-- 2026-12-30 www.thestreet.com — Your Apple iPhone upgrade may soon get more expensive [q 0.65, tone +1.0] ★
-- 2026-12-30 www.marketbeat.com — Apple Heads Into 2027 With Strong Momentum—and an Even Higher Bar to Clear [q 0.65, tone +1.0] ★
-- event 2026-12-30 insider_filing — 4: FORM 4 (edgar)
+- tone: 35 stories from 24 sources, polarity +0.09, peak intensity 0.33, uncertainty 0.17 · 10 escalated
+- 2027-01-01 finance.yahoo.com — Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory [q 1.00, tone +1.0] ★
+- 2026-12-31 finance.yahoo.com — Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple [q 0.80, tone +0.0] ★
+- 2026-12-31 news.lavx.hu — Apple stock closes 2026 up 24%, beats Magnificent Seven peers [q 0.65, tone +1.0] ★
+- 2026-12-31 www.theapplepost.com — Apple shares four Final Cut Pro and Logic Pro video tutorials for Mac [q 0.65, tone -1.0] ★
+- 2026-12-31 www.barchart.com — Apple Is Paying Up for Memory Chips. Here’s Why Its Services Business Matters More Than Ever. [q 0.65, tone +1.0] ★
+- 2026-12-31 www.phonearena.com — I think the iPhone Air 2 could beat the Pro models, Apple just needs to market it correctly [q 0.65, tone +1.0] ★
+- 2026-12-31 pluang.com — Jim Cramer says Apple’s 2016 slump showed why i... [q 0.65, tone +0.0] ★
+- 2026-12-31 tradersunion.com — Apple stock outlook: Range-bound trading likely with downside risk as sellers maintain control [q 0.65, tone +0.0] ★
 - upcoming 2027-01-27 earnings_result — Q1 2027 results (finnhub)
 - earnings date: 2027-01-27 (finnhub)
-- snapshot: P/E (ttm) 37.76 (finnhub, 2026-12-31) · P/B 44.06 (finnhub, 2026-12-31) · EPS (ttm) 8.97 (finnhub, 2026-12-31) · dividend yield 0.51 (finnhub, 2026-12-31) · beta 1.10 (finnhub, 2026-12-31) · 52w high 360.83 (finnhub, 2026-12-31) · 52w low 243.42 (finnhub, 2026-12-31) · target (consensus) 343.70 (fmp, 2026-12-31) · analysts: buy 21 (finnhub, 2026-12-02) · analysts: hold 13 (finnhub, 2026-12-02) · analysts: sell 3 (finnhub, 2026-12-02) · vendor sentiment -0.23 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.09 (marketaux_news, 2026-12-31) · FinBERT headline tone 0.27 (finbert_tone, 2026-12-31) · revenue (last quarter) 114.48bn (sec_xbrl, 2026-11-03) · net income (last quarter) 30.71bn (sec_xbrl, 2026-11-03) · last EPS surprise % 3.64 (finnhub, 2026-11-08)
+- snapshot: P/E (ttm) 37.38 (finnhub, 2027-01-01) · P/B 44.06 (finnhub, 2027-01-01) · EPS (ttm) 8.97 (finnhub, 2027-01-01) · dividend yield 0.51 (finnhub, 2027-01-01) · beta 1.10 (finnhub, 2027-01-01) · 52w high 360.83 (finnhub, 2027-01-01) · 52w low 243.42 (finnhub, 2027-01-01) · target (consensus) 343.70 (fmp, 2026-12-31) · analysts: buy 21 (finnhub, 2026-12-02) · analysts: hold 13 (finnhub, 2026-12-02) · analysts: sell 3 (finnhub, 2026-12-02) · vendor sentiment -0.23 (alphavantage_news, 2026-10-06) · Marketaux sentiment -0.01 (marketaux_news, 2027-01-01) · FinBERT headline tone 0.14 (finbert_tone, 2027-01-01) · revenue (last quarter) 114.48bn (sec_xbrl, 2026-11-03) · net income (last quarter) 30.71bn (sec_xbrl, 2026-11-03) · last EPS surprise % 3.64 (finnhub, 2026-11-08)
 
 ### Microsoft (XNAS:MSFT)
-- tone: 43 stories from 21 sources, polarity +0.09, peak intensity 0.33, uncertainty 0.20 · 15 escalated
-- 2026-12-30 seekingalpha.com — Microsoft's Valuation Has Compressed For Good Reason [q 1.00, tone +1.0] ★
-- 2026-12-30 www.tikr.com — Applied Digital Is the Real Winner in CoreWeave’s Takeover Talk. Here’s the $11 Billion Reason [q 0.85, tone +1.0] ★
-- 2026-12-30 www.benzinga.com — Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street [q 0.85, tone +0.0] ★
-- 2026-12-30 Yahoo — Oracle vs Microsoft: comparing AI valuations and investment cases [q 0.85, tone +1.0] ★
-- 2026-12-30 Yahoo — Opinion: The March Quarter Is the One to Be “So Scared About,” per Dan Niles. Nvidia’s Dip Isn’t Done [q 0.85, tone +1.0] ★
-- 2026-12-30 Yahoo — Forget CoreWeave: Galaxy Digital Has More to Gain From the Takeover Case [q 0.85, tone +1.0] ★
-- 2026-12-30 fourweekmba.com — Will Microsoft Split Its Stock? 1 Share of 1986 Is Now 288 [q 0.65, tone +0.0] ★
-- 2026-12-30 www.tikr.com — Opinion: Anthropic “Is Going to Be Worth More” Than OpenAI, per Scott Galloway. Microsoft Holds the Weaker Stake [q 0.65, tone -1.0] ★
+- tone: 26 stories from 17 sources, polarity -0.03, peak intensity 0.00, uncertainty 0.07 · 7 escalated
+- 2026-12-31 finance.yahoo.com — The Fund Liquidated Microsoft Corporation (MSFT) Following Concerns Over Aggressive Data Center Capex Accounting [q 1.00, tone -1.0] ★
+- 2026-12-31 Yahoo — Tesla’s (TSLA) Global EV and Charging Infrastructure Supports Its Competitive Position [q 0.85, tone +0.3] ★
+- 2026-12-31 Yahoo — Who Will Use The 100,000 Robots Made Next Year? [q 0.85, tone +0.0] ★
+- 2026-12-31 finance.yahoo.com — Microsoft Corporation (MSFT) Beats Expectations, Powered by Cloud Momentum [q 0.80, tone +1.0] ★
+- 2026-12-31 www.tikr.com — Opinion: “The Next Bailout” Will Be for Altman, Huang and Nadella, per Scott Galloway. Nvidia and Microsoft Holders Should Worry [q 0.65, tone +0.0] ★
+- 2026-12-31 www.yahoo.com — Microsoft AI CEO shares his 2027 predictions, warning of 'alien intelligence' [q 0.65, tone -1.0] ★
+- 2026-12-31 tradersunion.com — Microsoft stock forecast: Neutral momentum points to consolidation above $454.31 support [q 0.65, tone +0.0] ★
+- 2026-12-31 finance.yahoo.com — NexusTek Earns Microsoft Secure AI Productivity Advanced Specialization [q 1.00, tone +0.0]
 - upcoming 2027-01-26 earnings_result — Q2 2027 results (finnhub)
 - earnings date: 2027-01-26 (finnhub)
-- snapshot: P/E (ttm) 24.05 (finnhub, 2026-12-31) · P/B 6.26 (finnhub, 2026-12-31) · EPS (ttm) 19.15 (finnhub, 2026-12-31) · dividend yield 0.79 (finnhub, 2026-12-31) · beta 1.07 (finnhub, 2026-12-31) · 52w high 559.15 (finnhub, 2026-12-31) · 52w low 349.20 (finnhub, 2026-12-31) · target (consensus) 617.97 (fmp, 2026-12-31) · analysts: buy 40 (finnhub, 2026-12-02) · analysts: hold 2 (finnhub, 2026-12-02) · analysts: sell 0 (finnhub, 2026-12-02) · vendor sentiment 0.29 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.33 (marketaux_news, 2026-12-31) · FinBERT headline tone 0.05 (finbert_tone, 2026-12-31) · revenue (last quarter) 92.28bn (sec_xbrl, 2026-10-28) · net income (last quarter) 36.63bn (sec_xbrl, 2026-10-28) · last EPS surprise % 1.53 (finnhub, 2026-10-28)
+- snapshot: P/E (ttm) 24.06 (finnhub, 2027-01-01) · P/B 6.26 (finnhub, 2027-01-01) · EPS (ttm) 19.15 (finnhub, 2027-01-01) · dividend yield 0.79 (finnhub, 2027-01-01) · beta 1.07 (finnhub, 2027-01-01) · 52w high 559.15 (finnhub, 2027-01-01) · 52w low 349.20 (finnhub, 2027-01-01) · target (consensus) 617.97 (fmp, 2026-12-31) · analysts: buy 40 (finnhub, 2026-12-02) · analysts: hold 2 (finnhub, 2026-12-02) · analysts: sell 0 (finnhub, 2026-12-02) · vendor sentiment 0.29 (alphavantage_news, 2026-10-06) · Marketaux sentiment -0.10 (marketaux_news, 2027-01-01) · FinBERT headline tone 0.13 (finbert_tone, 2027-01-01) · revenue (last quarter) 92.28bn (sec_xbrl, 2026-10-28) · net income (last quarter) 36.63bn (sec_xbrl, 2026-10-28) · last EPS surprise % 1.53 (finnhub, 2026-10-28)
 
 ## Macro
 
@@ -102,29 +89,15 @@ Generated 2026-12-31 20:06 UTC · slot `all` · 66187 articles in the corpus, 11
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
-| 20:06 | dbnomics | ok | 450 | 0 | 0 | facts 0;  |
-| 20:06 | jin10_flash | degraded | 19 | 19 | 17 | facts 0; window not covered back to 2026-12-31 17:14Z; the oldest item read is 2 |
-| 20:06 | fred | ok | 466 | 0 | 0 | facts 11; release calendar: 'FOMC Press Release' listed on 15 days of the fortni |
-| 20:06 | fmp | ok | 4074 | 0 | 0 | facts 12; fmp /earnings is outside the plan (HTTP 402); not collected for NVDA,  |
-| 17:14 | finbert_tone | ok | 12 | 0 | 0 | facts 8; scored 20 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized. |
-| 17:14 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
-| 17:14 | twse_openapi | ok | 8 | 0 | 0 | facts 5;  |
-| 17:14 | jin10_flash | degraded | 15 | 15 | 15 | facts 0; window not covered back to 2026-12-31 01:43Z; the oldest item read is 2 |
-| 17:14 | bnm_opr | ok | 12 | 0 | 0 | facts 0;  |
-| 17:14 | nst_business | degraded | 150 | 146 | 131 | window overflow: all 150 dated items are newer than the window's start (2026-12- |
-| 17:14 | fmt_business | degraded | 50 | 50 | 48 | window overflow: all 50 dated items are newer than the window's start (2026-12-3 |
-| 17:14 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Genting, Maybank, Tenaga, Petronas Chemicals, IHH, Press Metal |
-| 17:14 | google_news | ok | 34 | 32 | 23 | read but empty: Petronas Chemicals; named the company: 11 of 32 (lowest: Genting |
-| 17:14 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
-| 01:43 | finbert_tone | ok | 12 | 0 | 0 | facts 12; scored 217 titles with Xenova/finbert@8f269abebfdd onnx/model_quantize |
-| 01:43 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
-| 01:43 | jin10_flash | degraded | 16 | 13 | 11 | facts 0; window not covered back to 2026-12-30 19:51Z; the oldest item read is 2 |
-| 01:43 | marketaux_news | ok | 16 | 16 | 14 | facts 6;  |
-| 01:43 | finnhub | ok | 250 | 229 | 143 | facts 39;  |
-| 01:43 | edgar | ok | 1 | 0 | 0 | facts 1;  |
-| 01:43 | yahoo_rss | ok | 60 | 59 | 32 | named the company: 28 of 59 (lowest: Microsoft 8/20, NVIDIA 10/20, Apple 10/19) |
-| 01:43 | google_news | ok | 197 | 164 | 148 | named the company: 149 of 164 (lowest: Apple 52/58, NVIDIA 53/59, Microsoft 44/4 |
-| 01:42 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
+| 01:55 | finbert_tone | ok | 8 | 0 | 0 | facts 8; scored 174 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
+| 01:55 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
+| 01:55 | jin10_flash | degraded | 15 | 15 | 15 | facts 0; window not covered back to 2026-12-31 20:06Z; the oldest item read is 2 |
+| 01:55 | marketaux_news | ok | 14 | 14 | 12 | facts 6;  |
+| 01:55 | finnhub | ok | 231 | 190 | 103 | facts 40;  |
+| 01:54 | edgar | ok | 0 | 0 | 0 | facts 0;  |
+| 01:54 | yahoo_rss | ok | 60 | 56 | 35 | named the company: 29 of 56 (lowest: Microsoft 7/16, Apple 10/20, NVIDIA 12/20) |
+| 01:54 | google_news | ok | 162 | 131 | 114 | named the company: 112 of 131 (lowest: Microsoft 32/41, Apple 33/39, NVIDIA 47/5 |
+| 01:54 | gdelt | ok | 250 | 148 | 146 | grouped 3 names per request; 1 request; read but empty: Microsoft; named the com |
 
 ---
 
