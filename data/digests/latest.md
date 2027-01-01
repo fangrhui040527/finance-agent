@@ -1,16 +1,21 @@
 # Digest 2027-01-01
 
-Generated 2027-01-01 01:56 UTC · slot `all` · 66612 articles in the corpus, 11671 observations, 4593 events in the fact book.
+Generated 2027-01-01 10:08 UTC · slot `all` · 66755 articles in the corpus, 11683 observations, 4593 events in the fact book.
 
 ## The book
 
 ### Maybank (MYX:1155)
-- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- tone: 4 stories from 4 sources, polarity -0.25, peak intensity 0.00, uncertainty 0.00 · 1 escalated
+- 2027-01-01 finance.biggo.com — Singapore Regulators Pin S$227,000 Maybank Breach on Two Authentication Failures [q 0.65, tone -1.0] ★
+- 2027-01-01 www.ad-hoc-news.de — Maybank stock faces scrutiny after Singapore cyber incident [q 0.65, tone +0.0]
+- 2027-01-01 www.tipranks.com — Maybank International (L) Ltd Commences Members’ Voluntary Winding-Up [q 0.65, tone +0.0]
 - 2026-12-31 www.briefs.co — Maybank Singapore Hack on Dec. 24 Hit 1,160 Customers; 138 Lost S$227,000 [q 0.65, tone +0.0]
-- snapshot: FinBERT headline tone -0.21 (finbert_tone, 2026-12-31)
+- snapshot: FinBERT headline tone -0.37 (finbert_tone, 2027-01-01)
 
 ### Tenaga (MYX:5347)
-- quiet: nothing collected for this name in the window
+- tone: 1 stories from 1 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2026-12-31 www.thestar.com.my — MTT Shipping bags 15-year job from TNB [q 0.80, tone +0.0] [mention]
+- snapshot: FinBERT headline tone 0.53 (finbert_tone, 2027-01-01)
 
 ### Petronas Chemicals (MYX:5183)
 - quiet: nothing collected for this name in the window
@@ -22,7 +27,10 @@ Generated 2027-01-01 01:56 UTC · slot `all` · 66612 articles in the corpus, 11
 - quiet: nothing collected for this name in the window
 
 ### Genting (MYX:3182)
-- quiet: nothing collected for this name in the window
+- tone: 2 stories from 2 sources, polarity +0.00, peak intensity 0.00, uncertainty 0.00 · 0 escalated
+- 2027-01-01 www.thestar.com.my — Woman killed, three trapped after Genting tour bus overturns [q 0.80, tone +0.0]
+- 2027-01-01 www.ad-hoc-news.de — Genting stock prices RM1.3 billion rights issue for debt relief [q 0.65, tone +0.0]
+- snapshot: FinBERT headline tone -0.33 (finbert_tone, 2027-01-01)
 
 ### NVIDIA (XNAS:NVDA)
 - tone: 57 stories from 21 sources, polarity -0.04, peak intensity 0.33, uncertainty 0.12 · 24 escalated
@@ -89,6 +97,16 @@ Generated 2027-01-01 01:56 UTC · slot `all` · 66612 articles in the corpus, 11
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 10:08 | finbert_tone | ok | 8 | 0 | 0 | facts 7; scored 15 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized. |
+| 10:08 | eodhd | ok | 0 | 0 | 0 | skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, U |
+| 10:08 | twse_openapi | ok | 8 | 0 | 0 | facts 5;  |
+| 10:08 | jin10_flash | degraded | 21 | 21 | 21 | facts 0; window not covered back to 2027-01-01 01:55Z; the oldest item read is 2 |
+| 10:08 | bnm_opr | ok | 6 | 0 | 0 | facts 0;  |
+| 10:08 | nst_business | degraded | 80 | 77 | 72 | page 2 starts 4.6h before page 1 ends (2027-01-01 00:39Z under 2027-01-01 05:13Z |
+| 10:08 | fmt_business | ok | 29 | 29 | 29 |  |
+| 10:08 | yahoo_rss | ok | 0 | 0 | 0 | read but empty: Press Metal, Genting, Maybank, Tenaga, Petronas Chemicals, IHH |
+| 10:08 | google_news | ok | 24 | 22 | 21 | read but empty: Press Metal; named the company: 7 of 22 (lowest: IHH 0/1, Petron |
+| 10:08 | gdelt | throttled | 0 | 0 | 0 | throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch f |
 | 01:55 | finbert_tone | ok | 8 | 0 | 0 | facts 8; scored 174 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
 | 01:55 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
 | 01:55 | jin10_flash | degraded | 15 | 15 | 15 | facts 0; window not covered back to 2026-12-31 20:06Z; the oldest item read is 2 |

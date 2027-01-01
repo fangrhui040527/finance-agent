@@ -1,6 +1,96 @@
 {
   "collection": [
     {
+      "at": "2027-01-01T10:08:37.857391+00:00",
+      "detail": "facts 7; scored 15 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 8,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2027-01-01T10:08:37.122353+00:00",
+      "detail": "skipped: eodhd: no name in this slot is on the free plan (free (2 names a day, US only, rotated)); nothing was asked. The EODHD Fundamentals plan covers KLSE and TW.",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2027-01-01T10:08:37.120383+00:00",
+      "detail": "facts 5; ",
+      "fetched": 8,
+      "kept": 0,
+      "source": "twse_openapi",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2027-01-01T10:08:31.854431+00:00",
+      "detail": "facts 0; window not covered back to 2027-01-01 01:55Z; the oldest item read is 2027-01-01 09:10Z, so 7.3h of the window was never served",
+      "fetched": 21,
+      "kept": 21,
+      "source": "jin10_flash",
+      "status": "degraded",
+      "stored": 21
+    },
+    {
+      "at": "2027-01-01T10:08:30.255609+00:00",
+      "detail": "facts 0; ",
+      "fetched": 6,
+      "kept": 0,
+      "source": "bnm_opr",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2027-01-01T10:08:27.593947+00:00",
+      "detail": "page 2 starts 4.6h before page 1 ends (2027-01-01 00:39Z under 2027-01-01 05:13Z): the items between were served by neither",
+      "fetched": 80,
+      "kept": 77,
+      "source": "nst_business",
+      "status": "degraded",
+      "stored": 72
+    },
+    {
+      "at": "2027-01-01T10:08:24.551212+00:00",
+      "detail": "",
+      "fetched": 29,
+      "kept": 29,
+      "source": "fmt_business",
+      "status": "ok",
+      "stored": 29
+    },
+    {
+      "at": "2027-01-01T10:08:23.786460+00:00",
+      "detail": "read but empty: Press Metal, Genting, Maybank, Tenaga, Petronas Chemicals, IHH",
+      "fetched": 0,
+      "kept": 0,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2027-01-01T10:08:23.027484+00:00",
+      "detail": "read but empty: Press Metal; named the company: 7 of 22 (lowest: IHH 0/1, Petronas Chemicals 0/2, Genting 2/9)",
+      "fetched": 24,
+      "kept": 22,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 21
+    },
+    {
+      "at": "2027-01-01T10:08:21.033929+00:00",
+      "detail": "throttled: no name could be read (3 failed, 0 not reached). First: GDELT fetch failed: HTTP Error 429: Too Many Requests; grouped 3 names per request; 1 request (HTTP 429 on request 1: the rest of the slot is deferred, not asked); deferred: Tenaga, Petronas Chemicals, IHH",
+      "fetched": 0,
+      "kept": 0,
+      "source": "gdelt",
+      "status": "throttled",
+      "stored": 0
+    },
+    {
       "at": "2027-01-01T01:55:13.129306+00:00",
       "detail": "facts 8; scored 174 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
       "fetched": 8,
@@ -83,18 +173,18 @@
     }
   ],
   "counts": {
-    "articles": 66612,
+    "articles": 66755,
     "documents": 0,
-    "escalated": 8610,
+    "escalated": 8611,
     "events": 4593,
     "failed_sweeps": 121,
-    "linked": 30831,
-    "observations": 11671,
+    "linked": 30837,
+    "observations": 11683,
     "series": 31,
-    "sweeps": 2688
+    "sweeps": 2698
   },
   "day": "2027-01-01",
-  "generated_at": "2027-01-01 01:56 UTC",
+  "generated_at": "2027-01-01 10:08 UTC",
   "macro": [
     {
       "change": "0.05",
@@ -228,21 +318,60 @@
   "names": [
     {
       "earnings": [],
-      "escalated": 0,
+      "escalated": 1,
       "events": [],
       "instrument_id": "MYX:1155",
       "label": "Maybank",
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-31",
+          "known_at": "2027-01-01",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-31",
+          "period_end": "2027-01-01",
           "source": "finbert_tone",
-          "value": "-0.21"
+          "value": "-0.37"
         }
       ],
       "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12OFg0SndiRDgtWjNYQ2gxOS00Z0w4cU8tS0hvODJxMmVveTdvaDJybVVEWENEZzVGUExxc0tYOHlQQUF5THljWm1NejI5MS1oZ2EtYk5UMzRiaXhwWEdzbm5taEIzNjllV2VlLVU2bzd1N3JmQ1E?oc=5",
+          "domain": "finance.biggo.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2027-01-01T09:55:00+00:00",
+          "quality": 0.65,
+          "title": "Singapore Regulators Pin S$227,000 Maybank Breach on Two Authentication Failures",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYjFoWndsRXEzc3lEcE1BV2tBa2hoc0lpTmtLOFYxUXZNRkU3Y3dMMHNQRzR3OVBVeWgxdGRFc1lfZTJubjE2RHlRLTZDQi0wWVRnZUFQWjlkQjZyM0xzZFlzLXQxcnhaMEFKYU9mSmg2cVhzMDZHVWlWNWJQa0UwVm41b3JfX0RWak9jckYzTm5iaWRSRTZQLTVoaVZ3M1dITlA0YjNPUWgyZ1hxY1lNUkdGR3BVYk9aRlE?oc=5",
+          "domain": "www.ad-hoc-news.de",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2027-01-01T01:52:16+00:00",
+          "quality": 0.65,
+          "title": "Maybank stock faces scrutiny after Singapore cyber incident",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUFVFemhIbFJlYld4clhYM0pzY1VaRm95UVJRenY4N1Z2Q1pqampCRzlsSTRWSzBhS0xLOGNKY3Bubko3TDdhRWUwUkllNlNxcW5HbVRnUGJRbDVEaWZzS1c2SEFIRDFrQmpaSVhjX3RuZnNDSDFXdTlIRGV4V0htVEZ5b1lyb0MwS3NKRlQ1N3k5OXEwOHdxZk1pa3JZZ0lUTXlLOW5HTjM3c3ZydjdONUFQbG1wYVMtekE?oc=5",
+          "domain": "www.tipranks.com",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2027-01-01T01:38:02+00:00",
+          "quality": 0.65,
+          "title": "Maybank International (L) Ltd Commences Members\u2019 Voluntary Winding-Up",
+          "uncertainty": 0.0
+        },
         {
           "day": null,
           "doc_id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdUo1cTVNMENGWXJldVh3a3BsanVuNVczSFRiY0t4YmpobHgwdGpZVXFWV2VCM1NNOWxGVjA0SWE3Y2lVMWpzY2ZWNjktaXEwZS16c2RXbU5RWnZyLS1PY3VBTjhyZzl5NDRDVDhmVFRiYUNrNEZsV1hNN1c2WTNpUEROV2J2QzA1LWlKc1kxN05RZw?oc=5",
@@ -259,9 +388,9 @@
       ],
       "tone": {
         "intensity_max": 0.0,
-        "n": 1,
-        "polarity_mean": 0.0,
-        "sources": 1,
+        "n": 4,
+        "polarity_mean": -0.25,
+        "sources": 4,
         "uncertainty_mean": 0.0
       },
       "upcoming": []
@@ -275,15 +404,35 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-31",
+          "known_at": "2027-01-01",
           "label": "FinBERT headline tone",
           "period_end": "2026-12-31",
           "source": "finbert_tone",
-          "value": "0.68"
+          "value": "0.53"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMzZGSU9qSXp6WEN5QjQ2WlV6RUdZNHUwTldQVXlZWldPTTFrLW81Wnd4cDIzcW5WbnlnbkpaWmhQdXVPTEcwMHFtd3gyeVRXQWU5RGVaSTB2TVZkR3dNcVR1T3ZvUWZKQW54cHhGcklHODVxRHpaT2FZTW1CQVpBRTROWk81c1VNWXhHbEFiZnZoR1BONHRtUFJONHFFcjRM?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "mention",
+          "polarity": 0.0,
+          "published_at": "2026-12-31T21:03:58+00:00",
+          "quality": 0.8,
+          "title": "MTT Shipping bags 15-year job from TNB",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 1,
+        "polarity_mean": 0.0,
+        "sources": 1,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
@@ -355,15 +504,48 @@
       "snapshot": [
         {
           "concept": "finbert_sentiment",
-          "known_at": "2026-12-31",
+          "known_at": "2027-01-01",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-30",
+          "period_end": "2027-01-01",
           "source": "finbert_tone",
-          "value": "-0.43"
+          "value": "-0.33"
         }
       ],
-      "stories": [],
-      "tone": {},
+      "stories": [
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOHVnUEJEWkxfYV92QlZBUXNJRlF2TkM5MHB5RUlWQm9WUGJoLVh1aFdKa0k5OUl1dW94alJsUjhLS0l3XzV2V2RzOVViWjd6YkMxRWVUVkpkbGl5QkJVVTdQZzRZZUJOQi05QjFZaGtodmVfdVVlV2lOV0paYnFtejVDSVBaeW80ajlDOFZmMlVVUmJLV0F0QlhxQTNpb19zU2MyaUZudG1nSFVtanc?oc=5",
+          "domain": "www.thestar.com.my",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2027-01-01T07:36:00+00:00",
+          "quality": 0.8,
+          "title": "Woman killed, three trapped after Genting tour bus overturns",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVW9zZXZicGpGaU1iRldKWXZIYXg5eFRwME1KY0lVQUJyTlZYNE9tUmIxd3VJTm8xeFJxMEhHdXZ2elNlOEVYQnM0eVdLSmtncGFIak5LVlRDcWJDTjBQejRsbWZTakRzWFc4Mm55eGdmZDJtZTZGNFNtbzFzS2hXbHVCNDk2VDAtVXFKQlB5a2RhNThSbnV2NmJXaUcyS25MYjlYSUNsUlR6enJ1LTRiZ0YtLW1hcFNUMUsxUm9Sbw?oc=5",
+          "domain": "www.ad-hoc-news.de",
+          "escalated": false,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2027-01-01T01:12:27+00:00",
+          "quality": 0.65,
+          "title": "Genting stock prices RM1.3 billion rights issue for debt relief",
+          "uncertainty": 0.0
+        }
+      ],
+      "tone": {
+        "intensity_max": 0.0,
+        "n": 2,
+        "polarity_mean": 0.0,
+        "sources": 2,
+        "uncertainty_mean": 0.0
+      },
       "upcoming": []
     },
     {
