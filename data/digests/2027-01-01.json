@@ -1,6 +1,87 @@
 {
   "collection": [
     {
+      "at": "2027-01-01T22:36:09.946288+00:00",
+      "detail": "facts 6; scored 101 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized.onnx",
+      "fetched": 6,
+      "kept": 0,
+      "source": "finbert_tone",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2027-01-01T22:36:09.015778+00:00",
+      "detail": "skipped: every asked name was refused: outside the plan or over today's credits (XNAS:NVDA, XNAS:AAPL)",
+      "fetched": 0,
+      "kept": 0,
+      "source": "eodhd",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2027-01-01T22:36:08.611366+00:00",
+      "detail": "facts 0; ",
+      "fetched": 17,
+      "kept": 17,
+      "source": "jin10_flash",
+      "status": "ok",
+      "stored": 17
+    },
+    {
+      "at": "2027-01-01T22:36:07.495085+00:00",
+      "detail": "facts 6; ",
+      "fetched": 4,
+      "kept": 4,
+      "source": "marketaux_news",
+      "status": "ok",
+      "stored": 3
+    },
+    {
+      "at": "2027-01-01T22:36:06.183021+00:00",
+      "detail": "facts 0; ",
+      "fetched": 119,
+      "kept": 101,
+      "source": "finnhub",
+      "status": "ok",
+      "stored": 44
+    },
+    {
+      "at": "2027-01-01T22:36:03.412113+00:00",
+      "detail": "facts 0; ",
+      "fetched": 0,
+      "kept": 0,
+      "source": "edgar",
+      "status": "ok",
+      "stored": 0
+    },
+    {
+      "at": "2027-01-01T22:36:02.922003+00:00",
+      "detail": "named the company: 18 of 55 (lowest: Microsoft 6/20, NVIDIA 6/18, Apple 6/17)",
+      "fetched": 55,
+      "kept": 55,
+      "source": "yahoo_rss",
+      "status": "ok",
+      "stored": 24
+    },
+    {
+      "at": "2027-01-01T22:36:01.552968+00:00",
+      "detail": "named the company: 78 of 95 (lowest: Microsoft 15/21, Apple 27/32, NVIDIA 36/42)",
+      "fetched": 114,
+      "kept": 95,
+      "source": "google_news",
+      "status": "ok",
+      "stored": 72
+    },
+    {
+      "at": "2027-01-01T22:35:57.871779+00:00",
+      "detail": "grouped 3 names per request; 1 request; named the company: 14 of 132 (lowest: NVIDIA + Apple + Microsoft 14/132)",
+      "fetched": 250,
+      "kept": 132,
+      "source": "gdelt",
+      "status": "ok",
+      "stored": 126
+    },
+    {
       "at": "2027-01-01T20:19:27.839890+00:00",
       "detail": "facts 0; ",
       "fetched": 450,
@@ -209,18 +290,18 @@
     }
   ],
   "counts": {
-    "articles": 66770,
+    "articles": 67056,
     "documents": 0,
-    "escalated": 8611,
+    "escalated": 8643,
     "events": 4596,
     "failed_sweeps": 121,
-    "linked": 30837,
-    "observations": 11695,
+    "linked": 30939,
+    "observations": 11707,
     "series": 31,
-    "sweeps": 2702
+    "sweeps": 2711
   },
   "day": "2027-01-01",
-  "generated_at": "2027-01-01 20:19 UTC",
+  "generated_at": "2027-01-01 22:36 UTC",
   "macro": [
     {
       "change": "0.05",
@@ -586,7 +667,7 @@
     },
     {
       "earnings": [],
-      "escalated": 24,
+      "escalated": 42,
       "events": [],
       "instrument_id": "XNAS:NVDA",
       "label": "NVIDIA",
@@ -691,17 +772,17 @@
           "concept": "mx_news_sentiment",
           "known_at": "2027-01-01",
           "label": "Marketaux sentiment",
-          "period_end": "2026-12-31",
+          "period_end": "2027-01-01",
           "source": "marketaux_news",
-          "value": "0.14"
+          "value": "0.27"
         },
         {
           "concept": "finbert_sentiment",
           "known_at": "2027-01-01",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-31",
+          "period_end": "2027-01-01",
           "source": "finbert_tone",
-          "value": "0.05"
+          "value": "0.06"
         },
         {
           "concept": "revenue",
@@ -729,6 +810,19 @@
         }
       ],
       "stories": [
+        {
+          "day": null,
+          "doc_id": "https://finance.yahoo.com/markets/stocks/articles/3-rare-earth-stocks-us-170858900.html?.tsrc=rss",
+          "domain": "finance.yahoo.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2027-01-01T17:08:58+00:00",
+          "quality": 1.0,
+          "title": "3 Rare Earth Stocks as US Supply Chains Shift Away From China",
+          "uncertainty": 0.13020833333333334
+        },
         {
           "day": null,
           "doc_id": "https://finance.yahoo.com/markets/stocks/articles/nvidia-closes-2026-down-28-213814032.html?.tsrc=rss",
@@ -770,76 +864,63 @@
         },
         {
           "day": null,
-          "doc_id": "finnhub:144971715",
-          "domain": "Yahoo",
+          "doc_id": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq&.tsrc=rss",
+          "domain": "www.tikr.com",
           "escalated": true,
           "intensity": 0.0,
           "kind": "",
           "polarity": 1.0,
-          "published_at": "2026-12-31T16:37:42+00:00",
+          "published_at": "2027-01-01T18:36:24+00:00",
           "quality": 0.85,
-          "title": "Can the S&P 500 (SPX) Hit 8,800 in 2027? Here\u2019s Why Evercore Sees Growth Stocks and NVDA Leading",
-          "uncertainty": 0.3826530612244898
-        },
-        {
-          "day": null,
-          "doc_id": "finnhub:144970665",
-          "domain": "Yahoo",
-          "escalated": true,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": -1.0,
-          "published_at": "2026-12-31T15:12:51+00:00",
-          "quality": 0.85,
-          "title": "Applied Optoelectronics Is Down 30% in a Month. What Will It Take to Get AAOI Stock Back to $42?",
+          "title": "Opinion: Broadcom, Micron and Nvidia \u201cShould Do Very Well Next Year,\u201d per Bryn Talkington. The Market\u2019s Earnings Growth Lives There",
           "uncertainty": 0.0
         },
         {
           "day": null,
-          "doc_id": "finnhub:144970657",
-          "domain": "Yahoo",
-          "escalated": true,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 1.0,
-          "published_at": "2026-12-31T14:33:52+00:00",
-          "quality": 0.85,
-          "title": "FTSE 100 beats Wall Street as Nvidia scandal roils tech sector",
-          "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "finnhub:144970659",
+          "doc_id": "finnhub:144984293",
           "domain": "Yahoo",
           "escalated": true,
           "intensity": 0.0,
           "kind": "",
           "polarity": 0.0,
-          "published_at": "2026-12-31T14:09:41+00:00",
+          "published_at": "2027-01-01T15:35:54+00:00",
           "quality": 0.85,
-          "title": "Dell Is Down 40% From Its September High. What Will It Take to Get Back to $590?",
-          "uncertainty": 0.0
+          "title": "Intel\u2019s CEO Admitted Cutting-Edge Chips Are \u201cIncreasingly Expensive\u201d Which is Why I Can\u2019t Stop Buying ASML",
+          "uncertainty": 0.21186440677966104
         },
         {
           "day": null,
-          "doc_id": "marketaux:https://financefeeds.com/nvidia-stock-chip-export-law-what-changes-friday/",
-          "domain": "financefeeds.com",
+          "doc_id": "https://247wallst.com/investing/2027/01/01/big-short-steve-eisman-warned-coreweave-could-go-bankrupt-brad-gerstner-just-called-it-too-cheap-to-ignore/?.tsrc=rss",
+          "domain": "247wallst.com",
           "escalated": true,
           "intensity": 0.0,
           "kind": "",
           "polarity": -1.0,
-          "published_at": "2026-12-31T13:25:12+00:00",
+          "published_at": "2027-01-01T15:28:25+00:00",
           "quality": 0.85,
-          "title": "Nvidia Stock and the Chip Export Law: What Changes Friday",
-          "uncertainty": 0.3472222222222222
+          "title": "\u201cBig Short\u201d Steve Eisman Warned CoreWeave Could Go Bankrupt\u2014Brad Gerstner Just Called It \u201cToo Cheap to Ignore\u201d",
+          "uncertainty": 0.21551724137931036
+        },
+        {
+          "day": null,
+          "doc_id": "finnhub:144984294",
+          "domain": "Yahoo",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 0.0,
+          "published_at": "2027-01-01T15:20:46+00:00",
+          "quality": 0.85,
+          "title": "Astera Labs Is Down 12% in a Month. What Will It Take to Get ALAB Stock Back to $210?",
+          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.333,
-        "n": 57,
-        "polarity_mean": -0.041,
-        "sources": 21,
-        "uncertainty_mean": 0.122
+        "n": 106,
+        "polarity_mean": -0.022,
+        "sources": 40,
+        "uncertainty_mean": 0.128
       },
       "upcoming": []
     },
@@ -847,7 +928,7 @@
       "earnings": [
         "2027-01-27 (finnhub)"
       ],
-      "escalated": 10,
+      "escalated": 18,
       "events": [],
       "instrument_id": "XNAS:AAPL",
       "label": "Apple",
@@ -952,9 +1033,9 @@
           "concept": "mx_news_sentiment",
           "known_at": "2027-01-01",
           "label": "Marketaux sentiment",
-          "period_end": "2026-12-31",
+          "period_end": "2027-01-01",
           "source": "marketaux_news",
-          "value": "-0.01"
+          "value": "0.41"
         },
         {
           "concept": "finbert_sentiment",
@@ -962,7 +1043,7 @@
           "label": "FinBERT headline tone",
           "period_end": "2027-01-01",
           "source": "finbert_tone",
-          "value": "0.14"
+          "value": "0.11"
         },
         {
           "concept": "revenue",
@@ -1005,6 +1086,19 @@
         },
         {
           "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0V6cGl3dkFpbWJmdFpWeFpEUlczUm1lLVNGMzlhU2VWbVZfZ1Q2MkJEcDFSTG9sV0lXa3RqTURuTHUxRzB3Vm1QeUpQaE5FbktzR1E3aG5rd3ZHRDJ0aHMtQktYNHFTdjNYc1YyWUQwZ3dtVTMtSVNJZ1VwMm4ya3J3YjZpSDF5VFA1QTNMMUd6cjFi?oc=5",
+          "domain": "finance.yahoo.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": -1.0,
+          "published_at": "2027-01-01T21:06:45+00:00",
+          "quality": 0.8,
+          "title": "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning",
+          "uncertainty": 1.0
+        },
+        {
+          "day": null,
           "doc_id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaTJOWm9oVUFnT1E4SjRlRVFVOU9ETnJpNHpGbXhEM2tqMExUUVNkbHdRYVdiZF9vQWUtdGhETkdwMy0wMW9IcGtmeGpsNEhzcXhTYkxoaVR6TXJlZ0NNMFkzZ01NRXN6UFdJcVlaYnB5d0hFQndySDJSM3l0WWF2QWNFbFF3TjdMMElyQVFacGJSbmk3YVFuaUQ3aWs?oc=5",
           "domain": "finance.yahoo.com",
           "escalated": true,
@@ -1018,89 +1112,76 @@
         },
         {
           "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYV9HOXpWX1BnSm9aZkk3dnhGSnVWYlF2MW93MlRRWEtzOWxEZWVfeHpxYUhRWkpTTEFnYldIWnpzTzhpLWpWSEFnSEkxVWppTGxZOTFlSURmYllseGh5aXJZbUhDVnkxNy1oanpRY1AyTEk0d00zZUdtRzY0YWtBczBZTUlISE5JQWp3RThGZHlaUQ?oc=5",
-          "domain": "news.lavx.hu",
+          "doc_id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40TWJoY0NJX1JRX2VTSnJmTXBfdmFvWWN3ZUhzcDBmVGlHWHEteEFWUnNtbHEwM2dHUmRaMW9IMmRkTGRrdlNoLWFKOFBwRTFHSkt1SzkyZ3hRZnIwZXJQNnZoVXE0QjlSQzZ0NFpmSTdkcF9meGc?oc=5",
+          "domain": "finance.biggo.com",
           "escalated": true,
           "intensity": 0.0,
           "kind": "",
-          "polarity": 1.0,
-          "published_at": "2026-12-31T23:01:39+00:00",
+          "polarity": 0.0,
+          "published_at": "2027-01-01T15:55:00+00:00",
           "quality": 0.65,
-          "title": "Apple stock closes 2026 up 24%, beats Magnificent Seven peers",
+          "title": "Apple Outpaces S&P 500 by 12 Points Under Ternus, but Margin Pressure Clouds 2027 Outlook",
           "uncertainty": 0.0
         },
         {
           "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcUF2Yng4a0hxMkVOQTE5RDhjQTRRNWdCcURONVBtSzVaZEFrUEdkcDFOT09zWTc1aW5vVGhOUVlWT1ktX3ktLVVZbHA5Vk1zY3BMZTZseXpSOWVhMFVwTHRtcFBjS1I3cUpQX3pTbzJRdHJGY2E4a1lIUGZyZzRRWkV4Y3Rma1Bwc2NibVB3clMtcmIzQ09DbmhTcmdwc2FTTkh1N0szcjN2VzdIeVpQTlk4ZFpwOUXSAbwBQVVfeXFMTllwcDZ4b1gyMW5pbzFsVXBkN2N1Tm5OWE1zMk1LaVF4dkE1R0IzWEd5Rll1TFR3d21RY2FlbUhDckUzRTZwc0hXcWtZMjNKSF9VSlhyYUotaFRhQWdsSWRWaGRSUUtUVHllM29lallKY1R2SFNOVjhmLWNpUnZUMWVfV2xUdTdobmx5eGo0WmJuaXM1WDV3dW9SbTZDRDV3blFYR3AwUDdtN1ExWThiVFlVUzFVRGpiaDJiNm4?oc=5",
-          "domain": "www.theapplepost.com",
-          "escalated": true,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": -1.0,
-          "published_at": "2026-12-31T22:12:06+00:00",
-          "quality": 0.65,
-          "title": "Apple shares four Final Cut Pro and Logic Pro video tutorials for Mac",
-          "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "https://www.barchart.com/story/news/9497884/apple-is-paying-up-for-memory-chips-heres-why-its-services-business-matters-more-than-ever?.tsrc=rss",
-          "domain": "www.barchart.com",
-          "escalated": true,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 1.0,
-          "published_at": "2026-12-31T19:27:18+00:00",
-          "quality": 0.65,
-          "title": "Apple Is Paying Up for Memory Chips. Here\u2019s Why Its Services Business Matters More Than Ever.",
-          "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTXMxaW1nZjRVeWxVTXpQZ0xIMFdJcW9Kbm9CTEc0dVNMMFFmRkVnR0ZDOXVWdlhqbDJNc2NyZ21MdHFmaWJnYWw4Tk1TTU43dmY4THdSSlgxQVpkZGpPVzVEQW1jVXpxRGtfQ2xYWFZKZlJwZEdsb2FhTHFNcmRhdzAtN2pwdWE3VkNFUnNZTTBWNm14RkZIQWF6Wm56Z3l5dVp0RGtzOUh6eFJLeWww?oc=5",
-          "domain": "www.phonearena.com",
-          "escalated": true,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 1.0,
-          "published_at": "2026-12-31T16:18:08+00:00",
-          "quality": 0.65,
-          "title": "I think the iPhone Air 2 could beat the Pro models, Apple just needs to market it correctly",
-          "uncertainty": 0.7352941176470588
-        },
-        {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQkFGQTc3UVpRWGdIZlExLWhmYUFEUnZ4NS1NOGZSeGhTcG5PcHowd2tNN1J5VXNjQlVnUUViYUdKRXkzdjdxOGxCNWIzUHZockd2X0JTYk5KZmczakgwR1MyZEFvN015Tl9ZWUxHaXctWGxJRjF4eHdvcHJndEhoQkE3MHZuMWxSRTNNSVV0dk44cnFu?oc=5",
-          "domain": "pluang.com",
+          "doc_id": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNa0U4Mk94ZHpRUjY0eUllbzB3azAxWG44TXo1MXVVcWRmZFRnUnlKYVRMcFpzOUtQYXp2VDhXZmVUVVZMX18tcUplMG94R21uc3lLejA4SWl3NkF5bkJySzRBd1hjdEpRVDYzUU9hejNnVEhuVzBhbVBGbUNEVEtNSXVQTTdtNkVIejBpeXdxUl9OZWsxN2pEVXN5NHRGYXBjS2hpVjJlTGRDa2FGbktuN1NZVHljRFZIMTNvUFBKLV9yRmlJT24zOUZaUGFlOWZQTVBibFJnS1RoWGRLb2R1YTQyb1JsTkFZUXhN?oc=5",
+          "domain": "www.tikr.com",
           "escalated": true,
           "intensity": 0.3333333333333333,
           "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-12-31T15:04:30+00:00",
+          "polarity": 1.0,
+          "published_at": "2027-01-01T14:24:39+00:00",
           "quality": 0.65,
-          "title": "Jim Cramer says Apple\u2019s 2016 slump showed why i...",
+          "title": "Apple Reportedly Agreed to Samsung\u2019s 30% Phone DRAM Hike Despite a Record $14.5 Billion Inventory. Micron\u2019s Phone Memory Pricing Holds",
           "uncertainty": 0.0
         },
         {
           "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ1VhSHhzMGxqSWlRZmNJclhfSkZkYkFmbDVJMjNQVFM5MEVMd3gtTVhhS2plendpUm5CRUpXLXpuMnhWbFhONjdNT1JvRGZKLTlHSUFTb3R5c1hMd0FUWGNzcW9PVXZzbXNpOVM0b294QVFYMXIxbGtSZ3BISU5ZcTNaTF9QeGQ5d2VpWW4zVEI?oc=5",
-          "domain": "tradersunion.com",
+          "doc_id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQb1F2cEJadmVsY2ROU1c3SWF2X0p5Z3FEN29ndi12cVYtQk1YdXBmaUNheFZDejhiQkFVUWUycUxhNkFIX1Y2TGlmSWFNZ1RUUXBWRlJoc3h2V09WaDM3cDktd1lKenlDVnc2bzZCWDljSTNNa183QW5YTkFJQXJBZGJyMGlhb1lfMVlISHlLZ2d0RlN0akZ6N0dudVktSzh0TlJabVo5cw?oc=5",
+          "domain": "www.tipranks.com",
           "escalated": true,
           "intensity": 0.0,
           "kind": "",
           "polarity": 0.0,
-          "published_at": "2026-12-31T14:41:48+00:00",
+          "published_at": "2027-01-01T11:57:35+00:00",
           "quality": 0.65,
-          "title": "Apple stock outlook: Range-bound trading likely with downside risk as sellers maintain control",
-          "uncertainty": 0.8928571428571428
+          "title": "Apple (AAPL) Outshines Mag 7 Rivals in 2026 \u2014 Here\u2019s What Wall Street Sees Next",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94Tkc1SUN3NzVpNV83Vkg4T0h5UjVCdGRmTDMwU21GNlAtYzByUUx1SEdIOVBfTFNZQnU1WlBtdjhzRzBKODI2TTNzQUxjQkk3MTJMQW9rODVsME5QVk11b1lQZnZ3eDA2WVJrR0JhcHktYWJEejlpOElfNVAwRTg?oc=5",
+          "domain": "pluang.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2027-01-01T11:14:26+00:00",
+          "quality": 0.65,
+          "title": "Apple shares rose 25.45% in 2026, while Wall St...",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTFN4eWF5MDZwd0FmWmN2bF9ESnJXd3JzTndqNHJ3eHBKeHF5ZDJMaHptdVozNUpCLTlqY1ROaW9IdU9tM2YyMjBDaGdFX01VaEh0MXRWU0JxZzFQek1RSHREUmliVjU1c09UQnFIUWRXY3B0V1NCd1ZwamRNMW9PYXFFQ0pXS05WT0tMb0k1NVBLNmJnWlJhYg?oc=5",
+          "domain": "www.tradingview.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2027-01-01T10:30:50+00:00",
+          "quality": 0.65,
+          "title": "Does Apple stock beat the S&P 500 every year for NASDAQ:AAPL by chanceuponatrade",
+          "uncertainty": 0.0
         }
       ],
       "tone": {
         "intensity_max": 0.333,
-        "n": 35,
-        "polarity_mean": 0.086,
-        "sources": 24,
-        "uncertainty_mean": 0.17
+        "n": 62,
+        "polarity_mean": 0.097,
+        "sources": 38,
+        "uncertainty_mean": 0.123
       },
       "upcoming": [
         {
@@ -1116,7 +1197,7 @@
       "earnings": [
         "2027-01-26 (finnhub)"
       ],
-      "escalated": 7,
+      "escalated": 13,
       "events": [],
       "instrument_id": "XNAS:MSFT",
       "label": "Microsoft",
@@ -1221,17 +1302,17 @@
           "concept": "mx_news_sentiment",
           "known_at": "2027-01-01",
           "label": "Marketaux sentiment",
-          "period_end": "2026-12-31",
+          "period_end": "2027-01-01",
           "source": "marketaux_news",
-          "value": "-0.10"
+          "value": "0.09"
         },
         {
           "concept": "finbert_sentiment",
           "known_at": "2027-01-01",
           "label": "FinBERT headline tone",
-          "period_end": "2026-12-31",
+          "period_end": "2027-01-01",
           "source": "finbert_tone",
-          "value": "0.13"
+          "value": "0.20"
         },
         {
           "concept": "revenue",
@@ -1274,6 +1355,19 @@
         },
         {
           "day": null,
+          "doc_id": "finnhub:144980622",
+          "domain": "SeekingAlpha",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2027-01-01T06:11:55+00:00",
+          "quality": 0.85,
+          "title": "Microsoft: My Top Pick For 2027",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
           "doc_id": "finnhub:144972555",
           "domain": "Yahoo",
           "escalated": true,
@@ -1300,6 +1394,19 @@
         },
         {
           "day": null,
+          "doc_id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaUZ6ZWYxdjNIOXN6Smt5cU9USldncHF2eHZoZFdMbEhUYTJtRGQ2aWZDYjNWNWVrMlBKZ2Z3c1hvVGwyWFRULWJyUkhRVGQwRzBJVWxfV0Z6RlJmTkp1c3Q3NkJjN29LeGNEZWhCR05FOEtzR0ZhcWw5ajEtWXZIbVJpZkJzWUhJX1N4bWxJV1NCZFI0ekdGVW82anVERE44?oc=5",
+          "domain": "seekingalpha.com",
+          "escalated": true,
+          "intensity": 0.0,
+          "kind": "",
+          "polarity": 1.0,
+          "published_at": "2027-01-01T13:04:15+00:00",
+          "quality": 0.8,
+          "title": "Microsoft: The AI Payoff Is Starting To Show (Rating Upgrade)",
+          "uncertainty": 0.0
+        },
+        {
+          "day": null,
           "doc_id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbDFqNDhPY3hXaHFxeE85eHZ2Wl9BMUFkMjFHU1Q5WVZQMzVQTUNLWHNGc3J4RE5JLXRKN2FtM0lqbngyVklZNG5COTNtUUMwdV9yTHd3RWNvdFdlR18zbWpIdjZNTTBPRWxIa2UyTWpMWk1ldUN5cFNBcS1IRjl5VHRNUWptcHBlT0RPLVdvbzdOb19xM1poaVB5VmVEX291Qm10MGlOWHFteWlkWXBz?oc=5",
           "domain": "finance.yahoo.com",
           "escalated": true,
@@ -1313,63 +1420,37 @@
         },
         {
           "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU1BYREUyZnYxYlJRc0h5QzBEMm5iTUhtTDR5cWxSQVJ4NzJ2U1JyMkhpUFFMQVlxWHU2UHItZWpON1l1a0lBdVFHblBPU1FJajJPa3VuLUVET3FhLWEybEVWeU1XNm45Znp3d2U1Z0NQSktHd3dYSlMxVnRWRHo2eHVRaVRtZmlWeURiQTF6WGlKNU15WHIxUkdVSk5XS3NqdXlQLUlvMi00TjJWLVNUOGZwYnRndXdyMVVSc3lUbDh1MDVCMDBWcDh6WFRUUFNOMGZ6X0IxdWhmcXJuRXQwRzAwaWtfS0trS2Q0NkUzN09ubGs?oc=5",
-          "domain": "www.tikr.com",
+          "doc_id": "gdelt:https://www.breitbart.com/tech/2027/01/01/microsoft-ai-chief-mustafa-suleyman-predicts-surge-in-cyberattacks-in-2027/",
+          "domain": "breitbart.com",
           "escalated": true,
-          "intensity": 0.0,
+          "intensity": 0.3333333333333333,
           "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-12-31T22:52:30+00:00",
+          "polarity": 1.0,
+          "published_at": "2027-01-01T21:15:00+00:00",
           "quality": 0.65,
-          "title": "Opinion: \u201cThe Next Bailout\u201d Will Be for Altman, Huang and Nadella, per Scott Galloway. Nvidia and Microsoft Holders Should Worry",
+          "title": "Microsoft AI Chief Mustafa Suleyman Predicts Surge In Cyberattacks in 2027",
           "uncertainty": 0.0
         },
         {
           "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQThmSnhPalpHV24wN20yeUd3dHFCZ1NfSmp5S19aQ1JuRldHTzV4Q2wzTEVBc1NqeDM4YkhPZTVRcldUNkkzc2FmZXRlQmtTczdNamZyRFZoV0xrNVZKMFpOblNzSU1NX2Z4R3B1Z2g1Qmp2X0Q4NzZSdWlQcW9KWGdDcw?oc=5",
-          "domain": "www.yahoo.com",
+          "doc_id": "gdelt:http://www.shanghainews.net/news/279537493/microsoft-introduces-mai-cyber-2-flash-to-cut-ai-powered-cybersecurity-costs-expand-vulnerability-detection",
+          "domain": "shanghainews.net",
           "escalated": true,
           "intensity": 0.0,
           "kind": "",
           "polarity": -1.0,
-          "published_at": "2026-12-31T15:27:30+00:00",
+          "published_at": "2027-01-01T21:00:00+00:00",
           "quality": 0.65,
-          "title": "Microsoft AI CEO shares his 2027 predictions, warning of 'alien intelligence'",
-          "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbjc0TGdxYlhfN2ZCNHMzX3U1MDNPRmdndkdaQnljNU1fNVJCcWs1c1hZUTlNenphS3RPaGxyLTQ5SjlWTmplMFNHTUtRLUZCVk9SenRiak1WdHl0aHNhclpFaEpyQWEwdUJ3VzhGRDJyVVk0bmRSd0NrYWdMdlZ2bUk1azl2TUx2eUg1TTN2ajJ6WThr?oc=5",
-          "domain": "tradersunion.com",
-          "escalated": true,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-12-31T14:58:43+00:00",
-          "quality": 0.65,
-          "title": "Microsoft stock forecast: Neutral momentum points to consolidation above $454.31 support",
-          "uncertainty": 0.0
-        },
-        {
-          "day": null,
-          "doc_id": "https://finance.yahoo.com/technology/ai/articles/nexustek-earns-microsoft-secure-ai-192300307.html?.tsrc=rss",
-          "domain": "finance.yahoo.com",
-          "escalated": false,
-          "intensity": 0.0,
-          "kind": "",
-          "polarity": 0.0,
-          "published_at": "2026-12-31T19:23:00+00:00",
-          "quality": 1.0,
-          "title": "NexusTek Earns Microsoft Secure AI Productivity Advanced Specialization",
+          "title": "Microsoft introduces MAI Cyber 2 Flash to cut AI - powered cybersecurity costs, expand vulnerability detection",
           "uncertainty": 0.0
         }
       ],
       "tone": {
-        "intensity_max": 0.0,
-        "n": 26,
-        "polarity_mean": -0.026,
-        "sources": 17,
-        "uncertainty_mean": 0.071
+        "intensity_max": 0.333,
+        "n": 46,
+        "polarity_mean": 0.029,
+        "sources": 27,
+        "uncertainty_mean": 0.067
       },
       "upcoming": [
         {

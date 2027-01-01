@@ -1,6 +1,6 @@
 # Digest 2027-01-01
 
-Generated 2027-01-01 20:19 UTC · slot `all` · 66770 articles in the corpus, 11695 observations, 4596 events in the fact book.
+Generated 2027-01-01 22:36 UTC · slot `all` · 67056 articles in the corpus, 11707 observations, 4596 events in the fact book.
 
 ## The book
 
@@ -33,44 +33,44 @@ Generated 2027-01-01 20:19 UTC · slot `all` · 66770 articles in the corpus, 11
 - snapshot: FinBERT headline tone -0.33 (finbert_tone, 2027-01-01)
 
 ### NVIDIA (XNAS:NVDA)
-- tone: 57 stories from 21 sources, polarity -0.04, peak intensity 0.33, uncertainty 0.12 · 24 escalated
+- tone: 106 stories from 40 sources, polarity -0.02, peak intensity 0.33, uncertainty 0.13 · 42 escalated
+- 2027-01-01 finance.yahoo.com — 3 Rare Earth Stocks as US Supply Chains Shift Away From China [q 1.00, tone +0.0] ★
 - 2026-12-31 finance.yahoo.com — Nvidia closes 2026 down 28%, erases $1.3 trillion in value [q 1.00, tone -1.0] ★
 - 2026-12-31 finance.yahoo.com — Is T. Rowe Price Group (TROW) Below Fair Value On Weaker Momentum? [q 1.00, tone -0.3] ★
 - 2026-12-31 finance.yahoo.com — /C O R R E C T I O N - SimForge, Inc/ [q 1.00, tone +0.0] ★
-- 2026-12-31 Yahoo — Can the S&P 500 (SPX) Hit 8,800 in 2027? Here’s Why Evercore Sees Growth Stocks and NVDA Leading [q 0.85, tone +1.0] ★
-- 2026-12-31 Yahoo — Applied Optoelectronics Is Down 30% in a Month. What Will It Take to Get AAOI Stock Back to $42? [q 0.85, tone -1.0] ★
-- 2026-12-31 Yahoo — FTSE 100 beats Wall Street as Nvidia scandal roils tech sector [q 0.85, tone +1.0] ★
-- 2026-12-31 Yahoo — Dell Is Down 40% From Its September High. What Will It Take to Get Back to $590? [q 0.85, tone +0.0] ★
-- 2026-12-31 financefeeds.com — Nvidia Stock and the Chip Export Law: What Changes Friday [q 0.85, tone -1.0] ★
-- snapshot: P/E (ttm) 14.50 (finnhub, 2027-01-01) · P/B 28.81 (finnhub, 2027-01-01) · EPS (ttm) 9.31 (finnhub, 2027-01-01) · dividend yield 0.03 (finnhub, 2027-01-01) · beta 2.39 (finnhub, 2027-01-01) · 52w high 243.37 (finnhub, 2027-01-01) · 52w low 118.25 (finnhub, 2027-01-01) · target (consensus) 234.34 (fmp, 2027-01-01) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.14 (marketaux_news, 2027-01-01) · FinBERT headline tone 0.05 (finbert_tone, 2027-01-01) · revenue (last quarter) 115.84bn (sec_xbrl, 2026-12-09) · net income (last quarter) 65.29bn (sec_xbrl, 2026-12-09) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
+- 2027-01-01 www.tikr.com — Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There [q 0.85, tone +1.0] ★
+- 2027-01-01 Yahoo — Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML [q 0.85, tone +0.0] ★
+- 2027-01-01 247wallst.com — “Big Short” Steve Eisman Warned CoreWeave Could Go Bankrupt—Brad Gerstner Just Called It “Too Cheap to Ignore” [q 0.85, tone -1.0] ★
+- 2027-01-01 Yahoo — Astera Labs Is Down 12% in a Month. What Will It Take to Get ALAB Stock Back to $210? [q 0.85, tone +0.0] ★
+- snapshot: P/E (ttm) 14.50 (finnhub, 2027-01-01) · P/B 28.81 (finnhub, 2027-01-01) · EPS (ttm) 9.31 (finnhub, 2027-01-01) · dividend yield 0.03 (finnhub, 2027-01-01) · beta 2.39 (finnhub, 2027-01-01) · 52w high 243.37 (finnhub, 2027-01-01) · 52w low 118.25 (finnhub, 2027-01-01) · target (consensus) 234.34 (fmp, 2027-01-01) · analysts: buy 37 (finnhub, 2026-12-02) · analysts: hold 11 (finnhub, 2026-12-02) · analysts: sell 1 (finnhub, 2026-12-02) · vendor sentiment 0.25 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.27 (marketaux_news, 2027-01-01) · FinBERT headline tone 0.06 (finbert_tone, 2027-01-01) · revenue (last quarter) 115.84bn (sec_xbrl, 2026-12-09) · net income (last quarter) 65.29bn (sec_xbrl, 2026-12-09) · last EPS surprise % 6.13 (finnhub, 2026-11-21)
 
 ### Apple (XNAS:AAPL)
-- tone: 35 stories from 24 sources, polarity +0.09, peak intensity 0.33, uncertainty 0.17 · 10 escalated
+- tone: 62 stories from 38 sources, polarity +0.10, peak intensity 0.33, uncertainty 0.12 · 18 escalated
 - 2027-01-01 finance.yahoo.com — Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory [q 1.00, tone +1.0] ★
+- 2027-01-01 finance.yahoo.com — Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning [q 0.80, tone -1.0] ★
 - 2026-12-31 finance.yahoo.com — Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple [q 0.80, tone +0.0] ★
-- 2026-12-31 news.lavx.hu — Apple stock closes 2026 up 24%, beats Magnificent Seven peers [q 0.65, tone +1.0] ★
-- 2026-12-31 www.theapplepost.com — Apple shares four Final Cut Pro and Logic Pro video tutorials for Mac [q 0.65, tone -1.0] ★
-- 2026-12-31 www.barchart.com — Apple Is Paying Up for Memory Chips. Here’s Why Its Services Business Matters More Than Ever. [q 0.65, tone +1.0] ★
-- 2026-12-31 www.phonearena.com — I think the iPhone Air 2 could beat the Pro models, Apple just needs to market it correctly [q 0.65, tone +1.0] ★
-- 2026-12-31 pluang.com — Jim Cramer says Apple’s 2016 slump showed why i... [q 0.65, tone +0.0] ★
-- 2026-12-31 tradersunion.com — Apple stock outlook: Range-bound trading likely with downside risk as sellers maintain control [q 0.65, tone +0.0] ★
+- 2027-01-01 finance.biggo.com — Apple Outpaces S&P 500 by 12 Points Under Ternus, but Margin Pressure Clouds 2027 Outlook [q 0.65, tone +0.0] ★
+- 2027-01-01 www.tikr.com — Apple Reportedly Agreed to Samsung’s 30% Phone DRAM Hike Despite a Record $14.5 Billion Inventory. Micron’s Phone Memory Pricing Holds [q 0.65, tone +1.0] ★
+- 2027-01-01 www.tipranks.com — Apple (AAPL) Outshines Mag 7 Rivals in 2026 — Here’s What Wall Street Sees Next [q 0.65, tone +0.0] ★
+- 2027-01-01 pluang.com — Apple shares rose 25.45% in 2026, while Wall St... [q 0.65, tone +1.0] ★
+- 2027-01-01 www.tradingview.com — Does Apple stock beat the S&P 500 every year for NASDAQ:AAPL by chanceuponatrade [q 0.65, tone +1.0] ★
 - upcoming 2027-01-27 earnings_result — Q1 2027 results (finnhub)
 - earnings date: 2027-01-27 (finnhub)
-- snapshot: P/E (ttm) 37.38 (finnhub, 2027-01-01) · P/B 44.06 (finnhub, 2027-01-01) · EPS (ttm) 8.97 (finnhub, 2027-01-01) · dividend yield 0.51 (finnhub, 2027-01-01) · beta 1.10 (finnhub, 2027-01-01) · 52w high 360.83 (finnhub, 2027-01-01) · 52w low 243.42 (finnhub, 2027-01-01) · target (consensus) 343.70 (fmp, 2027-01-01) · analysts: buy 21 (finnhub, 2026-12-02) · analysts: hold 13 (finnhub, 2026-12-02) · analysts: sell 3 (finnhub, 2026-12-02) · vendor sentiment -0.23 (alphavantage_news, 2026-10-06) · Marketaux sentiment -0.01 (marketaux_news, 2027-01-01) · FinBERT headline tone 0.14 (finbert_tone, 2027-01-01) · revenue (last quarter) 114.48bn (sec_xbrl, 2026-11-03) · net income (last quarter) 30.71bn (sec_xbrl, 2026-11-03) · last EPS surprise % 3.64 (finnhub, 2026-11-08)
+- snapshot: P/E (ttm) 37.38 (finnhub, 2027-01-01) · P/B 44.06 (finnhub, 2027-01-01) · EPS (ttm) 8.97 (finnhub, 2027-01-01) · dividend yield 0.51 (finnhub, 2027-01-01) · beta 1.10 (finnhub, 2027-01-01) · 52w high 360.83 (finnhub, 2027-01-01) · 52w low 243.42 (finnhub, 2027-01-01) · target (consensus) 343.70 (fmp, 2027-01-01) · analysts: buy 21 (finnhub, 2026-12-02) · analysts: hold 13 (finnhub, 2026-12-02) · analysts: sell 3 (finnhub, 2026-12-02) · vendor sentiment -0.23 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.41 (marketaux_news, 2027-01-01) · FinBERT headline tone 0.11 (finbert_tone, 2027-01-01) · revenue (last quarter) 114.48bn (sec_xbrl, 2026-11-03) · net income (last quarter) 30.71bn (sec_xbrl, 2026-11-03) · last EPS surprise % 3.64 (finnhub, 2026-11-08)
 
 ### Microsoft (XNAS:MSFT)
-- tone: 26 stories from 17 sources, polarity -0.03, peak intensity 0.00, uncertainty 0.07 · 7 escalated
+- tone: 46 stories from 27 sources, polarity +0.03, peak intensity 0.33, uncertainty 0.07 · 13 escalated
 - 2026-12-31 finance.yahoo.com — The Fund Liquidated Microsoft Corporation (MSFT) Following Concerns Over Aggressive Data Center Capex Accounting [q 1.00, tone -1.0] ★
+- 2027-01-01 SeekingAlpha — Microsoft: My Top Pick For 2027 [q 0.85, tone +1.0] ★
 - 2026-12-31 Yahoo — Tesla’s (TSLA) Global EV and Charging Infrastructure Supports Its Competitive Position [q 0.85, tone +0.3] ★
 - 2026-12-31 Yahoo — Who Will Use The 100,000 Robots Made Next Year? [q 0.85, tone +0.0] ★
+- 2027-01-01 seekingalpha.com — Microsoft: The AI Payoff Is Starting To Show (Rating Upgrade) [q 0.80, tone +1.0] ★
 - 2026-12-31 finance.yahoo.com — Microsoft Corporation (MSFT) Beats Expectations, Powered by Cloud Momentum [q 0.80, tone +1.0] ★
-- 2026-12-31 www.tikr.com — Opinion: “The Next Bailout” Will Be for Altman, Huang and Nadella, per Scott Galloway. Nvidia and Microsoft Holders Should Worry [q 0.65, tone +0.0] ★
-- 2026-12-31 www.yahoo.com — Microsoft AI CEO shares his 2027 predictions, warning of 'alien intelligence' [q 0.65, tone -1.0] ★
-- 2026-12-31 tradersunion.com — Microsoft stock forecast: Neutral momentum points to consolidation above $454.31 support [q 0.65, tone +0.0] ★
-- 2026-12-31 finance.yahoo.com — NexusTek Earns Microsoft Secure AI Productivity Advanced Specialization [q 1.00, tone +0.0]
+- 2027-01-01 breitbart.com — Microsoft AI Chief Mustafa Suleyman Predicts Surge In Cyberattacks in 2027 [q 0.65, tone +1.0] ★
+- 2027-01-01 shanghainews.net — Microsoft introduces MAI Cyber 2 Flash to cut AI - powered cybersecurity costs, expand vulnerability detection [q 0.65, tone -1.0] ★
 - upcoming 2027-01-26 earnings_result — Q2 2027 results (finnhub)
 - earnings date: 2027-01-26 (finnhub)
-- snapshot: P/E (ttm) 24.06 (finnhub, 2027-01-01) · P/B 6.26 (finnhub, 2027-01-01) · EPS (ttm) 19.15 (finnhub, 2027-01-01) · dividend yield 0.79 (finnhub, 2027-01-01) · beta 1.07 (finnhub, 2027-01-01) · 52w high 559.15 (finnhub, 2027-01-01) · 52w low 349.20 (finnhub, 2027-01-01) · target (consensus) 617.97 (fmp, 2027-01-01) · analysts: buy 40 (finnhub, 2026-12-02) · analysts: hold 2 (finnhub, 2026-12-02) · analysts: sell 0 (finnhub, 2026-12-02) · vendor sentiment 0.29 (alphavantage_news, 2026-10-06) · Marketaux sentiment -0.10 (marketaux_news, 2027-01-01) · FinBERT headline tone 0.13 (finbert_tone, 2027-01-01) · revenue (last quarter) 92.28bn (sec_xbrl, 2026-10-28) · net income (last quarter) 36.63bn (sec_xbrl, 2026-10-28) · last EPS surprise % 1.53 (finnhub, 2026-10-28)
+- snapshot: P/E (ttm) 24.06 (finnhub, 2027-01-01) · P/B 6.26 (finnhub, 2027-01-01) · EPS (ttm) 19.15 (finnhub, 2027-01-01) · dividend yield 0.79 (finnhub, 2027-01-01) · beta 1.07 (finnhub, 2027-01-01) · 52w high 559.15 (finnhub, 2027-01-01) · 52w low 349.20 (finnhub, 2027-01-01) · target (consensus) 617.97 (fmp, 2027-01-01) · analysts: buy 40 (finnhub, 2026-12-02) · analysts: hold 2 (finnhub, 2026-12-02) · analysts: sell 0 (finnhub, 2026-12-02) · vendor sentiment 0.29 (alphavantage_news, 2026-10-06) · Marketaux sentiment 0.09 (marketaux_news, 2027-01-01) · FinBERT headline tone 0.20 (finbert_tone, 2027-01-01) · revenue (last quarter) 92.28bn (sec_xbrl, 2026-10-28) · net income (last quarter) 36.63bn (sec_xbrl, 2026-10-28) · last EPS surprise % 1.53 (finnhub, 2026-10-28)
 
 ## Macro
 
@@ -97,6 +97,15 @@ Generated 2027-01-01 20:19 UTC · slot `all` · 66770 articles in the corpus, 11
 
 | at (UTC) | source | status | fetched | kept | stored | detail |
 |---|---|---|---|---|---|---|
+| 22:36 | finbert_tone | ok | 6 | 0 | 0 | facts 6; scored 101 titles with Xenova/finbert@8f269abebfdd onnx/model_quantized |
+| 22:36 | eodhd | ok | 0 | 0 | 0 | skipped: every asked name was refused: outside the plan or over today's credits  |
+| 22:36 | jin10_flash | ok | 17 | 17 | 17 | facts 0;  |
+| 22:36 | marketaux_news | ok | 4 | 4 | 3 | facts 6;  |
+| 22:36 | finnhub | ok | 119 | 101 | 44 | facts 0;  |
+| 22:36 | edgar | ok | 0 | 0 | 0 | facts 0;  |
+| 22:36 | yahoo_rss | ok | 55 | 55 | 24 | named the company: 18 of 55 (lowest: Microsoft 6/20, NVIDIA 6/18, Apple 6/17) |
+| 22:36 | google_news | ok | 114 | 95 | 72 | named the company: 78 of 95 (lowest: Microsoft 15/21, Apple 27/32, NVIDIA 36/42) |
+| 22:35 | gdelt | ok | 250 | 132 | 126 | grouped 3 names per request; 1 request; named the company: 14 of 132 (lowest: NV |
 | 20:19 | dbnomics | ok | 450 | 0 | 0 | facts 0;  |
 | 20:19 | jin10_flash | degraded | 16 | 16 | 15 | facts 0; window not covered back to 2027-01-01 10:08Z; the oldest item read is 2 |
 | 20:19 | fred | ok | 470 | 0 | 0 | facts 6; release calendar: 'FOMC Press Release' listed on 15 days of the fortnig |
